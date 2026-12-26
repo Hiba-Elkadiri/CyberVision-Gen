@@ -1,0 +1,100 @@
+{
+ "source": "A_mlp_s1",
+ "n": 3600,
+ "KS": 0.11478286333573123,
+ "KS_rares": 0.11781668062862279,
+ "Wasserstein_norm": 0.07622345207517821,
+ "ecart_corr_global": 0.04411533471312688,
+ "ecart_corr_intra_classe": 0.07492329135598609,
+ "invalides_brut_%": 100.0,
+ "invalides_type_%": 55.19444444444444,
+ "invalides_projete_%": 0.1111111111111111,
+ "violations_par_famille": {
+  "nonnegative_unresolved_sentinel": 4,
+  "ordered_min_mean_max": 3511
+ },
+ "ordre_viole_>1%_%": 50.583333333333336,
+ "totaux_ecart_median": 0.022130111375135236,
+ "totaux_>5%_%": 33.87121212121212,
+ "cellules_modifiees_projection_%": 9.60063752276867,
+ "doublons_train_%": 0.0,
+ "doublons_internes_%": 0.0,
+ "DCR_median": 0.7274458510801196,
+ "DCR_reel_monitor": 0.13052978044530997,
+ "couverture_diversite": 0.31044737114785,
+ "precision_varietes": 0.5263888888888889,
+ "par_classe": {
+  "BENIGN": {
+   "KS": 0.1169945355191257,
+   "couverture": 0.32666666666666666,
+   "precision": 0.6066666666666667,
+   "invalides_%": 93.33333333333333
+  },
+  "Bot": {
+   "KS": 0.14493598181165487,
+   "couverture": 0.25547445255474455,
+   "precision": 0.5766666666666667,
+   "invalides_%": 54.0
+  },
+  "DDoS": {
+   "KS": 0.11852459016393442,
+   "couverture": 0.33666666666666667,
+   "precision": 0.6266666666666667,
+   "invalides_%": 47.66666666666667
+  },
+  "DoS GoldenEye": {
+   "KS": 0.09327868852459018,
+   "couverture": 0.3233333333333333,
+   "precision": 0.57,
+   "invalides_%": 85.33333333333334
+  },
+  "DoS Hulk": {
+   "KS": 0.15202185792349723,
+   "couverture": 0.49,
+   "precision": 0.7033333333333334,
+   "invalides_%": 93.0
+  },
+  "DoS Slowhttptest": {
+   "KS": 0.12426229508196722,
+   "couverture": 0.03333333333333333,
+   "precision": 0.23666666666666666,
+   "invalides_%": 89.0
+  },
+  "DoS slowloris": {
+   "KS": 0.14469945355191258,
+   "couverture": 0.04666666666666667,
+   "precision": 0.4166666666666667,
+   "invalides_%": 56.666666666666664
+  },
+  "FTP-Patator": {
+   "KS": 0.11021857923497268,
+   "couverture": 0.11333333333333333,
+   "precision": 0.46,
+   "invalides_%": 38.666666666666664
+  },
+  "PortScan": {
+   "KS": 0.07185792349726777,
+   "couverture": 0.52,
+   "precision": 0.5633333333333334,
+   "invalides_%": 75.33333333333333
+  },
+  "SSH-Patator": {
+   "KS": 0.15495446265938068,
+   "couverture": 0.16444444444444445,
+   "precision": 0.22666666666666666,
+   "invalides_%": 9.0
+  },
+  "Web Attack - Brute Force": {
+   "KS": 0.0680646188126691,
+   "couverture": 0.39805825242718446,
+   "precision": 0.5233333333333333,
+   "invalides_%": 15.333333333333332
+  },
+  "Web Attack - XSS": {
+   "KS": 0.0775813732478023,
+   "couverture": 0.717391304347826,
+   "precision": 0.8066666666666666,
+   "invalides_%": 5.0
+  }
+ }
+}

@@ -1,0 +1,133 @@
+source,classe,KS,couverture,precision,invalides_%
+A_final,BENIGN,0.1038,0.6367,0.8267,93.3333
+A_final,Bot,0.1228,0.4745,0.6567,57.6667
+A_final,DDoS,0.0965,0.7333,0.8133,54.6667
+A_final,DoS GoldenEye,0.0779,0.62,0.71,85.6667
+A_final,DoS Hulk,0.1043,0.7467,0.9067,86.3333
+A_final,DoS Slowhttptest,0.11,0.2933,0.5,90.3333
+A_final,DoS slowloris,0.1185,0.1667,0.4,42.3333
+A_final,FTP-Patator,0.0943,0.28,0.66,37.3333
+A_final,PortScan,0.0569,0.86,0.9133,75.3333
+A_final,SSH-Patator,0.1439,0.4178,0.5133,10.6667
+A_final,Web Attack - Brute Force,0.0885,0.4466,0.8833,9.3333
+A_final,Web Attack - XSS,0.0997,0.6087,0.9,7.3333
+A_mlp_s1,BENIGN,0.117,0.3267,0.6067,93.3333
+A_mlp_s1,Bot,0.1449,0.2555,0.5767,54.0
+A_mlp_s1,DDoS,0.1185,0.3367,0.6267,47.6667
+A_mlp_s1,DoS GoldenEye,0.0933,0.3233,0.57,85.3333
+A_mlp_s1,DoS Hulk,0.152,0.49,0.7033,93.0
+A_mlp_s1,DoS Slowhttptest,0.1243,0.0333,0.2367,89.0
+A_mlp_s1,DoS slowloris,0.1447,0.0467,0.4167,56.6667
+A_mlp_s1,FTP-Patator,0.1102,0.1133,0.46,38.6667
+A_mlp_s1,PortScan,0.0719,0.52,0.5633,75.3333
+A_mlp_s1,SSH-Patator,0.155,0.1644,0.2267,9.0
+A_mlp_s1,Web Attack - Brute Force,0.0681,0.3981,0.5233,15.3333
+A_mlp_s1,Web Attack - XSS,0.0776,0.7174,0.8067,5.0
+abl_cnn,BENIGN,0.2811,0.0833,0.51,94.6667
+abl_cnn,Bot,0.3493,0.0073,0.08,95.6667
+abl_cnn,DDoS,0.3156,0.0033,0.4133,87.6667
+abl_cnn,DoS GoldenEye,0.267,0.0133,0.0167,79.6667
+abl_cnn,DoS Hulk,0.2454,0.0067,0.0133,94.3333
+abl_cnn,DoS Slowhttptest,0.3792,0.01,0.51,97.3333
+abl_cnn,DoS slowloris,0.2976,0.0133,0.2067,97.6667
+abl_cnn,FTP-Patator,0.345,0.0,0.0,84.3333
+abl_cnn,PortScan,0.5672,0.01,0.0033,27.6667
+abl_cnn,SSH-Patator,0.4463,0.0044,0.0033,83.0
+abl_cnn,Web Attack - Brute Force,0.2059,0.0,0.0,68.3333
+abl_cnn,Web Attack - XSS,0.3693,0.0652,0.1567,99.3333
+abl_mlp,BENIGN,0.1714,0.13,0.66,95.6667
+abl_mlp,Bot,0.1858,0.0876,0.2833,91.0
+abl_mlp,DDoS,0.176,0.0433,0.0767,83.0
+abl_mlp,DoS GoldenEye,0.1544,0.0733,0.2533,93.6667
+abl_mlp,DoS Hulk,0.1932,0.08,0.2133,95.6667
+abl_mlp,DoS Slowhttptest,0.17,0.0133,0.5167,92.6667
+abl_mlp,DoS slowloris,0.1991,0.0133,0.2467,85.3333
+abl_mlp,FTP-Patator,0.1821,0.0233,0.1033,66.6667
+abl_mlp,PortScan,0.1263,0.0333,0.03,98.6667
+abl_mlp,SSH-Patator,0.2326,0.0311,0.0467,16.0
+abl_mlp,Web Attack - Brute Force,0.1356,0.068,0.1267,20.6667
+abl_mlp,Web Attack - XSS,0.106,0.1522,0.3633,2.0
+B_final,BENIGN,0.1346,0.36,0.85,26.6667
+B_final,Bot,0.1254,0.365,0.6067,23.3333
+B_final,DDoS,0.125,0.3567,0.64,3.3333
+B_final,DoS GoldenEye,0.0925,0.3867,0.6533,32.3333
+B_final,DoS Hulk,0.1355,0.6067,0.77,39.0
+B_final,DoS Slowhttptest,0.1397,0.0267,0.3467,44.3333
+B_final,DoS slowloris,0.1429,0.0467,0.3567,28.3333
+B_final,FTP-Patator,0.1101,0.2167,0.5433,8.3333
+B_final,PortScan,0.065,0.7167,0.6967,38.6667
+B_final,SSH-Patator,0.1466,0.3289,0.42,4.0
+B_final,Web Attack - Brute Force,0.0755,0.4563,0.7033,2.0
+B_final,Web Attack - XSS,0.0884,0.7609,0.8933,1.3333
+B_mlp_pw02_s1,BENIGN,0.1436,0.3033,0.7533,50.0
+B_mlp_pw02_s1,Bot,0.1598,0.2263,0.5467,35.0
+B_mlp_pw02_s1,DDoS,0.1429,0.1933,0.3467,20.0
+B_mlp_pw02_s1,DoS GoldenEye,0.1039,0.2267,0.4,44.3333
+B_mlp_pw02_s1,DoS Hulk,0.1383,0.2433,0.4633,55.6667
+B_mlp_pw02_s1,DoS Slowhttptest,0.1484,0.01,0.34,61.0
+B_mlp_pw02_s1,DoS slowloris,0.1674,0.02,0.3067,47.6667
+B_mlp_pw02_s1,FTP-Patator,0.1274,0.1333,0.3133,14.0
+B_mlp_pw02_s1,PortScan,0.0854,0.2967,0.2567,73.0
+B_mlp_pw02_s1,SSH-Patator,0.154,0.1289,0.16,2.3333
+B_mlp_pw02_s1,Web Attack - Brute Force,0.0737,0.2816,0.2367,4.6667
+B_mlp_pw02_s1,Web Attack - XSS,0.0651,0.6739,0.6333,1.3333
+C_final,BENIGN,0.1615,0.1467,0.5867,96.6667
+C_final,Bot,0.1093,0.6642,0.86,50.6667
+C_final,DDoS,0.1359,0.4067,0.7667,37.6667
+C_final,DoS GoldenEye,0.0792,0.6133,0.7733,85.6667
+C_final,DoS Hulk,0.1487,0.58,0.8733,99.0
+C_final,DoS Slowhttptest,0.1289,0.2233,0.4467,80.3333
+C_final,DoS slowloris,0.13,0.2433,0.43,36.0
+C_final,FTP-Patator,0.1337,0.2733,0.6267,41.6667
+C_final,PortScan,0.0713,0.4733,0.9667,87.3333
+C_final,SSH-Patator,0.1688,0.2933,0.6067,12.3333
+C_final,Web Attack - Brute Force,0.1001,0.3592,0.9667,9.3333
+C_final,Web Attack - XSS,0.1156,0.4783,0.95,5.0
+C_mlp_s1,BENIGN,0.2197,0.0467,0.6667,97.0
+C_mlp_s1,Bot,0.1393,0.3139,0.66,60.0
+C_mlp_s1,DDoS,0.1352,0.1367,0.56,67.3333
+C_mlp_s1,DoS GoldenEye,0.094,0.3067,0.7233,88.0
+C_mlp_s1,DoS Hulk,0.1838,0.1733,0.7333,79.3333
+C_mlp_s1,DoS Slowhttptest,0.1294,0.0567,0.2367,95.0
+C_mlp_s1,DoS slowloris,0.1362,0.06,0.3867,52.3333
+C_mlp_s1,FTP-Patator,0.1175,0.1367,0.4333,37.6667
+C_mlp_s1,PortScan,0.0754,0.18,0.3233,80.0
+C_mlp_s1,SSH-Patator,0.1674,0.2756,0.3967,10.6667
+C_mlp_s1,Web Attack - Brute Force,0.0823,0.4466,0.7933,12.6667
+C_mlp_s1,Web Attack - XSS,0.1006,0.5652,0.92,3.6667
+pilote_A_quantile,BENIGN,0.1928,0.0967,0.5733,97.6667
+pilote_A_quantile,Bot,0.2155,0.0438,0.2367,84.6667
+pilote_A_quantile,DDoS,0.1975,0.01,0.0267,78.3333
+pilote_A_quantile,DoS GoldenEye,0.1755,0.0267,0.3,97.0
+pilote_A_quantile,DoS Hulk,0.1971,0.0367,0.1933,94.0
+pilote_A_quantile,DoS Slowhttptest,0.1866,0.0133,0.4867,92.0
+pilote_A_quantile,DoS slowloris,0.2297,0.0133,0.19,94.3333
+pilote_A_quantile,FTP-Patator,0.2406,0.0,0.0,63.3333
+pilote_A_quantile,PortScan,0.1581,0.0,0.0,93.3333
+pilote_A_quantile,SSH-Patator,0.2258,0.0,0.0,4.0
+pilote_A_quantile,Web Attack - Brute Force,0.1605,0.0485,0.05,7.3333
+pilote_A_quantile,Web Attack - XSS,0.156,0.0652,0.2033,15.0
+REEL,BENIGN,0.049,0.9867,0.9167,0.0
+REEL,Bot,0.0317,1.0,0.97,0.0
+REEL,DDoS,0.0489,0.9767,0.9867,0.0
+REEL,DoS GoldenEye,0.0552,0.9833,0.9633,0.0
+REEL,DoS Hulk,0.0616,0.9567,0.9633,0.0
+REEL,DoS Slowhttptest,0.0472,0.9433,0.9867,0.0
+REEL,DoS slowloris,0.0588,0.9633,0.99,0.0
+REEL,FTP-Patator,0.0423,0.9667,0.9633,0.0
+REEL,PortScan,0.0307,0.9767,0.99,0.0
+REEL,SSH-Patator,0.0408,0.9778,0.9733,0.0
+REEL,Web Attack - Brute Force,0.0412,1.0,0.9833,0.0
+REEL,Web Attack - XSS,0.0402,1.0,0.9567,0.0
+SMOTE,BENIGN,0.0663,0.92,0.8933,50.6667
+SMOTE,Bot,0.0619,1.0,0.9867,0.0
+SMOTE,DDoS,0.0433,0.92,0.96,1.3333
+SMOTE,DoS GoldenEye,0.082,0.9733,0.9567,8.0
+SMOTE,DoS Hulk,0.0675,0.98,0.9633,3.0
+SMOTE,DoS Slowhttptest,0.0629,0.9433,0.99,6.3333
+SMOTE,DoS slowloris,0.0693,0.9367,0.98,3.6667
+SMOTE,FTP-Patator,0.0462,0.95,0.96,3.3333
+SMOTE,PortScan,0.0246,0.9533,0.9733,1.0
+SMOTE,SSH-Patator,0.0388,0.9467,0.9167,2.6667
+SMOTE,Web Attack - Brute Force,0.0365,1.0,0.9933,0.0
+SMOTE,Web Attack - XSS,0.0501,1.0,0.9667,1.6667
