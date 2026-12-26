@@ -1,0 +1,24 @@
+test_alias_01_schema_aliases_are_not_model_features (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_alias_01_schema_aliases_are_not_model_features) ... ok
+test_count_01_event_counts_bounded_by_packets (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_count_01_event_counts_bounded_by_packets) ... ok
+test_downup_01_ratio_integer_policy (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_downup_01_ratio_integer_policy) ... ok
+test_int_01_integer_lattice_and_negative_integer (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_int_01_integer_lattice_and_negative_integer) ... ok
+test_int_02_periodic_points_and_stationary_gradients (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_int_02_periodic_points_and_stationary_gradients) ... ok
+test_int_03_gradient_bound_independent_of_inverse_scale (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_int_03_gradient_bound_independent_of_inverse_scale) ... ok
+test_int_04_continuous_features_excluded (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_int_04_continuous_features_excluded) ... ok
+test_int_05_distance_alternative_is_finite_and_piecewise (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_int_05_distance_alternative_is_finite_and_piecewise) ... ok
+test_model_dimensions_and_disabled_weight (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_model_dimensions_and_disabled_weight) ... ok
+test_ord_01_order_constraints (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_ord_01_order_constraints) ... ok
+test_penalty_gradients_finite_and_stationary_points_expected (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_penalty_gradients_finite_and_stationary_points_expected) ... ok
+test_port_01_bounds (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_port_01_bounds) ... ok
+test_schema_order_and_unit_conversion (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_schema_order_and_unit_conversion) ... ok
+test_sent_01_init_window_sentinel_local_mask (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_sent_01_init_window_sentinel_local_mask) ... ok
+test_sent_02_only_incompatible_flow_iat_terms_masked (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_sent_02_only_incompatible_flow_iat_terms_masked) ... ok
+test_sent_03_upper_flow_iat_constraint_remains_active (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_sent_03_upper_flow_iat_constraint_remains_active) ... ok
+test_sub_01_subflow_difference_is_monitor_only (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_sub_01_subflow_difference_is_monitor_only) ... ok
+test_unit_01_inverse_scaler_once (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_unit_01_inverse_scaler_once) ... ok
+test_unit_02_second_inverse_is_not_identity (src.models.test_plausibility_penalties_v2.Bv2Fixtures.test_unit_02_second_inverse_is_not_identity) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.348s
+
+OK

@@ -1,0 +1,5 @@
+﻿check,result,evidence
+source masks Flow IAT Min=-1 from nonnegativity,yes,src/models/plausibility_penalties.py; cell-level mask
+source masks Flow IAT Min=-1 from lower Flow-IAT order only,yes,same source; Flow IAT Mean <= Flow IAT Max remains active
+other constraints disabled for sentinel row,no,"mask is per cell/pair, not row-wise"
+sentinel emitted by B synthetic set,0,corrected validation outputs

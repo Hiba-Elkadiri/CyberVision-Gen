@@ -1,0 +1,74 @@
+[
+  {
+    "class_id": "class_00",
+    "label_exact": "BENIGN",
+    "codepoints": "U+0042 U+0045 U+004E U+0049 U+0047 U+004E",
+    "utf8_hex": "42454e49474e"
+  },
+  {
+    "class_id": "class_01",
+    "label_exact": "Bot",
+    "codepoints": "U+0042 U+006F U+0074",
+    "utf8_hex": "426f74"
+  },
+  {
+    "class_id": "class_02",
+    "label_exact": "DDoS",
+    "codepoints": "U+0044 U+0044 U+006F U+0053",
+    "utf8_hex": "44446f53"
+  },
+  {
+    "class_id": "class_03",
+    "label_exact": "DoS GoldenEye",
+    "codepoints": "U+0044 U+006F U+0053 U+0020 U+0047 U+006F U+006C U+0064 U+0065 U+006E U+0045 U+0079 U+0065",
+    "utf8_hex": "446f5320476f6c64656e457965"
+  },
+  {
+    "class_id": "class_04",
+    "label_exact": "DoS Hulk",
+    "codepoints": "U+0044 U+006F U+0053 U+0020 U+0048 U+0075 U+006C U+006B",
+    "utf8_hex": "446f532048756c6b"
+  },
+  {
+    "class_id": "class_05",
+    "label_exact": "DoS Slowhttptest",
+    "codepoints": "U+0044 U+006F U+0053 U+0020 U+0053 U+006C U+006F U+0077 U+0068 U+0074 U+0074 U+0070 U+0074 U+0065 U+0073 U+0074",
+    "utf8_hex": "446f5320536c6f776874747074657374"
+  },
+  {
+    "class_id": "class_06",
+    "label_exact": "DoS slowloris",
+    "codepoints": "U+0044 U+006F U+0053 U+0020 U+0073 U+006C U+006F U+0077 U+006C U+006F U+0072 U+0069 U+0073",
+    "utf8_hex": "446f5320736c6f776c6f726973"
+  },
+  {
+    "class_id": "class_07",
+    "label_exact": "FTP-Patator",
+    "codepoints": "U+0046 U+0054 U+0050 U+002D U+0050 U+0061 U+0074 U+0061 U+0074 U+006F U+0072",
+    "utf8_hex": "4654502d50617461746f72"
+  },
+  {
+    "class_id": "class_08",
+    "label_exact": "PortScan",
+    "codepoints": "U+0050 U+006F U+0072 U+0074 U+0053 U+0063 U+0061 U+006E",
+    "utf8_hex": "506f72745363616e"
+  },
+  {
+    "class_id": "class_09",
+    "label_exact": "SSH-Patator",
+    "codepoints": "U+0053 U+0053 U+0048 U+002D U+0050 U+0061 U+0074 U+0061 U+0074 U+006F U+0072",
+    "utf8_hex": "5353482d50617461746f72"
+  },
+  {
+    "class_id": "class_10",
+    "label_exact": "Web Attack \ufffd Brute Force",
+    "codepoints": "U+0057 U+0065 U+0062 U+0020 U+0041 U+0074 U+0074 U+0061 U+0063 U+006B U+0020 U+FFFD U+0020 U+0042 U+0072 U+0075 U+0074 U+0065 U+0020 U+0046 U+006F U+0072 U+0063 U+0065",
+    "utf8_hex": "5765622041747461636b20efbfbd20427275746520466f726365"
+  },
+  {
+    "class_id": "class_11",
+    "label_exact": "Web Attack \ufffd XSS",
+    "codepoints": "U+0057 U+0065 U+0062 U+0020 U+0041 U+0074 U+0074 U+0061 U+0063 U+006B U+0020 U+FFFD U+0020 U+0058 U+0053 U+0053",
+    "utf8_hex": "5765622041747461636b20efbfbd20585353"
+  }
+]

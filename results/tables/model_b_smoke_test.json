@@ -1,0 +1,43 @@
+{
+  "rows_from_train_only": 24,
+  "train_rows_for_scale_estimation": 41686,
+  "classes_in_smoke_batch": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack � Brute Force",
+    "Web Attack � XSS"
+  ],
+  "batch_shape": [24, 64],
+  "critic_loss_finite": true,
+  "gradient_penalty_finite": true,
+  "generator_adversarial_finite": true,
+  "generator_total_finite": true,
+  "penalty_losses": {
+    "nonnegative": 126.0499111511616,
+    "integer": 0.473538906330025,
+    "bounds": 0.0011054231977479653,
+    "min_mean_max": 0.011254470990740853,
+    "deterministic_equalities": 1273.0670879967413
+  },
+  "audit_rates": {
+    "invalid_row_rate": 1.0,
+    "unresolved_sentinel_count": 0.0,
+    "violation_rate_nonnegative": 0.27956989247311825,
+    "violation_rate_integer": 0.9901960784313726,
+    "violation_rate_bounds": 0.1527777777777778,
+    "violation_rate_min_mean_max": 0.4010416666666667,
+    "violation_rate_deterministic_equalities": 1.0,
+    "violation_rate_count_le_packets": 0.8333333333333334,
+    "violation_rate_nonfinite": 0.0
+  },
+  "test_read": false,
+  "note": "Measured on one smoke-test run with train-only robust scales (IQR with standard-deviation floor fraction 1.0); no persistent model update was produced."
+}

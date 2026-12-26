@@ -1,0 +1,337 @@
+triplet,class_id,label_exact,state,state_definition,count,class_total,frequency,atol_native
+Forward Packet Length,class_00,BENIGN,0,both equal,769699,1320781,0.582760503065989,1e-06
+Forward Packet Length,class_00,BENIGN,1,min=mean < max,0,1320781,0.0,1e-06
+Forward Packet Length,class_00,BENIGN,2,min < mean=max,0,1320781,0.0,1e-06
+Forward Packet Length,class_00,BENIGN,3,strictly increasing,551082,1320781,0.417239496934011,1e-06
+Forward Packet Length,class_02,DDoS,0,both equal,27895,80650,0.34587724736515807,1e-06
+Forward Packet Length,class_02,DDoS,1,min=mean < max,0,80650,0.0,1e-06
+Forward Packet Length,class_02,DDoS,2,min < mean=max,0,80650,0.0,1e-06
+Forward Packet Length,class_02,DDoS,3,strictly increasing,52755,80650,0.6541227526348419,1e-06
+Backward Packet Length,class_00,BENIGN,0,both equal,892120,1320781,0.6754488442822845,1e-06
+Backward Packet Length,class_00,BENIGN,1,min=mean < max,0,1320781,0.0,1e-06
+Backward Packet Length,class_00,BENIGN,2,min < mean=max,0,1320781,0.0,1e-06
+Backward Packet Length,class_00,BENIGN,3,strictly increasing,428661,1320781,0.3245511557177155,1e-06
+Backward Packet Length,class_02,DDoS,0,both equal,27912,80650,0.34608803471791694,1e-06
+Backward Packet Length,class_02,DDoS,1,min=mean < max,0,80650,0.0,1e-06
+Backward Packet Length,class_02,DDoS,2,min < mean=max,0,80650,0.0,1e-06
+Backward Packet Length,class_02,DDoS,3,strictly increasing,52738,80650,0.6539119652820831,1e-06
+Packet Length,class_00,BENIGN,0,both equal,275560,1320781,0.2086341338950212,1e-06
+Packet Length,class_00,BENIGN,1,min=mean < max,0,1320781,0.0,1e-06
+Packet Length,class_00,BENIGN,2,min < mean=max,0,1320781,0.0,1e-06
+Packet Length,class_00,BENIGN,3,strictly increasing,1045221,1320781,0.7913658661049788,1e-06
+Packet Length,class_02,DDoS,0,both equal,27870,80650,0.34556726596404214,1e-06
+Packet Length,class_02,DDoS,1,min=mean < max,0,80650,0.0,1e-06
+Packet Length,class_02,DDoS,2,min < mean=max,0,80650,0.0,1e-06
+Packet Length,class_02,DDoS,3,strictly increasing,52780,80650,0.6544327340359578,1e-06
+Fwd IAT,class_00,BENIGN,0,both equal,779079,1320781,0.5898623617390014,1e-06
+Fwd IAT,class_00,BENIGN,1,min=mean < max,93,1320781,7.041288449788421e-05,1e-06
+Fwd IAT,class_00,BENIGN,2,min < mean=max,27,1320781,2.0442450338095416e-05,1e-06
+Fwd IAT,class_00,BENIGN,3,strictly increasing,541582,1320781,0.41004678292616265,1e-06
+Fwd IAT,class_02,DDoS,0,both equal,993,80650,0.012312461252324861,1e-06
+Fwd IAT,class_02,DDoS,1,min=mean < max,0,80650,0.0,1e-06
+Fwd IAT,class_02,DDoS,2,min < mean=max,0,80650,0.0,1e-06
+Fwd IAT,class_02,DDoS,3,strictly increasing,79657,80650,0.9876875387476751,1e-06
+Bwd IAT,class_00,BENIGN,0,both equal,895590,1320781,0.6780760777146249,1e-06
+Bwd IAT,class_00,BENIGN,1,min=mean < max,156,1320781,0.0001181119352867735,1e-06
+Bwd IAT,class_00,BENIGN,2,min < mean=max,89,1320781,6.738437333668488e-05,1e-06
+Bwd IAT,class_00,BENIGN,3,strictly increasing,424946,1320781,0.3217384259767516,1e-06
+Bwd IAT,class_02,DDoS,0,both equal,27911,80650,0.3460756354618723,1e-06
+Bwd IAT,class_02,DDoS,1,min=mean < max,0,80650,0.0,1e-06
+Bwd IAT,class_02,DDoS,2,min < mean=max,0,80650,0.0,1e-06
+Bwd IAT,class_02,DDoS,3,strictly increasing,52739,80650,0.6539243645381277,1e-06
+Active,class_00,BENIGN,0,both equal,1164797,1320781,0.8819001787578713,1e-06
+Active,class_00,BENIGN,1,min=mean < max,1,1320781,7.571277902998302e-07,1e-06
+Active,class_00,BENIGN,2,min < mean=max,0,1320781,0.0,1e-06
+Active,class_00,BENIGN,3,strictly increasing,155983,1320781,0.1180990641143384,1e-06
+Active,class_02,DDoS,0,both equal,80650,80650,1.0,1e-06
+Active,class_02,DDoS,1,min=mean < max,0,80650,0.0,1e-06
+Active,class_02,DDoS,2,min < mean=max,0,80650,0.0,1e-06
+Active,class_02,DDoS,3,strictly increasing,0,80650,0.0,1e-06
+Idle,class_00,BENIGN,0,both equal,1170728,1320781,0.8863907036821396,1e-06
+Idle,class_00,BENIGN,1,min=mean < max,1726,1320781,0.0013068025660575068,1e-06
+Idle,class_00,BENIGN,2,min < mean=max,31423,1320781,0.023791226554591562,1e-06
+Idle,class_00,BENIGN,3,strictly increasing,116904,1320781,0.08851126719721135,1e-06
+Idle,class_02,DDoS,0,both equal,72573,80650,0.8998512089274644,1e-06
+Idle,class_02,DDoS,1,min=mean < max,0,80650,0.0,1e-06
+Idle,class_02,DDoS,2,min < mean=max,0,80650,0.0,1e-06
+Idle,class_02,DDoS,3,strictly increasing,8077,80650,0.10014879107253565,1e-06
+Forward Packet Length,class_08,PortScan,0,both equal,56820,57216,0.9930788590604027,1e-06
+Forward Packet Length,class_08,PortScan,1,min=mean < max,0,57216,0.0,1e-06
+Forward Packet Length,class_08,PortScan,2,min < mean=max,0,57216,0.0,1e-06
+Forward Packet Length,class_08,PortScan,3,strictly increasing,396,57216,0.006921140939597316,1e-06
+Backward Packet Length,class_08,PortScan,0,both equal,57163,57216,0.9990736856823266,1e-06
+Backward Packet Length,class_08,PortScan,1,min=mean < max,0,57216,0.0,1e-06
+Backward Packet Length,class_08,PortScan,2,min < mean=max,0,57216,0.0,1e-06
+Backward Packet Length,class_08,PortScan,3,strictly increasing,53,57216,0.0009263143176733781,1e-06
+Packet Length,class_08,PortScan,0,both equal,251,57216,0.004386884787472036,1e-06
+Packet Length,class_08,PortScan,1,min=mean < max,0,57216,0.0,1e-06
+Packet Length,class_08,PortScan,2,min < mean=max,0,57216,0.0,1e-06
+Packet Length,class_08,PortScan,3,strictly increasing,56965,57216,0.9956131152125279,1e-06
+Fwd IAT,class_08,PortScan,0,both equal,56915,57216,0.9947392337807607,1e-06
+Fwd IAT,class_08,PortScan,1,min=mean < max,0,57216,0.0,1e-06
+Fwd IAT,class_08,PortScan,2,min < mean=max,0,57216,0.0,1e-06
+Fwd IAT,class_08,PortScan,3,strictly increasing,301,57216,0.005260766219239373,1e-06
+Bwd IAT,class_08,PortScan,0,both equal,57183,57216,0.9994232382550335,1e-06
+Bwd IAT,class_08,PortScan,1,min=mean < max,0,57216,0.0,1e-06
+Bwd IAT,class_08,PortScan,2,min < mean=max,0,57216,0.0,1e-06
+Bwd IAT,class_08,PortScan,3,strictly increasing,33,57216,0.000576761744966443,1e-06
+Active,class_08,PortScan,0,both equal,57216,57216,1.0,1e-06
+Active,class_08,PortScan,1,min=mean < max,0,57216,0.0,1e-06
+Active,class_08,PortScan,2,min < mean=max,0,57216,0.0,1e-06
+Active,class_08,PortScan,3,strictly increasing,0,57216,0.0,1e-06
+Idle,class_08,PortScan,0,both equal,57216,57216,1.0,1e-06
+Idle,class_08,PortScan,1,min=mean < max,0,57216,0.0,1e-06
+Idle,class_08,PortScan,2,min < mean=max,0,57216,0.0,1e-06
+Idle,class_08,PortScan,3,strictly increasing,0,57216,0.0,1e-06
+Forward Packet Length,class_01,Bot,0,both equal,606,1230,0.4926829268292683,1e-06
+Forward Packet Length,class_01,Bot,1,min=mean < max,0,1230,0.0,1e-06
+Forward Packet Length,class_01,Bot,2,min < mean=max,0,1230,0.0,1e-06
+Forward Packet Length,class_01,Bot,3,strictly increasing,624,1230,0.5073170731707317,1e-06
+Backward Packet Length,class_01,Bot,0,both equal,606,1230,0.4926829268292683,1e-06
+Backward Packet Length,class_01,Bot,1,min=mean < max,0,1230,0.0,1e-06
+Backward Packet Length,class_01,Bot,2,min < mean=max,0,1230,0.0,1e-06
+Backward Packet Length,class_01,Bot,3,strictly increasing,624,1230,0.5073170731707317,1e-06
+Packet Length,class_01,Bot,0,both equal,606,1230,0.4926829268292683,1e-06
+Packet Length,class_01,Bot,1,min=mean < max,0,1230,0.0,1e-06
+Packet Length,class_01,Bot,2,min < mean=max,0,1230,0.0,1e-06
+Packet Length,class_01,Bot,3,strictly increasing,624,1230,0.5073170731707317,1e-06
+Fwd IAT,class_01,Bot,0,both equal,606,1230,0.4926829268292683,1e-06
+Fwd IAT,class_01,Bot,1,min=mean < max,0,1230,0.0,1e-06
+Fwd IAT,class_01,Bot,2,min < mean=max,0,1230,0.0,1e-06
+Fwd IAT,class_01,Bot,3,strictly increasing,624,1230,0.5073170731707317,1e-06
+Bwd IAT,class_01,Bot,0,both equal,606,1230,0.4926829268292683,1e-06
+Bwd IAT,class_01,Bot,1,min=mean < max,0,1230,0.0,1e-06
+Bwd IAT,class_01,Bot,2,min < mean=max,0,1230,0.0,1e-06
+Bwd IAT,class_01,Bot,3,strictly increasing,624,1230,0.5073170731707317,1e-06
+Active,class_01,Bot,0,both equal,1229,1230,0.9991869918699187,1e-06
+Active,class_01,Bot,1,min=mean < max,0,1230,0.0,1e-06
+Active,class_01,Bot,2,min < mean=max,0,1230,0.0,1e-06
+Active,class_01,Bot,3,strictly increasing,1,1230,0.0008130081300813008,1e-06
+Idle,class_01,Bot,0,both equal,1229,1230,0.9991869918699187,1e-06
+Idle,class_01,Bot,1,min=mean < max,0,1230,0.0,1e-06
+Idle,class_01,Bot,2,min < mean=max,1,1230,0.0008130081300813008,1e-06
+Idle,class_01,Bot,3,strictly increasing,0,1230,0.0,1e-06
+Forward Packet Length,class_10,Web Attack � Brute Force,0,both equal,830,926,0.896328293736501,1e-06
+Forward Packet Length,class_10,Web Attack � Brute Force,1,min=mean < max,0,926,0.0,1e-06
+Forward Packet Length,class_10,Web Attack � Brute Force,2,min < mean=max,0,926,0.0,1e-06
+Forward Packet Length,class_10,Web Attack � Brute Force,3,strictly increasing,96,926,0.10367170626349892,1e-06
+Backward Packet Length,class_10,Web Attack � Brute Force,0,both equal,830,926,0.896328293736501,1e-06
+Backward Packet Length,class_10,Web Attack � Brute Force,1,min=mean < max,0,926,0.0,1e-06
+Backward Packet Length,class_10,Web Attack � Brute Force,2,min < mean=max,0,926,0.0,1e-06
+Backward Packet Length,class_10,Web Attack � Brute Force,3,strictly increasing,96,926,0.10367170626349892,1e-06
+Packet Length,class_10,Web Attack � Brute Force,0,both equal,830,926,0.896328293736501,1e-06
+Packet Length,class_10,Web Attack � Brute Force,1,min=mean < max,0,926,0.0,1e-06
+Packet Length,class_10,Web Attack � Brute Force,2,min < mean=max,0,926,0.0,1e-06
+Packet Length,class_10,Web Attack � Brute Force,3,strictly increasing,96,926,0.10367170626349892,1e-06
+Fwd IAT,class_10,Web Attack � Brute Force,0,both equal,74,926,0.07991360691144708,1e-06
+Fwd IAT,class_10,Web Attack � Brute Force,1,min=mean < max,0,926,0.0,1e-06
+Fwd IAT,class_10,Web Attack � Brute Force,2,min < mean=max,0,926,0.0,1e-06
+Fwd IAT,class_10,Web Attack � Brute Force,3,strictly increasing,852,926,0.9200863930885529,1e-06
+Bwd IAT,class_10,Web Attack � Brute Force,0,both equal,830,926,0.896328293736501,1e-06
+Bwd IAT,class_10,Web Attack � Brute Force,1,min=mean < max,0,926,0.0,1e-06
+Bwd IAT,class_10,Web Attack � Brute Force,2,min < mean=max,0,926,0.0,1e-06
+Bwd IAT,class_10,Web Attack � Brute Force,3,strictly increasing,96,926,0.10367170626349892,1e-06
+Active,class_10,Web Attack � Brute Force,0,both equal,926,926,1.0,1e-06
+Active,class_10,Web Attack � Brute Force,1,min=mean < max,0,926,0.0,1e-06
+Active,class_10,Web Attack � Brute Force,2,min < mean=max,0,926,0.0,1e-06
+Active,class_10,Web Attack � Brute Force,3,strictly increasing,0,926,0.0,1e-06
+Idle,class_10,Web Attack � Brute Force,0,both equal,926,926,1.0,1e-06
+Idle,class_10,Web Attack � Brute Force,1,min=mean < max,0,926,0.0,1e-06
+Idle,class_10,Web Attack � Brute Force,2,min < mean=max,0,926,0.0,1e-06
+Idle,class_10,Web Attack � Brute Force,3,strictly increasing,0,926,0.0,1e-06
+Forward Packet Length,class_11,Web Attack � XSS,0,both equal,397,410,0.9682926829268292,1e-06
+Forward Packet Length,class_11,Web Attack � XSS,1,min=mean < max,0,410,0.0,1e-06
+Forward Packet Length,class_11,Web Attack � XSS,2,min < mean=max,0,410,0.0,1e-06
+Forward Packet Length,class_11,Web Attack � XSS,3,strictly increasing,13,410,0.03170731707317073,1e-06
+Backward Packet Length,class_11,Web Attack � XSS,0,both equal,397,410,0.9682926829268292,1e-06
+Backward Packet Length,class_11,Web Attack � XSS,1,min=mean < max,0,410,0.0,1e-06
+Backward Packet Length,class_11,Web Attack � XSS,2,min < mean=max,0,410,0.0,1e-06
+Backward Packet Length,class_11,Web Attack � XSS,3,strictly increasing,13,410,0.03170731707317073,1e-06
+Packet Length,class_11,Web Attack � XSS,0,both equal,397,410,0.9682926829268292,1e-06
+Packet Length,class_11,Web Attack � XSS,1,min=mean < max,0,410,0.0,1e-06
+Packet Length,class_11,Web Attack � XSS,2,min < mean=max,0,410,0.0,1e-06
+Packet Length,class_11,Web Attack � XSS,3,strictly increasing,13,410,0.03170731707317073,1e-06
+Fwd IAT,class_11,Web Attack � XSS,0,both equal,15,410,0.036585365853658534,1e-06
+Fwd IAT,class_11,Web Attack � XSS,1,min=mean < max,0,410,0.0,1e-06
+Fwd IAT,class_11,Web Attack � XSS,2,min < mean=max,0,410,0.0,1e-06
+Fwd IAT,class_11,Web Attack � XSS,3,strictly increasing,395,410,0.9634146341463414,1e-06
+Bwd IAT,class_11,Web Attack � XSS,0,both equal,397,410,0.9682926829268292,1e-06
+Bwd IAT,class_11,Web Attack � XSS,1,min=mean < max,0,410,0.0,1e-06
+Bwd IAT,class_11,Web Attack � XSS,2,min < mean=max,0,410,0.0,1e-06
+Bwd IAT,class_11,Web Attack � XSS,3,strictly increasing,13,410,0.03170731707317073,1e-06
+Active,class_11,Web Attack � XSS,0,both equal,410,410,1.0,1e-06
+Active,class_11,Web Attack � XSS,1,min=mean < max,0,410,0.0,1e-06
+Active,class_11,Web Attack � XSS,2,min < mean=max,0,410,0.0,1e-06
+Active,class_11,Web Attack � XSS,3,strictly increasing,0,410,0.0,1e-06
+Idle,class_11,Web Attack � XSS,0,both equal,410,410,1.0,1e-06
+Idle,class_11,Web Attack � XSS,1,min=mean < max,0,410,0.0,1e-06
+Idle,class_11,Web Attack � XSS,2,min < mean=max,0,410,0.0,1e-06
+Idle,class_11,Web Attack � XSS,3,strictly increasing,0,410,0.0,1e-06
+Forward Packet Length,class_07,FTP-Patator,0,both equal,7,3738,0.0018726591760299626,1e-06
+Forward Packet Length,class_07,FTP-Patator,1,min=mean < max,0,3738,0.0,1e-06
+Forward Packet Length,class_07,FTP-Patator,2,min < mean=max,0,3738,0.0,1e-06
+Forward Packet Length,class_07,FTP-Patator,3,strictly increasing,3731,3738,0.99812734082397,1e-06
+Backward Packet Length,class_07,FTP-Patator,0,both equal,1359,3738,0.3635634028892456,1e-06
+Backward Packet Length,class_07,FTP-Patator,1,min=mean < max,0,3738,0.0,1e-06
+Backward Packet Length,class_07,FTP-Patator,2,min < mean=max,0,3738,0.0,1e-06
+Backward Packet Length,class_07,FTP-Patator,3,strictly increasing,2379,3738,0.6364365971107544,1e-06
+Packet Length,class_07,FTP-Patator,0,both equal,7,3738,0.0018726591760299626,1e-06
+Packet Length,class_07,FTP-Patator,1,min=mean < max,0,3738,0.0,1e-06
+Packet Length,class_07,FTP-Patator,2,min < mean=max,0,3738,0.0,1e-06
+Packet Length,class_07,FTP-Patator,3,strictly increasing,3731,3738,0.99812734082397,1e-06
+Fwd IAT,class_07,FTP-Patator,0,both equal,1358,3738,0.36329588014981273,1e-06
+Fwd IAT,class_07,FTP-Patator,1,min=mean < max,0,3738,0.0,1e-06
+Fwd IAT,class_07,FTP-Patator,2,min < mean=max,0,3738,0.0,1e-06
+Fwd IAT,class_07,FTP-Patator,3,strictly increasing,2380,3738,0.6367041198501873,1e-06
+Bwd IAT,class_07,FTP-Patator,0,both equal,1359,3738,0.3635634028892456,1e-06
+Bwd IAT,class_07,FTP-Patator,1,min=mean < max,0,3738,0.0,1e-06
+Bwd IAT,class_07,FTP-Patator,2,min < mean=max,0,3738,0.0,1e-06
+Bwd IAT,class_07,FTP-Patator,3,strictly increasing,2379,3738,0.6364365971107544,1e-06
+Active,class_07,FTP-Patator,0,both equal,3738,3738,1.0,1e-06
+Active,class_07,FTP-Patator,1,min=mean < max,0,3738,0.0,1e-06
+Active,class_07,FTP-Patator,2,min < mean=max,0,3738,0.0,1e-06
+Active,class_07,FTP-Patator,3,strictly increasing,0,3738,0.0,1e-06
+Idle,class_07,FTP-Patator,0,both equal,3738,3738,1.0,1e-06
+Idle,class_07,FTP-Patator,1,min=mean < max,0,3738,0.0,1e-06
+Idle,class_07,FTP-Patator,2,min < mean=max,0,3738,0.0,1e-06
+Idle,class_07,FTP-Patator,3,strictly increasing,0,3738,0.0,1e-06
+Forward Packet Length,class_09,SSH-Patator,0,both equal,179,2028,0.08826429980276135,1e-06
+Forward Packet Length,class_09,SSH-Patator,1,min=mean < max,0,2028,0.0,1e-06
+Forward Packet Length,class_09,SSH-Patator,2,min < mean=max,0,2028,0.0,1e-06
+Forward Packet Length,class_09,SSH-Patator,3,strictly increasing,1849,2028,0.9117357001972387,1e-06
+Backward Packet Length,class_09,SSH-Patator,0,both equal,196,2028,0.09664694280078895,1e-06
+Backward Packet Length,class_09,SSH-Patator,1,min=mean < max,0,2028,0.0,1e-06
+Backward Packet Length,class_09,SSH-Patator,2,min < mean=max,0,2028,0.0,1e-06
+Backward Packet Length,class_09,SSH-Patator,3,strictly increasing,1832,2028,0.903353057199211,1e-06
+Packet Length,class_09,SSH-Patator,0,both equal,178,2028,0.08777120315581854,1e-06
+Packet Length,class_09,SSH-Patator,1,min=mean < max,0,2028,0.0,1e-06
+Packet Length,class_09,SSH-Patator,2,min < mean=max,0,2028,0.0,1e-06
+Packet Length,class_09,SSH-Patator,3,strictly increasing,1850,2028,0.9122287968441815,1e-06
+Fwd IAT,class_09,SSH-Patator,0,both equal,186,2028,0.09171597633136094,1e-06
+Fwd IAT,class_09,SSH-Patator,1,min=mean < max,0,2028,0.0,1e-06
+Fwd IAT,class_09,SSH-Patator,2,min < mean=max,0,2028,0.0,1e-06
+Fwd IAT,class_09,SSH-Patator,3,strictly increasing,1842,2028,0.908284023668639,1e-06
+Bwd IAT,class_09,SSH-Patator,0,both equal,194,2028,0.09566074950690336,1e-06
+Bwd IAT,class_09,SSH-Patator,1,min=mean < max,0,2028,0.0,1e-06
+Bwd IAT,class_09,SSH-Patator,2,min < mean=max,0,2028,0.0,1e-06
+Bwd IAT,class_09,SSH-Patator,3,strictly increasing,1834,2028,0.9043392504930966,1e-06
+Active,class_09,SSH-Patator,0,both equal,2028,2028,1.0,1e-06
+Active,class_09,SSH-Patator,1,min=mean < max,0,2028,0.0,1e-06
+Active,class_09,SSH-Patator,2,min < mean=max,0,2028,0.0,1e-06
+Active,class_09,SSH-Patator,3,strictly increasing,0,2028,0.0,1e-06
+Idle,class_09,SSH-Patator,0,both equal,2028,2028,1.0,1e-06
+Idle,class_09,SSH-Patator,1,min=mean < max,0,2028,0.0,1e-06
+Idle,class_09,SSH-Patator,2,min < mean=max,0,2028,0.0,1e-06
+Idle,class_09,SSH-Patator,3,strictly increasing,0,2028,0.0,1e-06
+Forward Packet Length,class_06,DoS slowloris,0,both equal,1915,3392,0.5645636792452831,1e-06
+Forward Packet Length,class_06,DoS slowloris,1,min=mean < max,0,3392,0.0,1e-06
+Forward Packet Length,class_06,DoS slowloris,2,min < mean=max,0,3392,0.0,1e-06
+Forward Packet Length,class_06,DoS slowloris,3,strictly increasing,1477,3392,0.435436320754717,1e-06
+Backward Packet Length,class_06,DoS slowloris,0,both equal,2286,3392,0.6739386792452831,1e-06
+Backward Packet Length,class_06,DoS slowloris,1,min=mean < max,0,3392,0.0,1e-06
+Backward Packet Length,class_06,DoS slowloris,2,min < mean=max,0,3392,0.0,1e-06
+Backward Packet Length,class_06,DoS slowloris,3,strictly increasing,1106,3392,0.326061320754717,1e-06
+Packet Length,class_06,DoS slowloris,0,both equal,1074,3392,0.31662735849056606,1e-06
+Packet Length,class_06,DoS slowloris,1,min=mean < max,0,3392,0.0,1e-06
+Packet Length,class_06,DoS slowloris,2,min < mean=max,0,3392,0.0,1e-06
+Packet Length,class_06,DoS slowloris,3,strictly increasing,2318,3392,0.683372641509434,1e-06
+Fwd IAT,class_06,DoS slowloris,0,both equal,849,3392,0.2502948113207547,1e-06
+Fwd IAT,class_06,DoS slowloris,1,min=mean < max,0,3392,0.0,1e-06
+Fwd IAT,class_06,DoS slowloris,2,min < mean=max,0,3392,0.0,1e-06
+Fwd IAT,class_06,DoS slowloris,3,strictly increasing,2543,3392,0.7497051886792453,1e-06
+Bwd IAT,class_06,DoS slowloris,0,both equal,2057,3392,0.6064268867924528,1e-06
+Bwd IAT,class_06,DoS slowloris,1,min=mean < max,0,3392,0.0,1e-06
+Bwd IAT,class_06,DoS slowloris,2,min < mean=max,0,3392,0.0,1e-06
+Bwd IAT,class_06,DoS slowloris,3,strictly increasing,1335,3392,0.3935731132075472,1e-06
+Active,class_06,DoS slowloris,0,both equal,2246,3392,0.6621462264150944,1e-06
+Active,class_06,DoS slowloris,1,min=mean < max,0,3392,0.0,1e-06
+Active,class_06,DoS slowloris,2,min < mean=max,0,3392,0.0,1e-06
+Active,class_06,DoS slowloris,3,strictly increasing,1146,3392,0.33785377358490565,1e-06
+Idle,class_06,DoS slowloris,0,both equal,2246,3392,0.6621462264150944,1e-06
+Idle,class_06,DoS slowloris,1,min=mean < max,0,3392,0.0,1e-06
+Idle,class_06,DoS slowloris,2,min < mean=max,0,3392,0.0,1e-06
+Idle,class_06,DoS slowloris,3,strictly increasing,1146,3392,0.33785377358490565,1e-06
+Forward Packet Length,class_04,DoS Hulk,0,both equal,3940,108895,0.03618164286698196,1e-06
+Forward Packet Length,class_04,DoS Hulk,1,min=mean < max,0,108895,0.0,1e-06
+Forward Packet Length,class_04,DoS Hulk,2,min < mean=max,0,108895,0.0,1e-06
+Forward Packet Length,class_04,DoS Hulk,3,strictly increasing,104955,108895,0.963818357133018,1e-06
+Forward Packet Length,class_05,DoS Slowhttptest,0,both equal,2026,3293,0.6152444579410872,1e-06
+Forward Packet Length,class_05,DoS Slowhttptest,1,min=mean < max,0,3293,0.0,1e-06
+Forward Packet Length,class_05,DoS Slowhttptest,2,min < mean=max,0,3293,0.0,1e-06
+Forward Packet Length,class_05,DoS Slowhttptest,3,strictly increasing,1267,3293,0.3847555420589128,1e-06
+Backward Packet Length,class_04,DoS Hulk,0,both equal,3317,108895,0.030460535378116535,1e-06
+Backward Packet Length,class_04,DoS Hulk,1,min=mean < max,0,108895,0.0,1e-06
+Backward Packet Length,class_04,DoS Hulk,2,min < mean=max,0,108895,0.0,1e-06
+Backward Packet Length,class_04,DoS Hulk,3,strictly increasing,105578,108895,0.9695394646218835,1e-06
+Backward Packet Length,class_05,DoS Slowhttptest,0,both equal,2936,3293,0.8915882174309141,1e-06
+Backward Packet Length,class_05,DoS Slowhttptest,1,min=mean < max,0,3293,0.0,1e-06
+Backward Packet Length,class_05,DoS Slowhttptest,2,min < mean=max,0,3293,0.0,1e-06
+Backward Packet Length,class_05,DoS Slowhttptest,3,strictly increasing,357,3293,0.10841178256908594,1e-06
+Packet Length,class_04,DoS Hulk,0,both equal,1522,108895,0.013976766610037192,1e-06
+Packet Length,class_04,DoS Hulk,1,min=mean < max,0,108895,0.0,1e-06
+Packet Length,class_04,DoS Hulk,2,min < mean=max,0,108895,0.0,1e-06
+Packet Length,class_04,DoS Hulk,3,strictly increasing,107373,108895,0.9860232333899628,1e-06
+Packet Length,class_05,DoS Slowhttptest,0,both equal,1743,3293,0.5293045854843608,1e-06
+Packet Length,class_05,DoS Slowhttptest,1,min=mean < max,0,3293,0.0,1e-06
+Packet Length,class_05,DoS Slowhttptest,2,min < mean=max,0,3293,0.0,1e-06
+Packet Length,class_05,DoS Slowhttptest,3,strictly increasing,1550,3293,0.47069541451563923,1e-06
+Fwd IAT,class_04,DoS Hulk,0,both equal,3452,108895,0.03170026172000551,1e-06
+Fwd IAT,class_04,DoS Hulk,1,min=mean < max,0,108895,0.0,1e-06
+Fwd IAT,class_04,DoS Hulk,2,min < mean=max,0,108895,0.0,1e-06
+Fwd IAT,class_04,DoS Hulk,3,strictly increasing,105443,108895,0.9682997382799945,1e-06
+Fwd IAT,class_05,DoS Slowhttptest,0,both equal,732,3293,0.22228970543577284,1e-06
+Fwd IAT,class_05,DoS Slowhttptest,1,min=mean < max,0,3293,0.0,1e-06
+Fwd IAT,class_05,DoS Slowhttptest,2,min < mean=max,0,3293,0.0,1e-06
+Fwd IAT,class_05,DoS Slowhttptest,3,strictly increasing,2561,3293,0.7777102945642271,1e-06
+Bwd IAT,class_04,DoS Hulk,0,both equal,4083,108895,0.03749483447357546,1e-06
+Bwd IAT,class_04,DoS Hulk,1,min=mean < max,0,108895,0.0,1e-06
+Bwd IAT,class_04,DoS Hulk,2,min < mean=max,0,108895,0.0,1e-06
+Bwd IAT,class_04,DoS Hulk,3,strictly increasing,104812,108895,0.9625051655264245,1e-06
+Bwd IAT,class_05,DoS Slowhttptest,0,both equal,2253,3293,0.6841785605830549,1e-06
+Bwd IAT,class_05,DoS Slowhttptest,1,min=mean < max,0,3293,0.0,1e-06
+Bwd IAT,class_05,DoS Slowhttptest,2,min < mean=max,0,3293,0.0,1e-06
+Bwd IAT,class_05,DoS Slowhttptest,3,strictly increasing,1040,3293,0.315821439416945,1e-06
+Active,class_04,DoS Hulk,0,both equal,108895,108895,1.0,1e-06
+Active,class_04,DoS Hulk,1,min=mean < max,0,108895,0.0,1e-06
+Active,class_04,DoS Hulk,2,min < mean=max,0,108895,0.0,1e-06
+Active,class_04,DoS Hulk,3,strictly increasing,0,108895,0.0,1e-06
+Active,class_05,DoS Slowhttptest,0,both equal,3149,3293,0.9562708776191923,1e-06
+Active,class_05,DoS Slowhttptest,1,min=mean < max,0,3293,0.0,1e-06
+Active,class_05,DoS Slowhttptest,2,min < mean=max,0,3293,0.0,1e-06
+Active,class_05,DoS Slowhttptest,3,strictly increasing,144,3293,0.043729122380807776,1e-06
+Idle,class_04,DoS Hulk,0,both equal,106826,108895,0.9810000459157905,1e-06
+Idle,class_04,DoS Hulk,1,min=mean < max,0,108895,0.0,1e-06
+Idle,class_04,DoS Hulk,2,min < mean=max,0,108895,0.0,1e-06
+Idle,class_04,DoS Hulk,3,strictly increasing,2069,108895,0.01899995408420956,1e-06
+Idle,class_05,DoS Slowhttptest,0,both equal,1607,3293,0.4880048587913757,1e-06
+Idle,class_05,DoS Slowhttptest,1,min=mean < max,0,3293,0.0,1e-06
+Idle,class_05,DoS Slowhttptest,2,min < mean=max,0,3293,0.0,1e-06
+Idle,class_05,DoS Slowhttptest,3,strictly increasing,1686,3293,0.5119951412086243,1e-06
+Forward Packet Length,class_03,DoS GoldenEye,0,both equal,1905,6480,0.29398148148148145,1e-06
+Forward Packet Length,class_03,DoS GoldenEye,1,min=mean < max,0,6480,0.0,1e-06
+Forward Packet Length,class_03,DoS GoldenEye,2,min < mean=max,0,6480,0.0,1e-06
+Forward Packet Length,class_03,DoS GoldenEye,3,strictly increasing,4575,6480,0.7060185185185185,1e-06
+Backward Packet Length,class_03,DoS GoldenEye,0,both equal,1970,6480,0.30401234567901236,1e-06
+Backward Packet Length,class_03,DoS GoldenEye,1,min=mean < max,0,6480,0.0,1e-06
+Backward Packet Length,class_03,DoS GoldenEye,2,min < mean=max,0,6480,0.0,1e-06
+Backward Packet Length,class_03,DoS GoldenEye,3,strictly increasing,4510,6480,0.6959876543209876,1e-06
+Packet Length,class_03,DoS GoldenEye,0,both equal,1905,6480,0.29398148148148145,1e-06
+Packet Length,class_03,DoS GoldenEye,1,min=mean < max,0,6480,0.0,1e-06
+Packet Length,class_03,DoS GoldenEye,2,min < mean=max,0,6480,0.0,1e-06
+Packet Length,class_03,DoS GoldenEye,3,strictly increasing,4575,6480,0.7060185185185185,1e-06
+Fwd IAT,class_03,DoS GoldenEye,0,both equal,1968,6480,0.3037037037037037,1e-06
+Fwd IAT,class_03,DoS GoldenEye,1,min=mean < max,0,6480,0.0,1e-06
+Fwd IAT,class_03,DoS GoldenEye,2,min < mean=max,0,6480,0.0,1e-06
+Fwd IAT,class_03,DoS GoldenEye,3,strictly increasing,4512,6480,0.6962962962962963,1e-06
+Bwd IAT,class_03,DoS GoldenEye,0,both equal,1970,6480,0.30401234567901236,1e-06
+Bwd IAT,class_03,DoS GoldenEye,1,min=mean < max,0,6480,0.0,1e-06
+Bwd IAT,class_03,DoS GoldenEye,2,min < mean=max,0,6480,0.0,1e-06
+Bwd IAT,class_03,DoS GoldenEye,3,strictly increasing,4510,6480,0.6959876543209876,1e-06
+Active,class_03,DoS GoldenEye,0,both equal,6432,6480,0.9925925925925926,1e-06
+Active,class_03,DoS GoldenEye,1,min=mean < max,0,6480,0.0,1e-06
+Active,class_03,DoS GoldenEye,2,min < mean=max,0,6480,0.0,1e-06
+Active,class_03,DoS GoldenEye,3,strictly increasing,48,6480,0.007407407407407408,1e-06
+Idle,class_03,DoS GoldenEye,0,both equal,6416,6480,0.9901234567901235,1e-06
+Idle,class_03,DoS GoldenEye,1,min=mean < max,0,6480,0.0,1e-06
+Idle,class_03,DoS GoldenEye,2,min < mean=max,0,6480,0.0,1e-06
+Idle,class_03,DoS GoldenEye,3,strictly increasing,64,6480,0.009876543209876543,1e-06

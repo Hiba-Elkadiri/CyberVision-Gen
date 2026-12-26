@@ -1,0 +1,8 @@
+family,A0_violation_hits,B_violation_hits,delta_B_minus_A0
+bornes,1078,238,-840
+comptes ≤ paquets (audit),3316,960,-2356
+intégralité,34656,40463,5807
+ordre min ≤ moyenne ≤ max,4969,4620,-349
+valeurs non finies,0,0,0
+valeurs négatives,28090,15173,-12917
+égalités déterministes,6000,6000,0

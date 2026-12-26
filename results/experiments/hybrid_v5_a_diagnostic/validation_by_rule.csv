@@ -1,0 +1,12 @@
+rule_type,hard_constraint,violations,rule_instances
+audit_event_count_upper_bound,False,0,4
+bounds,True,1,1
+bounds_with_sentinel,True,0,2
+empirical_relation_monitor,False,223,4
+integer,True,0,33
+nonfinite,True,0,61
+nonnegative,True,529,58
+nonnegative_unresolved_sentinel,True,8,1
+ordered_min_mean_max,True,60,8
+sentinel_allowed,False,0,2
+sentinel_unresolved,False,0,1

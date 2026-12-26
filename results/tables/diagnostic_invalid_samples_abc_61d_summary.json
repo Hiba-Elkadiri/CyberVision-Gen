@@ -1,0 +1,803 @@
+{
+  "diagnostic_id": "diagnostic_invalid_samples_abc_61d",
+  "train_test_policy": {
+    "train_fit_read": true,
+    "train_monitor_read": true,
+    "test_read": false,
+    "training_or_optimizer_step": false,
+    "checkpoint_modified": false,
+    "post_generation_repair": false,
+    "synthetic_dataset_exported": false
+  },
+  "sample_design": {
+    "real_rows_per_class_per_partition": 100,
+    "generated_rows_per_class_per_model": 100,
+    "class_count": 12,
+    "partition_full_audits": [
+      "train_fit_full",
+      "train_monitor_full"
+    ],
+    "generated_sample_seed_base": 920261219
+  },
+  "feature_order": {
+    "metadata_equals_schema": true,
+    "checkpoint_feature_match": {
+      "A61": true,
+      "Bv2_2": true,
+      "C61": true
+    },
+    "feature_count": 61,
+    "features_unique": true
+  },
+  "pilot_checkpoints": {
+    "A61": {
+      "path": "models/pilots/model_a_61d_cpu_pilot_v1_epoch_003.pt",
+      "sha256_before": "33642d4b4a5b6e09958f0d0f7bf6ec51b47269602364aab08914cc97ce99f5e3",
+      "feature_count": 61,
+      "class_count": 12,
+      "epoch": 3,
+      "optimizer_step_count": 30,
+      "seed": 81231,
+      "class_frequency_reference": null
+    },
+    "Bv2_2": {
+      "path": "models/pilots/model_b_v2_2_61d_cpu_pilot_v1_epoch_003.pt",
+      "sha256_before": "938770336f2b55892af6a177955c8c858101fcc6bd5967dcfb0c5a73049ea72a",
+      "feature_count": 61,
+      "class_count": 12,
+      "epoch": 3,
+      "optimizer_step_count": 30,
+      "seed": 81231,
+      "class_frequency_reference": null
+    },
+    "C61": {
+      "path": "models/pilots/model_c_61d_cpu_pilot_v2_epoch_003.pt",
+      "sha256_before": "1bfe98cbe4cfe300562c67c7c0bd34d3f26528e0768a7e5014afebf0e9d6d7d0",
+      "feature_count": 61,
+      "class_count": 12,
+      "epoch": 3,
+      "optimizer_step_count": 30,
+      "seed": 81231,
+      "class_frequency_reference": "full_train_fit_metadata"
+    }
+  },
+  "full_real_partition_audits": [
+    {
+      "source": "train_fit_full",
+      "rows": 1589039,
+      "invalid_rows": 205,
+      "invalid_rate": 0.00012900879084780172,
+      "class_counts": {
+        "BENIGN": 1320781,
+        "DDoS": 80650,
+        "PortScan": 57216,
+        "Bot": 1230,
+        "Web Attack � Brute Force": 926,
+        "Web Attack � XSS": 410,
+        "FTP-Patator": 3738,
+        "SSH-Patator": 2028,
+        "DoS slowloris": 3392,
+        "DoS Slowhttptest": 3293,
+        "DoS Hulk": 108895,
+        "DoS GoldenEye": 6480
+      },
+      "class_invalid": {
+        "BENIGN": [
+          187,
+          1320781
+        ],
+        "DDoS": [
+          2,
+          80650
+        ],
+        "PortScan": [
+          0,
+          57216
+        ],
+        "Bot": [
+          0,
+          1230
+        ],
+        "Web Attack � Brute Force": [
+          0,
+          926
+        ],
+        "Web Attack � XSS": [
+          0,
+          410
+        ],
+        "FTP-Patator": [
+          0,
+          3738
+        ],
+        "SSH-Patator": [
+          0,
+          2028
+        ],
+        "DoS slowloris": [
+          0,
+          3392
+        ],
+        "DoS Slowhttptest": [
+          0,
+          3293
+        ],
+        "DoS Hulk": [
+          14,
+          108895
+        ],
+        "DoS GoldenEye": [
+          2,
+          6480
+        ]
+      }
+    },
+    {
+      "source": "train_monitor_full",
+      "rows": 176560,
+      "invalid_rows": 17,
+      "invalid_rate": 9.628454916175805e-05,
+      "class_counts": {
+        "BENIGN": 146754,
+        "DDoS": 8961,
+        "PortScan": 6357,
+        "Bot": 137,
+        "Web Attack � Brute Force": 103,
+        "FTP-Patator": 415,
+        "SSH-Patator": 225,
+        "Web Attack � XSS": 46,
+        "DoS Hulk": 12099,
+        "DoS Slowhttptest": 366,
+        "DoS slowloris": 377,
+        "DoS GoldenEye": 720
+      },
+      "class_invalid": {
+        "BENIGN": [
+          15,
+          146754
+        ],
+        "DDoS": [
+          0,
+          8961
+        ],
+        "PortScan": [
+          0,
+          6357
+        ],
+        "Bot": [
+          0,
+          137
+        ],
+        "Web Attack � Brute Force": [
+          0,
+          103
+        ],
+        "FTP-Patator": [
+          0,
+          415
+        ],
+        "SSH-Patator": [
+          0,
+          225
+        ],
+        "Web Attack � XSS": [
+          0,
+          46
+        ],
+        "DoS Hulk": [
+          2,
+          12099
+        ],
+        "DoS Slowhttptest": [
+          0,
+          366
+        ],
+        "DoS slowloris": [
+          0,
+          377
+        ],
+        "DoS GoldenEye": [
+          0,
+          720
+        ]
+      }
+    }
+  ],
+  "generated_constraint_summaries": {
+    "A61": {
+      "source": "A61",
+      "rows": 1200,
+      "invalid_rows": 1200,
+      "invalid_rate": 1.0,
+      "unresolved_sentinel_count": 0,
+      "invalid_by_class": {
+        "BENIGN": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Bot": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DDoS": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS GoldenEye": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS Hulk": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS Slowhttptest": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS slowloris": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "FTP-Patator": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "PortScan": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "SSH-Patator": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Web Attack � Brute Force": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Web Attack � XSS": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        }
+      }
+    },
+    "Bv2_2": {
+      "source": "Bv2_2",
+      "rows": 1200,
+      "invalid_rows": 1200,
+      "invalid_rate": 1.0,
+      "unresolved_sentinel_count": 0,
+      "invalid_by_class": {
+        "BENIGN": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Bot": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DDoS": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS GoldenEye": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS Hulk": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS Slowhttptest": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS slowloris": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "FTP-Patator": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "PortScan": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "SSH-Patator": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Web Attack � Brute Force": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Web Attack � XSS": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        }
+      }
+    },
+    "C61": {
+      "source": "C61",
+      "rows": 1200,
+      "invalid_rows": 1200,
+      "invalid_rate": 1.0,
+      "unresolved_sentinel_count": 0,
+      "invalid_by_class": {
+        "BENIGN": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Bot": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DDoS": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS GoldenEye": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS Hulk": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS Slowhttptest": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "DoS slowloris": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "FTP-Patator": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "PortScan": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "SSH-Patator": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Web Attack � Brute Force": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        },
+        "Web Attack � XSS": {
+          "rows": 100,
+          "invalid_rows": 100,
+          "invalid_rate": 1.0
+        }
+      }
+    }
+  },
+  "generated_overlap": [
+    {
+      "source": "A61",
+      "rows": 1200,
+      "invalid_rows": 1200,
+      "rows_exactly_one_hard_violation": 0,
+      "rows_multiple_hard_violations": 1200,
+      "mean_hard_violations_per_row": 55.1075,
+      "max_hard_violations_on_a_row": 64,
+      "hard_violation_count_distribution": {
+        "47": 1,
+        "48": 4,
+        "49": 16,
+        "50": 30,
+        "51": 51,
+        "52": 110,
+        "53": 131,
+        "54": 162,
+        "55": 167,
+        "56": 164,
+        "57": 129,
+        "58": 101,
+        "59": 71,
+        "60": 38,
+        "61": 12,
+        "62": 7,
+        "63": 5,
+        "64": 1
+      }
+    },
+    {
+      "source": "Bv2_2",
+      "rows": 1200,
+      "invalid_rows": 1200,
+      "rows_exactly_one_hard_violation": 0,
+      "rows_multiple_hard_violations": 1200,
+      "mean_hard_violations_per_row": 52.0925,
+      "max_hard_violations_on_a_row": 63,
+      "hard_violation_count_distribution": {
+        "43": 3,
+        "44": 2,
+        "45": 8,
+        "46": 17,
+        "47": 33,
+        "48": 57,
+        "49": 113,
+        "50": 140,
+        "51": 145,
+        "52": 165,
+        "53": 123,
+        "54": 130,
+        "55": 118,
+        "56": 70,
+        "57": 34,
+        "58": 25,
+        "59": 9,
+        "60": 5,
+        "61": 2,
+        "63": 1
+      }
+    },
+    {
+      "source": "C61",
+      "rows": 1200,
+      "invalid_rows": 1200,
+      "rows_exactly_one_hard_violation": 0,
+      "rows_multiple_hard_violations": 1200,
+      "mean_hard_violations_per_row": 57.2375,
+      "max_hard_violations_on_a_row": 66,
+      "hard_violation_count_distribution": {
+        "48": 2,
+        "49": 5,
+        "50": 6,
+        "51": 8,
+        "52": 28,
+        "53": 63,
+        "54": 98,
+        "55": 120,
+        "56": 158,
+        "57": 158,
+        "58": 149,
+        "59": 143,
+        "60": 102,
+        "61": 77,
+        "62": 45,
+        "63": 27,
+        "64": 8,
+        "65": 2,
+        "66": 1
+      }
+    }
+  ],
+  "real_sample_integer_violations_by_feature": {
+    "train_fit_full": {
+      "Bwd Header Length": 0,
+      "Bwd IAT Max": 0,
+      "Bwd IAT Min": 0,
+      "Bwd IAT Total": 0,
+      "Bwd Packet Length Max": 0,
+      "Bwd Packet Length Min": 0,
+      "Destination Port": 0,
+      "Down/Up Ratio": 0,
+      "Flow Duration": 0,
+      "Fwd Header Length": 0,
+      "Fwd IAT Max": 0,
+      "Fwd IAT Min": 0,
+      "Fwd IAT Total": 0,
+      "Fwd PSH Flags": 0,
+      "Fwd Packet Length Max": 0,
+      "Fwd Packet Length Min": 0,
+      "Init_Win_bytes_backward": 0,
+      "Init_Win_bytes_forward": 0,
+      "Max Packet Length": 0,
+      "Min Packet Length": 0,
+      "PSH Flag Count": 0,
+      "SYN Flag Count": 0,
+      "Subflow Bwd Bytes": 0,
+      "Subflow Bwd Packets": 0,
+      "Subflow Fwd Bytes": 0,
+      "Subflow Fwd Packets": 0,
+      "Total Backward Packets": 0,
+      "Total Fwd Packets": 0,
+      "Total Length of Bwd Packets": 0,
+      "Total Length of Fwd Packets": 0,
+      "URG Flag Count": 0,
+      "act_data_pkt_fwd": 0,
+      "min_seg_size_forward": 0
+    },
+    "train_monitor_full": {
+      "Bwd Header Length": 0,
+      "Bwd IAT Max": 0,
+      "Bwd IAT Min": 0,
+      "Bwd IAT Total": 0,
+      "Bwd Packet Length Max": 0,
+      "Bwd Packet Length Min": 0,
+      "Destination Port": 0,
+      "Down/Up Ratio": 0,
+      "Flow Duration": 0,
+      "Fwd Header Length": 0,
+      "Fwd IAT Max": 0,
+      "Fwd IAT Min": 0,
+      "Fwd IAT Total": 0,
+      "Fwd PSH Flags": 0,
+      "Fwd Packet Length Max": 0,
+      "Fwd Packet Length Min": 0,
+      "Init_Win_bytes_backward": 0,
+      "Init_Win_bytes_forward": 0,
+      "Max Packet Length": 0,
+      "Min Packet Length": 0,
+      "PSH Flag Count": 0,
+      "SYN Flag Count": 0,
+      "Subflow Bwd Bytes": 0,
+      "Subflow Bwd Packets": 0,
+      "Subflow Fwd Bytes": 0,
+      "Subflow Fwd Packets": 0,
+      "Total Backward Packets": 0,
+      "Total Fwd Packets": 0,
+      "Total Length of Bwd Packets": 0,
+      "Total Length of Fwd Packets": 0,
+      "URG Flag Count": 0,
+      "act_data_pkt_fwd": 0,
+      "min_seg_size_forward": 0
+    }
+  },
+  "unresolved_flow_iat_min_sentinel_count_in_real_samples": {
+    "train_fit_full": 2,
+    "train_monitor_full": 0
+  },
+  "precision_counterfactual": {
+    "A61": {
+      "max_abs_standardized_fp32_vs_fp64": 7.882185535379449e-07,
+      "max_abs_native_fp32_vs_fp64": 21.04412653669715,
+      "rows_whose_hard_validity_changes_fp32_vs_fp64": 0,
+      "invalid_rows_fp32": 1200,
+      "invalid_rows_fp64": 1200,
+      "forward_dtype_fp32": "float32",
+      "forward_dtype_fp64_counterfactual": "float64"
+    },
+    "Bv2_2": {
+      "max_abs_standardized_fp32_vs_fp64": 8.09206948892971e-07,
+      "max_abs_native_fp32_vs_fp64": 19.242270283401012,
+      "rows_whose_hard_validity_changes_fp32_vs_fp64": 0,
+      "invalid_rows_fp32": 1200,
+      "invalid_rows_fp64": 1200,
+      "forward_dtype_fp32": "float32",
+      "forward_dtype_fp64_counterfactual": "float64"
+    },
+    "C61": {
+      "max_abs_standardized_fp32_vs_fp64": 7.926409948399993e-07,
+      "max_abs_native_fp32_vs_fp64": 18.85349954292178,
+      "rows_whose_hard_validity_changes_fp32_vs_fp64": 0,
+      "invalid_rows_fp32": 1200,
+      "invalid_rows_fp64": 1200,
+      "forward_dtype_fp32": "float32",
+      "forward_dtype_fp64_counterfactual": "float64"
+    }
+  },
+  "distribution_distance_summary": {
+    "A61": {
+      "median_ks_vs_fit": 0.7383333333333333,
+      "median_ks_vs_monitor": 0.7383333333333333,
+      "top_5_ks_vs_fit": [
+        {
+          "feature": "Bwd Packets/s",
+          "ks_vs_train_fit_sample": 1.0,
+          "ks_vs_train_monitor_sample": 1.0
+        },
+        {
+          "feature": "Fwd Header Length",
+          "ks_vs_train_fit_sample": 0.9975,
+          "ks_vs_train_monitor_sample": 0.9975
+        },
+        {
+          "feature": "act_data_pkt_fwd",
+          "ks_vs_train_fit_sample": 0.9958333333333333,
+          "ks_vs_train_monitor_sample": 0.995
+        },
+        {
+          "feature": "Fwd Packet Length Min",
+          "ks_vs_train_fit_sample": 0.9916666666666667,
+          "ks_vs_train_monitor_sample": 0.9921858638743456
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "ks_vs_train_fit_sample": 0.9883333333333333,
+          "ks_vs_train_monitor_sample": 0.9883333333333333
+        }
+      ]
+    },
+    "Bv2_2": {
+      "median_ks_vs_fit": 0.6808333333333333,
+      "median_ks_vs_monitor": 0.6808333333333333,
+      "top_5_ks_vs_fit": [
+        {
+          "feature": "act_data_pkt_fwd",
+          "ks_vs_train_fit_sample": 0.9983333333333333,
+          "ks_vs_train_monitor_sample": 0.9983333333333333
+        },
+        {
+          "feature": "Fwd Packet Length Min",
+          "ks_vs_train_fit_sample": 0.9875,
+          "ks_vs_train_monitor_sample": 0.9846858638743455
+        },
+        {
+          "feature": "Active Std",
+          "ks_vs_train_fit_sample": 0.9658333333333333,
+          "ks_vs_train_monitor_sample": 0.9528795811518325
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "ks_vs_train_fit_sample": 0.9516666666666667,
+          "ks_vs_train_monitor_sample": 0.9516666666666667
+        },
+        {
+          "feature": "Total Fwd Packets",
+          "ks_vs_train_fit_sample": 0.9458333333333333,
+          "ks_vs_train_monitor_sample": 0.9385383944153578
+        }
+      ]
+    },
+    "C61": {
+      "median_ks_vs_fit": 0.7433333333333333,
+      "median_ks_vs_monitor": 0.7430541012216405,
+      "top_5_ks_vs_fit": [
+        {
+          "feature": "Fwd Header Length",
+          "ks_vs_train_fit_sample": 1.0,
+          "ks_vs_train_monitor_sample": 1.0
+        },
+        {
+          "feature": "Bwd Packets/s",
+          "ks_vs_train_fit_sample": 1.0,
+          "ks_vs_train_monitor_sample": 1.0
+        },
+        {
+          "feature": "Fwd Packet Length Min",
+          "ks_vs_train_fit_sample": 0.9916666666666667,
+          "ks_vs_train_monitor_sample": 0.9921858638743456
+        },
+        {
+          "feature": "act_data_pkt_fwd",
+          "ks_vs_train_fit_sample": 0.99,
+          "ks_vs_train_monitor_sample": 0.9833333333333333
+        },
+        {
+          "feature": "min_seg_size_forward",
+          "ks_vs_train_fit_sample": 0.9666666666666667,
+          "ks_vs_train_monitor_sample": 0.9666666666666667
+        }
+      ]
+    }
+  },
+  "B_posthoc_gradient_probe": {
+    "probe_rows": 120,
+    "family_probe": {
+      "nonnegative": {
+        "loss": 0.009539911756664158,
+        "grad_output_l2": 0.0022547869896065017,
+        "grad_generator_l2": 0.1636866904274051,
+        "ratio_output_to_adversarial": 0.22720696773505542,
+        "cosine_output_to_adversarial": -0.1711748844473957,
+        "cosine_generator_to_adversarial": -0.2973464728092381,
+        "finite": true,
+        "has_nan": false,
+        "has_inf": false,
+        "ratio_generator_to_adversarial": 0.16912055502763543
+      },
+      "integer": {
+        "loss": 0.007542567056932438,
+        "grad_output_l2": 0.003426125870834705,
+        "grad_generator_l2": 0.10118177956995766,
+        "ratio_output_to_adversarial": 0.3452386738876963,
+        "cosine_output_to_adversarial": -0.010404268457748441,
+        "cosine_generator_to_adversarial": -0.018983015641662875,
+        "finite": true,
+        "has_nan": false,
+        "has_inf": false,
+        "ratio_generator_to_adversarial": 0.10454068485882316
+      },
+      "bounds": {
+        "loss": 0.00012582268535059302,
+        "grad_output_l2": 0.0007691885533729481,
+        "grad_generator_l2": 0.01581133547529953,
+        "ratio_output_to_adversarial": 0.07750842968048206,
+        "cosine_output_to_adversarial": 0.013628752333072498,
+        "cosine_generator_to_adversarial": 0.04395465923567392,
+        "finite": true,
+        "has_nan": false,
+        "has_inf": false,
+        "ratio_generator_to_adversarial": 0.016336220277461868
+      },
+      "min_mean_max": {
+        "loss": 0.0020339787068384433,
+        "grad_output_l2": 0.0009775324375021425,
+        "grad_generator_l2": 0.05292916255968742,
+        "ratio_output_to_adversarial": 0.0985025113286998,
+        "cosine_output_to_adversarial": -0.11613467780241701,
+        "cosine_generator_to_adversarial": -0.13454428727173454,
+        "finite": true,
+        "has_nan": false,
+        "has_inf": false,
+        "ratio_generator_to_adversarial": 0.05468623823885192
+      },
+      "event_count_upper_bounds": {
+        "loss": 0.0,
+        "grad_output_l2": 0.0,
+        "grad_generator_l2": 0.0,
+        "ratio_output_to_adversarial": 0.0,
+        "cosine_output_to_adversarial": 0.0,
+        "cosine_generator_to_adversarial": 0.0,
+        "finite": true,
+        "has_nan": false,
+        "has_inf": false,
+        "ratio_generator_to_adversarial": 0.0
+      }
+    },
+    "adversarial_loss": -0.17675383388996124,
+    "weighted_plausibility_total": 0.019242280205785636,
+    "combined_plausibility_to_adversarial_gradient_ratio_parameters": 0.21122049931858874,
+    "combined_plausibility_adversarial_gradient_cosine_parameters": -0.27891026908091465,
+    "all_family_gradients_finite": true,
+    "unweighted_family_losses": {
+      "nonnegative": 0.009539911756664158,
+      "integer": 0.07542567056932438,
+      "bounds": 0.00012582268535059302,
+      "min_mean_max": 0.010169893534192216,
+      "event_count_upper_bounds": 0.0
+    }
+  },
+  "checkpoint_hashes_after": {
+    "A61": "33642d4b4a5b6e09958f0d0f7bf6ec51b47269602364aab08914cc97ce99f5e3",
+    "Bv2_2": "938770336f2b55892af6a177955c8c858101fcc6bd5967dcfb0c5a73049ea72a",
+    "C61": "1bfe98cbe4cfe300562c67c7c0bd34d3f26528e0768a7e5014afebf0e9d6d7d0"
+  },
+  "output_tables": {
+    "constraint_counts": "results\\tables\\diagnostic_invalid_samples_abc_61d_constraint_counts.csv",
+    "feature_distributions": "results\\tables\\diagnostic_invalid_samples_abc_61d_feature_distributions.csv",
+    "violation_overlap": "results\\tables\\diagnostic_invalid_samples_abc_61d_violation_overlap.csv",
+    "violation_examples": "results\\tables\\diagnostic_invalid_samples_abc_61d_violation_examples.csv",
+    "summary": "results\\tables\\diagnostic_invalid_samples_abc_61d_summary.json"
+  },
+  "inverse_transform_parity_check": {
+    "path": "B checkpoint; same generated float32 output inverted by torch penalty path and NumPy evaluator path",
+    "max_abs_native_difference": 0.0,
+    "rows_whose_validity_changed": 0,
+    "invalid_rows_each_path": 1200
+  },
+  "additional_examples_table": "results/tables/diagnostic_invalid_samples_abc_61d_real_invalid_examples.csv"
+}

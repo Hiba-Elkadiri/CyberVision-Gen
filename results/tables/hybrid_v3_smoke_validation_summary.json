@@ -1,0 +1,91 @@
+{
+  "experiment_id": "models\\experiments\\hybrid_v3_smoke\\a_hybrid_v3_smoke.pt",
+  "models": [
+    {
+      "model": "A",
+      "rows": 60,
+      "classes": 12,
+      "nonfinite_values": 0,
+      "invalid_rows_hard_validator": 60,
+      "invalid_row_rate_hard_validator": 1.0,
+      "invalid_rows_by_class": {
+        "BENIGN": 5,
+        "Bot": 5,
+        "DDoS": 5,
+        "DoS GoldenEye": 5,
+        "DoS Hulk": 5,
+        "DoS Slowhttptest": 5,
+        "DoS slowloris": 5,
+        "FTP-Patator": 5,
+        "PortScan": 5,
+        "SSH-Patator": 5,
+        "Web Attack \ufffd Brute Force": 5,
+        "Web Attack \ufffd XSS": 5
+      },
+      "binary_violations": 0,
+      "internal_exact_duplicate_rows": 0,
+      "exact_duplicate_rows_vs_train_fit": 0,
+      "unresolved_flow_iat_min_minus_one": 0,
+      "train_monitor_access": "existing descriptive audit table only",
+      "test_csv_read": false
+    },
+    {
+      "model": "B",
+      "rows": 60,
+      "classes": 12,
+      "nonfinite_values": 0,
+      "invalid_rows_hard_validator": 60,
+      "invalid_row_rate_hard_validator": 1.0,
+      "invalid_rows_by_class": {
+        "BENIGN": 5,
+        "Bot": 5,
+        "DDoS": 5,
+        "DoS GoldenEye": 5,
+        "DoS Hulk": 5,
+        "DoS Slowhttptest": 5,
+        "DoS slowloris": 5,
+        "FTP-Patator": 5,
+        "PortScan": 5,
+        "SSH-Patator": 5,
+        "Web Attack \ufffd Brute Force": 5,
+        "Web Attack \ufffd XSS": 5
+      },
+      "binary_violations": 0,
+      "internal_exact_duplicate_rows": 0,
+      "exact_duplicate_rows_vs_train_fit": 0,
+      "unresolved_flow_iat_min_minus_one": 0,
+      "train_monitor_access": "existing descriptive audit table only",
+      "test_csv_read": false
+    },
+    {
+      "model": "C",
+      "rows": 60,
+      "classes": 12,
+      "nonfinite_values": 0,
+      "invalid_rows_hard_validator": 60,
+      "invalid_row_rate_hard_validator": 1.0,
+      "invalid_rows_by_class": {
+        "BENIGN": 5,
+        "Bot": 5,
+        "DDoS": 5,
+        "DoS GoldenEye": 5,
+        "DoS Hulk": 5,
+        "DoS Slowhttptest": 5,
+        "DoS slowloris": 5,
+        "FTP-Patator": 5,
+        "PortScan": 5,
+        "SSH-Patator": 5,
+        "Web Attack \ufffd Brute Force": 5,
+        "Web Attack \ufffd XSS": 5
+      },
+      "binary_violations": 0,
+      "internal_exact_duplicate_rows": 0,
+      "exact_duplicate_rows_vs_train_fit": 0,
+      "unresolved_flow_iat_min_minus_one": 0,
+      "train_monitor_access": "existing descriptive audit table only",
+      "test_csv_read": false
+    }
+  ],
+  "validation_schema": "plausibility_constraints_v2_2_proposed",
+  "test_csv_read": false
+}

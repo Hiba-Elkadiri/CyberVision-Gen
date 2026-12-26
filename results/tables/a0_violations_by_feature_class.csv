@@ -1,0 +1,2461 @@
+class,feature,category,rule_or_relation,violation_count,violation_rate
+BENIGN,Average Packet Size,nonfinite,finite,0,0.0
+BENIGN,Average Packet Size,negative,nonnegative,16,0.16
+BENIGN,Packet Length Mean,nonfinite,finite,0,0.0
+BENIGN,Packet Length Mean,negative,nonnegative,25,0.25
+BENIGN,Fwd IAT Max,nonfinite,finite,0,0.0
+BENIGN,Fwd IAT Max,negative,nonnegative,31,0.31
+BENIGN,Flow Duration,nonfinite,finite,0,0.0
+BENIGN,Flow Duration,negative,nonnegative,43,0.43
+BENIGN,Flow IAT Max,nonfinite,finite,0,0.0
+BENIGN,Flow IAT Max,negative,nonnegative,39,0.39
+BENIGN,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+BENIGN,Subflow Fwd Bytes,negative,nonnegative,34,0.34
+BENIGN,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+BENIGN,Total Length of Fwd Packets,negative,nonnegative,35,0.35
+BENIGN,Fwd IAT Mean,nonfinite,finite,0,0.0
+BENIGN,Fwd IAT Mean,negative,nonnegative,37,0.37
+BENIGN,Fwd Packet Length Max,nonfinite,finite,0,0.0
+BENIGN,Fwd Packet Length Max,negative,nonnegative,33,0.33
+BENIGN,Flow Packets/s,nonfinite,finite,0,0.0
+BENIGN,Flow Packets/s,negative,nonnegative,36,0.36
+BENIGN,Fwd Packets/s,nonfinite,finite,0,0.0
+BENIGN,Fwd Packets/s,negative,nonnegative,28,0.28
+BENIGN,Flow IAT Mean,nonfinite,finite,0,0.0
+BENIGN,Flow IAT Mean,negative,nonnegative,51,0.51
+BENIGN,Packet Length Std,nonfinite,finite,0,0.0
+BENIGN,Packet Length Std,negative,nonnegative,17,0.17
+BENIGN,Packet Length Variance,nonfinite,finite,0,0.0
+BENIGN,Packet Length Variance,negative,nonnegative,36,0.36
+BENIGN,Max Packet Length,nonfinite,finite,0,0.0
+BENIGN,Max Packet Length,negative,nonnegative,22,0.22
+BENIGN,Fwd Header Length.1,nonfinite,finite,0,0.0
+BENIGN,Fwd Header Length.1,negative,nonnegative,39,0.39
+BENIGN,Fwd Header Length,nonfinite,finite,0,0.0
+BENIGN,Fwd Header Length,negative,nonnegative,46,0.46
+BENIGN,Fwd IAT Total,nonfinite,finite,0,0.0
+BENIGN,Fwd IAT Total,negative,nonnegative,53,0.53
+BENIGN,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+BENIGN,Fwd Packet Length Mean,negative,nonnegative,27,0.27
+BENIGN,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+BENIGN,Avg Fwd Segment Size,negative,nonnegative,22,0.22
+BENIGN,Flow IAT Std,nonfinite,finite,0,0.0
+BENIGN,Flow IAT Std,negative,nonnegative,38,0.38
+BENIGN,Bwd Packets/s,nonfinite,finite,0,0.0
+BENIGN,Bwd Packets/s,negative,nonnegative,28,0.28
+BENIGN,Flow Bytes/s,nonfinite,finite,0,0.0
+BENIGN,Flow Bytes/s,negative,nonnegative,49,0.49
+BENIGN,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+BENIGN,Bwd Packet Length Mean,negative,nonnegative,18,0.18
+BENIGN,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+BENIGN,Avg Bwd Segment Size,negative,nonnegative,19,0.19
+BENIGN,Bwd Header Length,nonfinite,finite,0,0.0
+BENIGN,Bwd Header Length,negative,nonnegative,44,0.44
+BENIGN,Fwd IAT Std,nonfinite,finite,0,0.0
+BENIGN,Fwd IAT Std,negative,nonnegative,47,0.47
+BENIGN,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+BENIGN,Total Length of Bwd Packets,negative,nonnegative,44,0.44
+BENIGN,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+BENIGN,Subflow Bwd Bytes,negative,nonnegative,39,0.39
+BENIGN,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+BENIGN,Bwd Packet Length Max,nonfinite,finite,0,0.0
+BENIGN,Bwd Packet Length Max,negative,nonnegative,26,0.26
+BENIGN,Fwd Packet Length Std,nonfinite,finite,0,0.0
+BENIGN,Fwd Packet Length Std,negative,nonnegative,34,0.34
+BENIGN,Bwd IAT Max,nonfinite,finite,0,0.0
+BENIGN,Bwd IAT Max,negative,nonnegative,35,0.35
+BENIGN,Bwd IAT Mean,nonfinite,finite,0,0.0
+BENIGN,Bwd IAT Mean,negative,nonnegative,44,0.44
+BENIGN,Bwd Packet Length Std,nonfinite,finite,0,0.0
+BENIGN,Bwd Packet Length Std,negative,nonnegative,16,0.16
+BENIGN,Bwd IAT Total,nonfinite,finite,0,0.0
+BENIGN,Bwd IAT Total,negative,nonnegative,60,0.6
+BENIGN,Destination Port,nonfinite,finite,0,0.0
+BENIGN,Destination Port,negative,nonnegative,39,0.39
+BENIGN,Total Backward Packets,nonfinite,finite,0,0.0
+BENIGN,Total Backward Packets,negative,nonnegative,48,0.48
+BENIGN,Subflow Bwd Packets,nonfinite,finite,0,0.0
+BENIGN,Subflow Bwd Packets,negative,nonnegative,44,0.44
+BENIGN,Bwd IAT Std,nonfinite,finite,0,0.0
+BENIGN,Bwd IAT Std,negative,nonnegative,35,0.35
+BENIGN,Subflow Fwd Packets,nonfinite,finite,0,0.0
+BENIGN,Subflow Fwd Packets,negative,nonnegative,54,0.54
+BENIGN,Total Fwd Packets,nonfinite,finite,0,0.0
+BENIGN,Total Fwd Packets,negative,nonnegative,45,0.45
+BENIGN,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+BENIGN,Fwd IAT Min,nonfinite,finite,0,0.0
+BENIGN,Fwd IAT Min,negative,nonnegative,36,0.36
+BENIGN,act_data_pkt_fwd,nonfinite,finite,0,0.0
+BENIGN,act_data_pkt_fwd,negative,nonnegative,56,0.56
+BENIGN,Bwd IAT Min,nonfinite,finite,0,0.0
+BENIGN,Bwd IAT Min,negative,nonnegative,48,0.48
+BENIGN,min_seg_size_forward,nonfinite,finite,0,0.0
+BENIGN,min_seg_size_forward,negative,nonnegative,57,0.57
+BENIGN,Flow IAT Min,nonfinite,finite,0,0.0
+BENIGN,Flow IAT Min,negative,negative except unresolved sentinel,51,0.51
+BENIGN,Idle Max,nonfinite,finite,0,0.0
+BENIGN,Idle Max,negative,nonnegative,50,0.5
+BENIGN,Idle Mean,nonfinite,finite,0,0.0
+BENIGN,Idle Mean,negative,nonnegative,52,0.52
+BENIGN,Idle Min,nonfinite,finite,0,0.0
+BENIGN,Idle Min,negative,nonnegative,36,0.36
+BENIGN,Active Max,nonfinite,finite,0,0.0
+BENIGN,Active Max,negative,nonnegative,61,0.61
+BENIGN,Active Mean,nonfinite,finite,0,0.0
+BENIGN,Active Mean,negative,nonnegative,59,0.59
+BENIGN,Fwd Packet Length Min,nonfinite,finite,0,0.0
+BENIGN,Fwd Packet Length Min,negative,nonnegative,20,0.2
+BENIGN,Active Min,nonfinite,finite,0,0.0
+BENIGN,Active Min,negative,nonnegative,63,0.63
+BENIGN,Min Packet Length,nonfinite,finite,0,0.0
+BENIGN,Min Packet Length,negative,nonnegative,20,0.2
+BENIGN,Bwd Packet Length Min,nonfinite,finite,0,0.0
+BENIGN,Bwd Packet Length Min,negative,nonnegative,17,0.17
+BENIGN,Down/Up Ratio,nonfinite,finite,0,0.0
+BENIGN,Down/Up Ratio,negative,nonnegative,7,0.07
+BENIGN,Idle Std,nonfinite,finite,0,0.0
+BENIGN,Idle Std,negative,nonnegative,41,0.41
+BENIGN,Active Std,nonfinite,finite,0,0.0
+BENIGN,Active Std,negative,nonnegative,48,0.48
+BENIGN,SYN Flag Count,nonfinite,finite,0,0.0
+BENIGN,SYN Flag Count,negative,nonnegative,58,0.58
+BENIGN,Fwd PSH Flags,nonfinite,finite,0,0.0
+BENIGN,Fwd PSH Flags,negative,nonnegative,56,0.56
+BENIGN,PSH Flag Count,nonfinite,finite,0,0.0
+BENIGN,PSH Flag Count,negative,nonnegative,18,0.18
+BENIGN,URG Flag Count,nonfinite,finite,0,0.0
+BENIGN,URG Flag Count,negative,nonnegative,24,0.24
+BENIGN,Bwd Header Length,integrality,integer-valued,96,0.96
+BENIGN,Bwd IAT Max,integrality,integer-valued,48,0.48
+BENIGN,Bwd IAT Min,integrality,integer-valued,79,0.79
+BENIGN,Bwd IAT Total,integrality,integer-valued,5,0.05
+BENIGN,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+BENIGN,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+BENIGN,Destination Port,integrality,integer-valued,100,1.0
+BENIGN,Down/Up Ratio,integrality,integer-valued,100,1.0
+BENIGN,Flow Duration,integrality,integer-valued,0,0.0
+BENIGN,Fwd Header Length,integrality,integer-valued,90,0.9
+BENIGN,Fwd Header Length.1,integrality,integer-valued,82,0.82
+BENIGN,Fwd IAT Max,integrality,integer-valued,12,0.12
+BENIGN,Fwd IAT Min,integrality,integer-valued,84,0.84
+BENIGN,Fwd IAT Total,integrality,integer-valued,0,0.0
+BENIGN,Fwd PSH Flags,integrality,integer-valued,100,1.0
+BENIGN,Fwd Packet Length Max,integrality,integer-valued,99,0.99
+BENIGN,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+BENIGN,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+BENIGN,Init_Win_bytes_forward,integrality,integer-valued,99,0.99
+BENIGN,Max Packet Length,integrality,integer-valued,100,1.0
+BENIGN,Min Packet Length,integrality,integer-valued,100,1.0
+BENIGN,PSH Flag Count,integrality,integer-valued,100,1.0
+BENIGN,SYN Flag Count,integrality,integer-valued,100,1.0
+BENIGN,Subflow Bwd Bytes,integrality,integer-valued,97,0.97
+BENIGN,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+BENIGN,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+BENIGN,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+BENIGN,Total Backward Packets,integrality,integer-valued,100,1.0
+BENIGN,Total Fwd Packets,integrality,integer-valued,100,1.0
+BENIGN,Total Length of Bwd Packets,integrality,integer-valued,98,0.98
+BENIGN,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+BENIGN,URG Flag Count,integrality,integer-valued,100,1.0
+BENIGN,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+BENIGN,min_seg_size_forward,integrality,integer-valued,100,1.0
+BENIGN,Destination Port,bounds,"[0,65535]",39,0.39
+BENIGN,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",31,0.31
+BENIGN,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",26,0.26
+BENIGN,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,54,0.54
+BENIGN,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,59,0.59
+BENIGN,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,35,0.35
+BENIGN,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,36,0.36
+BENIGN,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,54,0.54
+BENIGN,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,36,0.36
+BENIGN,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,42,0.42
+BENIGN,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,59,0.59
+BENIGN,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,26,0.26
+BENIGN,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,53,0.53
+BENIGN,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,66,0.66
+BENIGN,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,35,0.35
+BENIGN,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,44,0.44
+BENIGN,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,62,0.62
+BENIGN,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,37,0.37
+BENIGN,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,49,0.49
+BENIGN,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,64,0.64
+BENIGN,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,31,0.31
+BENIGN,Active Min,min_mean_max,Active Min > Active Mean,41,0.41
+BENIGN,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,80,0.8
+BENIGN,Active Max,min_mean_max,Active Mean > Active Max,58,0.58
+BENIGN,Idle Min,min_mean_max,Idle Min > Idle Mean,69,0.69
+BENIGN,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,86,0.86
+BENIGN,Idle Max,min_mean_max,Idle Mean > Idle Max,53,0.53
+BENIGN,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+BENIGN,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+BENIGN,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+BENIGN,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+BENIGN,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+BENIGN,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+BENIGN,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+BENIGN,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+BENIGN,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+BENIGN,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+BENIGN,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,76,0.76
+BENIGN,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,76,0.76
+BENIGN,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,56,0.56
+BENIGN,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,56,0.56
+BENIGN,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+BENIGN,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+BENIGN,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+BENIGN,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+Bot,Average Packet Size,nonfinite,finite,0,0.0
+Bot,Average Packet Size,negative,nonnegative,17,0.17
+Bot,Packet Length Mean,nonfinite,finite,0,0.0
+Bot,Packet Length Mean,negative,nonnegative,25,0.25
+Bot,Fwd IAT Max,nonfinite,finite,0,0.0
+Bot,Fwd IAT Max,negative,nonnegative,62,0.62
+Bot,Flow Duration,nonfinite,finite,0,0.0
+Bot,Flow Duration,negative,nonnegative,45,0.45
+Bot,Flow IAT Max,nonfinite,finite,0,0.0
+Bot,Flow IAT Max,negative,nonnegative,49,0.49
+Bot,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+Bot,Subflow Fwd Bytes,negative,nonnegative,43,0.43
+Bot,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+Bot,Total Length of Fwd Packets,negative,nonnegative,56,0.56
+Bot,Fwd IAT Mean,nonfinite,finite,0,0.0
+Bot,Fwd IAT Mean,negative,nonnegative,46,0.46
+Bot,Fwd Packet Length Max,nonfinite,finite,0,0.0
+Bot,Fwd Packet Length Max,negative,nonnegative,31,0.31
+Bot,Flow Packets/s,nonfinite,finite,0,0.0
+Bot,Flow Packets/s,negative,nonnegative,10,0.1
+Bot,Fwd Packets/s,nonfinite,finite,0,0.0
+Bot,Fwd Packets/s,negative,nonnegative,18,0.18
+Bot,Flow IAT Mean,nonfinite,finite,0,0.0
+Bot,Flow IAT Mean,negative,nonnegative,49,0.49
+Bot,Packet Length Std,nonfinite,finite,0,0.0
+Bot,Packet Length Std,negative,nonnegative,30,0.3
+Bot,Packet Length Variance,nonfinite,finite,0,0.0
+Bot,Packet Length Variance,negative,nonnegative,48,0.48
+Bot,Max Packet Length,nonfinite,finite,0,0.0
+Bot,Max Packet Length,negative,nonnegative,38,0.38
+Bot,Fwd Header Length.1,nonfinite,finite,0,0.0
+Bot,Fwd Header Length.1,negative,nonnegative,37,0.37
+Bot,Fwd Header Length,nonfinite,finite,0,0.0
+Bot,Fwd Header Length,negative,nonnegative,55,0.55
+Bot,Fwd IAT Total,nonfinite,finite,0,0.0
+Bot,Fwd IAT Total,negative,nonnegative,57,0.57
+Bot,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+Bot,Fwd Packet Length Mean,negative,nonnegative,25,0.25
+Bot,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+Bot,Avg Fwd Segment Size,negative,nonnegative,26,0.26
+Bot,Flow IAT Std,nonfinite,finite,0,0.0
+Bot,Flow IAT Std,negative,nonnegative,42,0.42
+Bot,Bwd Packets/s,nonfinite,finite,0,0.0
+Bot,Bwd Packets/s,negative,nonnegative,15,0.15
+Bot,Flow Bytes/s,nonfinite,finite,0,0.0
+Bot,Flow Bytes/s,negative,nonnegative,58,0.58
+Bot,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+Bot,Bwd Packet Length Mean,negative,nonnegative,28,0.28
+Bot,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+Bot,Avg Bwd Segment Size,negative,nonnegative,30,0.3
+Bot,Bwd Header Length,nonfinite,finite,0,0.0
+Bot,Bwd Header Length,negative,nonnegative,56,0.56
+Bot,Fwd IAT Std,nonfinite,finite,0,0.0
+Bot,Fwd IAT Std,negative,nonnegative,61,0.61
+Bot,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+Bot,Total Length of Bwd Packets,negative,nonnegative,48,0.48
+Bot,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+Bot,Subflow Bwd Bytes,negative,nonnegative,57,0.57
+Bot,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+Bot,Bwd Packet Length Max,nonfinite,finite,0,0.0
+Bot,Bwd Packet Length Max,negative,nonnegative,39,0.39
+Bot,Fwd Packet Length Std,nonfinite,finite,0,0.0
+Bot,Fwd Packet Length Std,negative,nonnegative,28,0.28
+Bot,Bwd IAT Max,nonfinite,finite,0,0.0
+Bot,Bwd IAT Max,negative,nonnegative,52,0.52
+Bot,Bwd IAT Mean,nonfinite,finite,0,0.0
+Bot,Bwd IAT Mean,negative,nonnegative,60,0.6
+Bot,Bwd Packet Length Std,nonfinite,finite,0,0.0
+Bot,Bwd Packet Length Std,negative,nonnegative,25,0.25
+Bot,Bwd IAT Total,nonfinite,finite,0,0.0
+Bot,Bwd IAT Total,negative,nonnegative,67,0.67
+Bot,Destination Port,nonfinite,finite,0,0.0
+Bot,Destination Port,negative,nonnegative,1,0.01
+Bot,Total Backward Packets,nonfinite,finite,0,0.0
+Bot,Total Backward Packets,negative,nonnegative,40,0.4
+Bot,Subflow Bwd Packets,nonfinite,finite,0,0.0
+Bot,Subflow Bwd Packets,negative,nonnegative,39,0.39
+Bot,Bwd IAT Std,nonfinite,finite,0,0.0
+Bot,Bwd IAT Std,negative,nonnegative,69,0.69
+Bot,Subflow Fwd Packets,nonfinite,finite,0,0.0
+Bot,Subflow Fwd Packets,negative,nonnegative,42,0.42
+Bot,Total Fwd Packets,nonfinite,finite,0,0.0
+Bot,Total Fwd Packets,negative,nonnegative,51,0.51
+Bot,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+Bot,Fwd IAT Min,nonfinite,finite,0,0.0
+Bot,Fwd IAT Min,negative,nonnegative,70,0.7
+Bot,act_data_pkt_fwd,nonfinite,finite,0,0.0
+Bot,act_data_pkt_fwd,negative,nonnegative,55,0.55
+Bot,Bwd IAT Min,nonfinite,finite,0,0.0
+Bot,Bwd IAT Min,negative,nonnegative,55,0.55
+Bot,min_seg_size_forward,nonfinite,finite,0,0.0
+Bot,min_seg_size_forward,negative,nonnegative,45,0.45
+Bot,Flow IAT Min,nonfinite,finite,0,0.0
+Bot,Flow IAT Min,negative,negative except unresolved sentinel,50,0.5
+Bot,Idle Max,nonfinite,finite,0,0.0
+Bot,Idle Max,negative,nonnegative,71,0.71
+Bot,Idle Mean,nonfinite,finite,0,0.0
+Bot,Idle Mean,negative,nonnegative,60,0.6
+Bot,Idle Min,nonfinite,finite,0,0.0
+Bot,Idle Min,negative,nonnegative,82,0.82
+Bot,Active Max,nonfinite,finite,0,0.0
+Bot,Active Max,negative,nonnegative,79,0.79
+Bot,Active Mean,nonfinite,finite,0,0.0
+Bot,Active Mean,negative,nonnegative,63,0.63
+Bot,Fwd Packet Length Min,nonfinite,finite,0,0.0
+Bot,Fwd Packet Length Min,negative,nonnegative,33,0.33
+Bot,Active Min,nonfinite,finite,0,0.0
+Bot,Active Min,negative,nonnegative,52,0.52
+Bot,Min Packet Length,nonfinite,finite,0,0.0
+Bot,Min Packet Length,negative,nonnegative,17,0.17
+Bot,Bwd Packet Length Min,nonfinite,finite,0,0.0
+Bot,Bwd Packet Length Min,negative,nonnegative,22,0.22
+Bot,Down/Up Ratio,nonfinite,finite,0,0.0
+Bot,Down/Up Ratio,negative,nonnegative,16,0.16
+Bot,Idle Std,nonfinite,finite,0,0.0
+Bot,Idle Std,negative,nonnegative,44,0.44
+Bot,Active Std,nonfinite,finite,0,0.0
+Bot,Active Std,negative,nonnegative,73,0.73
+Bot,SYN Flag Count,nonfinite,finite,0,0.0
+Bot,SYN Flag Count,negative,nonnegative,64,0.64
+Bot,Fwd PSH Flags,nonfinite,finite,0,0.0
+Bot,Fwd PSH Flags,negative,nonnegative,74,0.74
+Bot,PSH Flag Count,nonfinite,finite,0,0.0
+Bot,PSH Flag Count,negative,nonnegative,22,0.22
+Bot,URG Flag Count,nonfinite,finite,0,0.0
+Bot,URG Flag Count,negative,nonnegative,22,0.22
+Bot,Bwd Header Length,integrality,integer-valued,98,0.98
+Bot,Bwd IAT Max,integrality,integer-valued,52,0.52
+Bot,Bwd IAT Min,integrality,integer-valued,79,0.79
+Bot,Bwd IAT Total,integrality,integer-valued,1,0.01
+Bot,Bwd Packet Length Max,integrality,integer-valued,99,0.99
+Bot,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+Bot,Destination Port,integrality,integer-valued,100,1.0
+Bot,Down/Up Ratio,integrality,integer-valued,100,1.0
+Bot,Flow Duration,integrality,integer-valued,0,0.0
+Bot,Fwd Header Length,integrality,integer-valued,92,0.92
+Bot,Fwd Header Length.1,integrality,integer-valued,90,0.9
+Bot,Fwd IAT Max,integrality,integer-valued,1,0.01
+Bot,Fwd IAT Min,integrality,integer-valued,87,0.87
+Bot,Fwd IAT Total,integrality,integer-valued,0,0.0
+Bot,Fwd PSH Flags,integrality,integer-valued,100,1.0
+Bot,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+Bot,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+Bot,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+Bot,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+Bot,Max Packet Length,integrality,integer-valued,100,1.0
+Bot,Min Packet Length,integrality,integer-valued,100,1.0
+Bot,PSH Flag Count,integrality,integer-valued,100,1.0
+Bot,SYN Flag Count,integrality,integer-valued,100,1.0
+Bot,Subflow Bwd Bytes,integrality,integer-valued,98,0.98
+Bot,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+Bot,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+Bot,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+Bot,Total Backward Packets,integrality,integer-valued,100,1.0
+Bot,Total Fwd Packets,integrality,integer-valued,100,1.0
+Bot,Total Length of Bwd Packets,integrality,integer-valued,100,1.0
+Bot,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+Bot,URG Flag Count,integrality,integer-valued,100,1.0
+Bot,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+Bot,min_seg_size_forward,integrality,integer-valued,99,0.99
+Bot,Destination Port,bounds,"[0,65535]",2,0.02
+Bot,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",5,0.05
+Bot,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",25,0.25
+Bot,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,30,0.3
+Bot,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,40,0.4
+Bot,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,36,0.36
+Bot,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,34,0.34
+Bot,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,66,0.66
+Bot,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,47,0.47
+Bot,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,25,0.25
+Bot,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,56,0.56
+Bot,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,42,0.42
+Bot,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,52,0.52
+Bot,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,71,0.71
+Bot,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,49,0.49
+Bot,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,25,0.25
+Bot,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,74,0.74
+Bot,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,69,0.69
+Bot,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,55,0.55
+Bot,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,76,0.76
+Bot,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,48,0.48
+Bot,Active Min,min_mean_max,Active Min > Active Mean,68,0.68
+Bot,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,97,0.97
+Bot,Active Max,min_mean_max,Active Mean > Active Max,71,0.71
+Bot,Idle Min,min_mean_max,Idle Min > Idle Mean,34,0.34
+Bot,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,80,0.8
+Bot,Idle Max,min_mean_max,Idle Mean > Idle Max,61,0.61
+Bot,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+Bot,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+Bot,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+Bot,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+Bot,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+Bot,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+Bot,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+Bot,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+Bot,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+Bot,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+Bot,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,90,0.9
+Bot,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,83,0.83
+Bot,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,59,0.59
+Bot,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,49,0.49
+Bot,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+Bot,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+Bot,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+Bot,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DDoS,Average Packet Size,nonfinite,finite,0,0.0
+DDoS,Average Packet Size,negative,nonnegative,13,0.13
+DDoS,Packet Length Mean,nonfinite,finite,0,0.0
+DDoS,Packet Length Mean,negative,nonnegative,9,0.09
+DDoS,Fwd IAT Max,nonfinite,finite,0,0.0
+DDoS,Fwd IAT Max,negative,nonnegative,18,0.18
+DDoS,Flow Duration,nonfinite,finite,0,0.0
+DDoS,Flow Duration,negative,nonnegative,27,0.27
+DDoS,Flow IAT Max,nonfinite,finite,0,0.0
+DDoS,Flow IAT Max,negative,nonnegative,17,0.17
+DDoS,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+DDoS,Subflow Fwd Bytes,negative,nonnegative,61,0.61
+DDoS,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+DDoS,Total Length of Fwd Packets,negative,nonnegative,53,0.53
+DDoS,Fwd IAT Mean,nonfinite,finite,0,0.0
+DDoS,Fwd IAT Mean,negative,nonnegative,23,0.23
+DDoS,Fwd Packet Length Max,nonfinite,finite,0,0.0
+DDoS,Fwd Packet Length Max,negative,nonnegative,48,0.48
+DDoS,Flow Packets/s,nonfinite,finite,0,0.0
+DDoS,Flow Packets/s,negative,nonnegative,62,0.62
+DDoS,Fwd Packets/s,nonfinite,finite,0,0.0
+DDoS,Fwd Packets/s,negative,nonnegative,53,0.53
+DDoS,Flow IAT Mean,nonfinite,finite,0,0.0
+DDoS,Flow IAT Mean,negative,nonnegative,17,0.17
+DDoS,Packet Length Std,nonfinite,finite,0,0.0
+DDoS,Packet Length Std,negative,nonnegative,17,0.17
+DDoS,Packet Length Variance,nonfinite,finite,0,0.0
+DDoS,Packet Length Variance,negative,nonnegative,30,0.3
+DDoS,Max Packet Length,nonfinite,finite,0,0.0
+DDoS,Max Packet Length,negative,nonnegative,22,0.22
+DDoS,Fwd Header Length.1,nonfinite,finite,0,0.0
+DDoS,Fwd Header Length.1,negative,nonnegative,30,0.3
+DDoS,Fwd Header Length,nonfinite,finite,0,0.0
+DDoS,Fwd Header Length,negative,nonnegative,52,0.52
+DDoS,Fwd IAT Total,nonfinite,finite,0,0.0
+DDoS,Fwd IAT Total,negative,nonnegative,32,0.32
+DDoS,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+DDoS,Fwd Packet Length Mean,negative,nonnegative,38,0.38
+DDoS,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+DDoS,Avg Fwd Segment Size,negative,nonnegative,39,0.39
+DDoS,Flow IAT Std,nonfinite,finite,0,0.0
+DDoS,Flow IAT Std,negative,nonnegative,20,0.2
+DDoS,Bwd Packets/s,nonfinite,finite,0,0.0
+DDoS,Bwd Packets/s,negative,nonnegative,51,0.51
+DDoS,Flow Bytes/s,nonfinite,finite,0,0.0
+DDoS,Flow Bytes/s,negative,nonnegative,64,0.64
+DDoS,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+DDoS,Bwd Packet Length Mean,negative,nonnegative,18,0.18
+DDoS,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+DDoS,Avg Bwd Segment Size,negative,nonnegative,15,0.15
+DDoS,Bwd Header Length,nonfinite,finite,0,0.0
+DDoS,Bwd Header Length,negative,nonnegative,64,0.64
+DDoS,Fwd IAT Std,nonfinite,finite,0,0.0
+DDoS,Fwd IAT Std,negative,nonnegative,15,0.15
+DDoS,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+DDoS,Total Length of Bwd Packets,negative,nonnegative,35,0.35
+DDoS,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+DDoS,Subflow Bwd Bytes,negative,nonnegative,37,0.37
+DDoS,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+DDoS,Bwd Packet Length Max,nonfinite,finite,0,0.0
+DDoS,Bwd Packet Length Max,negative,nonnegative,19,0.19
+DDoS,Fwd Packet Length Std,nonfinite,finite,0,0.0
+DDoS,Fwd Packet Length Std,negative,nonnegative,37,0.37
+DDoS,Bwd IAT Max,nonfinite,finite,0,0.0
+DDoS,Bwd IAT Max,negative,nonnegative,48,0.48
+DDoS,Bwd IAT Mean,nonfinite,finite,0,0.0
+DDoS,Bwd IAT Mean,negative,nonnegative,75,0.75
+DDoS,Bwd Packet Length Std,nonfinite,finite,0,0.0
+DDoS,Bwd Packet Length Std,negative,nonnegative,25,0.25
+DDoS,Bwd IAT Total,nonfinite,finite,0,0.0
+DDoS,Bwd IAT Total,negative,nonnegative,51,0.51
+DDoS,Destination Port,nonfinite,finite,0,0.0
+DDoS,Destination Port,negative,nonnegative,72,0.72
+DDoS,Total Backward Packets,nonfinite,finite,0,0.0
+DDoS,Total Backward Packets,negative,nonnegative,54,0.54
+DDoS,Subflow Bwd Packets,nonfinite,finite,0,0.0
+DDoS,Subflow Bwd Packets,negative,nonnegative,44,0.44
+DDoS,Bwd IAT Std,nonfinite,finite,0,0.0
+DDoS,Bwd IAT Std,negative,nonnegative,50,0.5
+DDoS,Subflow Fwd Packets,nonfinite,finite,0,0.0
+DDoS,Subflow Fwd Packets,negative,nonnegative,38,0.38
+DDoS,Total Fwd Packets,nonfinite,finite,0,0.0
+DDoS,Total Fwd Packets,negative,nonnegative,49,0.49
+DDoS,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+DDoS,Fwd IAT Min,nonfinite,finite,0,0.0
+DDoS,Fwd IAT Min,negative,nonnegative,60,0.6
+DDoS,act_data_pkt_fwd,nonfinite,finite,0,0.0
+DDoS,act_data_pkt_fwd,negative,nonnegative,35,0.35
+DDoS,Bwd IAT Min,nonfinite,finite,0,0.0
+DDoS,Bwd IAT Min,negative,nonnegative,46,0.46
+DDoS,min_seg_size_forward,nonfinite,finite,0,0.0
+DDoS,min_seg_size_forward,negative,nonnegative,46,0.46
+DDoS,Flow IAT Min,nonfinite,finite,0,0.0
+DDoS,Flow IAT Min,negative,negative except unresolved sentinel,30,0.3
+DDoS,Idle Max,nonfinite,finite,0,0.0
+DDoS,Idle Max,negative,nonnegative,23,0.23
+DDoS,Idle Mean,nonfinite,finite,0,0.0
+DDoS,Idle Mean,negative,nonnegative,17,0.17
+DDoS,Idle Min,nonfinite,finite,0,0.0
+DDoS,Idle Min,negative,nonnegative,23,0.23
+DDoS,Active Max,nonfinite,finite,0,0.0
+DDoS,Active Max,negative,nonnegative,43,0.43
+DDoS,Active Mean,nonfinite,finite,0,0.0
+DDoS,Active Mean,negative,nonnegative,61,0.61
+DDoS,Fwd Packet Length Min,nonfinite,finite,0,0.0
+DDoS,Fwd Packet Length Min,negative,nonnegative,34,0.34
+DDoS,Active Min,nonfinite,finite,0,0.0
+DDoS,Active Min,negative,nonnegative,39,0.39
+DDoS,Min Packet Length,nonfinite,finite,0,0.0
+DDoS,Min Packet Length,negative,nonnegative,35,0.35
+DDoS,Bwd Packet Length Min,nonfinite,finite,0,0.0
+DDoS,Bwd Packet Length Min,negative,nonnegative,53,0.53
+DDoS,Down/Up Ratio,nonfinite,finite,0,0.0
+DDoS,Down/Up Ratio,negative,nonnegative,19,0.19
+DDoS,Idle Std,nonfinite,finite,0,0.0
+DDoS,Idle Std,negative,nonnegative,42,0.42
+DDoS,Active Std,nonfinite,finite,0,0.0
+DDoS,Active Std,negative,nonnegative,67,0.67
+DDoS,SYN Flag Count,nonfinite,finite,0,0.0
+DDoS,SYN Flag Count,negative,nonnegative,67,0.67
+DDoS,Fwd PSH Flags,nonfinite,finite,0,0.0
+DDoS,Fwd PSH Flags,negative,nonnegative,53,0.53
+DDoS,PSH Flag Count,nonfinite,finite,0,0.0
+DDoS,PSH Flag Count,negative,nonnegative,5,0.05
+DDoS,URG Flag Count,nonfinite,finite,0,0.0
+DDoS,URG Flag Count,negative,nonnegative,58,0.58
+DDoS,Bwd Header Length,integrality,integer-valued,99,0.99
+DDoS,Bwd IAT Max,integrality,integer-valued,52,0.52
+DDoS,Bwd IAT Min,integrality,integer-valued,77,0.77
+DDoS,Bwd IAT Total,integrality,integer-valued,1,0.01
+DDoS,Bwd Packet Length Max,integrality,integer-valued,99,0.99
+DDoS,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+DDoS,Destination Port,integrality,integer-valued,100,1.0
+DDoS,Down/Up Ratio,integrality,integer-valued,100,1.0
+DDoS,Flow Duration,integrality,integer-valued,0,0.0
+DDoS,Fwd Header Length,integrality,integer-valued,92,0.92
+DDoS,Fwd Header Length.1,integrality,integer-valued,81,0.81
+DDoS,Fwd IAT Max,integrality,integer-valued,11,0.11
+DDoS,Fwd IAT Min,integrality,integer-valued,86,0.86
+DDoS,Fwd IAT Total,integrality,integer-valued,0,0.0
+DDoS,Fwd PSH Flags,integrality,integer-valued,100,1.0
+DDoS,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+DDoS,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+DDoS,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+DDoS,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+DDoS,Max Packet Length,integrality,integer-valued,100,1.0
+DDoS,Min Packet Length,integrality,integer-valued,100,1.0
+DDoS,PSH Flag Count,integrality,integer-valued,100,1.0
+DDoS,SYN Flag Count,integrality,integer-valued,100,1.0
+DDoS,Subflow Bwd Bytes,integrality,integer-valued,100,1.0
+DDoS,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+DDoS,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+DDoS,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+DDoS,Total Backward Packets,integrality,integer-valued,100,1.0
+DDoS,Total Fwd Packets,integrality,integer-valued,100,1.0
+DDoS,Total Length of Bwd Packets,integrality,integer-valued,100,1.0
+DDoS,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+DDoS,URG Flag Count,integrality,integer-valued,100,1.0
+DDoS,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+DDoS,min_seg_size_forward,integrality,integer-valued,99,0.99
+DDoS,Destination Port,bounds,"[0,65535]",72,0.72
+DDoS,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",25,0.25
+DDoS,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",39,0.39
+DDoS,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,43,0.43
+DDoS,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,67,0.67
+DDoS,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,49,0.49
+DDoS,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,18,0.18
+DDoS,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,22,0.22
+DDoS,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,14,0.14
+DDoS,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,10,0.1
+DDoS,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,24,0.24
+DDoS,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,24,0.24
+DDoS,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,26,0.26
+DDoS,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,28,0.28
+DDoS,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,17,0.17
+DDoS,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,16,0.16
+DDoS,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,29,0.29
+DDoS,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,21,0.21
+DDoS,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,69,0.69
+DDoS,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,86,0.86
+DDoS,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,41,0.41
+DDoS,Active Min,min_mean_max,Active Min > Active Mean,71,0.71
+DDoS,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,82,0.82
+DDoS,Active Max,min_mean_max,Active Mean > Active Max,42,0.42
+DDoS,Idle Min,min_mean_max,Idle Min > Idle Mean,39,0.39
+DDoS,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,75,0.75
+DDoS,Idle Max,min_mean_max,Idle Mean > Idle Max,46,0.46
+DDoS,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DDoS,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DDoS,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DDoS,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DDoS,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DDoS,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DDoS,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DDoS,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DDoS,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DDoS,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DDoS,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,79,0.79
+DDoS,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,90,0.9
+DDoS,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,55,0.55
+DDoS,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,80,0.8
+DDoS,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DDoS,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DDoS,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DDoS,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DoS GoldenEye,Average Packet Size,nonfinite,finite,0,0.0
+DoS GoldenEye,Average Packet Size,negative,nonnegative,3,0.03
+DoS GoldenEye,Packet Length Mean,nonfinite,finite,0,0.0
+DoS GoldenEye,Packet Length Mean,negative,nonnegative,6,0.06
+DoS GoldenEye,Fwd IAT Max,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd IAT Max,negative,nonnegative,3,0.03
+DoS GoldenEye,Flow Duration,nonfinite,finite,0,0.0
+DoS GoldenEye,Flow Duration,negative,nonnegative,0,0.0
+DoS GoldenEye,Flow IAT Max,nonfinite,finite,0,0.0
+DoS GoldenEye,Flow IAT Max,negative,nonnegative,3,0.03
+DoS GoldenEye,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+DoS GoldenEye,Subflow Fwd Bytes,negative,nonnegative,39,0.39
+DoS GoldenEye,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+DoS GoldenEye,Total Length of Fwd Packets,negative,nonnegative,30,0.3
+DoS GoldenEye,Fwd IAT Mean,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd IAT Mean,negative,nonnegative,16,0.16
+DoS GoldenEye,Fwd Packet Length Max,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd Packet Length Max,negative,nonnegative,17,0.17
+DoS GoldenEye,Flow Packets/s,nonfinite,finite,0,0.0
+DoS GoldenEye,Flow Packets/s,negative,nonnegative,29,0.29
+DoS GoldenEye,Fwd Packets/s,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd Packets/s,negative,nonnegative,54,0.54
+DoS GoldenEye,Flow IAT Mean,nonfinite,finite,0,0.0
+DoS GoldenEye,Flow IAT Mean,negative,nonnegative,9,0.09
+DoS GoldenEye,Packet Length Std,nonfinite,finite,0,0.0
+DoS GoldenEye,Packet Length Std,negative,nonnegative,8,0.08
+DoS GoldenEye,Packet Length Variance,nonfinite,finite,0,0.0
+DoS GoldenEye,Packet Length Variance,negative,nonnegative,13,0.13
+DoS GoldenEye,Max Packet Length,nonfinite,finite,0,0.0
+DoS GoldenEye,Max Packet Length,negative,nonnegative,11,0.11
+DoS GoldenEye,Fwd Header Length.1,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd Header Length.1,negative,nonnegative,38,0.38
+DoS GoldenEye,Fwd Header Length,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd Header Length,negative,nonnegative,50,0.5
+DoS GoldenEye,Fwd IAT Total,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd IAT Total,negative,nonnegative,8,0.08
+DoS GoldenEye,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd Packet Length Mean,negative,nonnegative,16,0.16
+DoS GoldenEye,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+DoS GoldenEye,Avg Fwd Segment Size,negative,nonnegative,16,0.16
+DoS GoldenEye,Flow IAT Std,nonfinite,finite,0,0.0
+DoS GoldenEye,Flow IAT Std,negative,nonnegative,17,0.17
+DoS GoldenEye,Bwd Packets/s,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd Packets/s,negative,nonnegative,34,0.34
+DoS GoldenEye,Flow Bytes/s,nonfinite,finite,0,0.0
+DoS GoldenEye,Flow Bytes/s,negative,nonnegative,60,0.6
+DoS GoldenEye,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd Packet Length Mean,negative,nonnegative,9,0.09
+DoS GoldenEye,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+DoS GoldenEye,Avg Bwd Segment Size,negative,nonnegative,8,0.08
+DoS GoldenEye,Bwd Header Length,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd Header Length,negative,nonnegative,62,0.62
+DoS GoldenEye,Fwd IAT Std,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd IAT Std,negative,nonnegative,29,0.29
+DoS GoldenEye,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+DoS GoldenEye,Total Length of Bwd Packets,negative,nonnegative,58,0.58
+DoS GoldenEye,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+DoS GoldenEye,Subflow Bwd Bytes,negative,nonnegative,68,0.68
+DoS GoldenEye,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd Packet Length Max,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd Packet Length Max,negative,nonnegative,9,0.09
+DoS GoldenEye,Fwd Packet Length Std,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd Packet Length Std,negative,nonnegative,18,0.18
+DoS GoldenEye,Bwd IAT Max,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd IAT Max,negative,nonnegative,26,0.26
+DoS GoldenEye,Bwd IAT Mean,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd IAT Mean,negative,nonnegative,20,0.2
+DoS GoldenEye,Bwd Packet Length Std,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd Packet Length Std,negative,nonnegative,8,0.08
+DoS GoldenEye,Bwd IAT Total,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd IAT Total,negative,nonnegative,28,0.28
+DoS GoldenEye,Destination Port,nonfinite,finite,0,0.0
+DoS GoldenEye,Destination Port,negative,nonnegative,51,0.51
+DoS GoldenEye,Total Backward Packets,nonfinite,finite,0,0.0
+DoS GoldenEye,Total Backward Packets,negative,nonnegative,31,0.31
+DoS GoldenEye,Subflow Bwd Packets,nonfinite,finite,0,0.0
+DoS GoldenEye,Subflow Bwd Packets,negative,nonnegative,53,0.53
+DoS GoldenEye,Bwd IAT Std,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd IAT Std,negative,nonnegative,20,0.2
+DoS GoldenEye,Subflow Fwd Packets,nonfinite,finite,0,0.0
+DoS GoldenEye,Subflow Fwd Packets,negative,nonnegative,44,0.44
+DoS GoldenEye,Total Fwd Packets,nonfinite,finite,0,0.0
+DoS GoldenEye,Total Fwd Packets,negative,nonnegative,47,0.47
+DoS GoldenEye,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd IAT Min,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd IAT Min,negative,nonnegative,23,0.23
+DoS GoldenEye,act_data_pkt_fwd,nonfinite,finite,0,0.0
+DoS GoldenEye,act_data_pkt_fwd,negative,nonnegative,51,0.51
+DoS GoldenEye,Bwd IAT Min,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd IAT Min,negative,nonnegative,42,0.42
+DoS GoldenEye,min_seg_size_forward,nonfinite,finite,0,0.0
+DoS GoldenEye,min_seg_size_forward,negative,nonnegative,62,0.62
+DoS GoldenEye,Flow IAT Min,nonfinite,finite,0,0.0
+DoS GoldenEye,Flow IAT Min,negative,negative except unresolved sentinel,43,0.43
+DoS GoldenEye,Idle Max,nonfinite,finite,0,0.0
+DoS GoldenEye,Idle Max,negative,nonnegative,5,0.05
+DoS GoldenEye,Idle Mean,nonfinite,finite,0,0.0
+DoS GoldenEye,Idle Mean,negative,nonnegative,5,0.05
+DoS GoldenEye,Idle Min,nonfinite,finite,0,0.0
+DoS GoldenEye,Idle Min,negative,nonnegative,6,0.06
+DoS GoldenEye,Active Max,nonfinite,finite,0,0.0
+DoS GoldenEye,Active Max,negative,nonnegative,42,0.42
+DoS GoldenEye,Active Mean,nonfinite,finite,0,0.0
+DoS GoldenEye,Active Mean,negative,nonnegative,41,0.41
+DoS GoldenEye,Fwd Packet Length Min,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd Packet Length Min,negative,nonnegative,54,0.54
+DoS GoldenEye,Active Min,nonfinite,finite,0,0.0
+DoS GoldenEye,Active Min,negative,nonnegative,32,0.32
+DoS GoldenEye,Min Packet Length,nonfinite,finite,0,0.0
+DoS GoldenEye,Min Packet Length,negative,nonnegative,32,0.32
+DoS GoldenEye,Bwd Packet Length Min,nonfinite,finite,0,0.0
+DoS GoldenEye,Bwd Packet Length Min,negative,nonnegative,44,0.44
+DoS GoldenEye,Down/Up Ratio,nonfinite,finite,0,0.0
+DoS GoldenEye,Down/Up Ratio,negative,nonnegative,34,0.34
+DoS GoldenEye,Idle Std,nonfinite,finite,0,0.0
+DoS GoldenEye,Idle Std,negative,nonnegative,55,0.55
+DoS GoldenEye,Active Std,nonfinite,finite,0,0.0
+DoS GoldenEye,Active Std,negative,nonnegative,64,0.64
+DoS GoldenEye,SYN Flag Count,nonfinite,finite,0,0.0
+DoS GoldenEye,SYN Flag Count,negative,nonnegative,39,0.39
+DoS GoldenEye,Fwd PSH Flags,nonfinite,finite,0,0.0
+DoS GoldenEye,Fwd PSH Flags,negative,nonnegative,39,0.39
+DoS GoldenEye,PSH Flag Count,nonfinite,finite,0,0.0
+DoS GoldenEye,PSH Flag Count,negative,nonnegative,3,0.03
+DoS GoldenEye,URG Flag Count,nonfinite,finite,0,0.0
+DoS GoldenEye,URG Flag Count,negative,nonnegative,49,0.49
+DoS GoldenEye,Bwd Header Length,integrality,integer-valued,99,0.99
+DoS GoldenEye,Bwd IAT Max,integrality,integer-valued,55,0.55
+DoS GoldenEye,Bwd IAT Min,integrality,integer-valued,73,0.73
+DoS GoldenEye,Bwd IAT Total,integrality,integer-valued,15,0.15
+DoS GoldenEye,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+DoS GoldenEye,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+DoS GoldenEye,Destination Port,integrality,integer-valued,100,1.0
+DoS GoldenEye,Down/Up Ratio,integrality,integer-valued,100,1.0
+DoS GoldenEye,Flow Duration,integrality,integer-valued,0,0.0
+DoS GoldenEye,Fwd Header Length,integrality,integer-valued,85,0.85
+DoS GoldenEye,Fwd Header Length.1,integrality,integer-valued,79,0.79
+DoS GoldenEye,Fwd IAT Max,integrality,integer-valued,18,0.18
+DoS GoldenEye,Fwd IAT Min,integrality,integer-valued,53,0.53
+DoS GoldenEye,Fwd IAT Total,integrality,integer-valued,0,0.0
+DoS GoldenEye,Fwd PSH Flags,integrality,integer-valued,100,1.0
+DoS GoldenEye,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+DoS GoldenEye,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+DoS GoldenEye,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+DoS GoldenEye,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+DoS GoldenEye,Max Packet Length,integrality,integer-valued,100,1.0
+DoS GoldenEye,Min Packet Length,integrality,integer-valued,100,1.0
+DoS GoldenEye,PSH Flag Count,integrality,integer-valued,100,1.0
+DoS GoldenEye,SYN Flag Count,integrality,integer-valued,100,1.0
+DoS GoldenEye,Subflow Bwd Bytes,integrality,integer-valued,100,1.0
+DoS GoldenEye,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+DoS GoldenEye,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+DoS GoldenEye,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+DoS GoldenEye,Total Backward Packets,integrality,integer-valued,100,1.0
+DoS GoldenEye,Total Fwd Packets,integrality,integer-valued,100,1.0
+DoS GoldenEye,Total Length of Bwd Packets,integrality,integer-valued,100,1.0
+DoS GoldenEye,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+DoS GoldenEye,URG Flag Count,integrality,integer-valued,100,1.0
+DoS GoldenEye,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+DoS GoldenEye,min_seg_size_forward,integrality,integer-valued,99,0.99
+DoS GoldenEye,Destination Port,bounds,"[0,65535]",51,0.51
+DoS GoldenEye,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",5,0.05
+DoS GoldenEye,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",46,0.46
+DoS GoldenEye,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,18,0.18
+DoS GoldenEye,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,24,0.24
+DoS GoldenEye,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,16,0.16
+DoS GoldenEye,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,9,0.09
+DoS GoldenEye,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,14,0.14
+DoS GoldenEye,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,9,0.09
+DoS GoldenEye,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,6,0.06
+DoS GoldenEye,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,14,0.14
+DoS GoldenEye,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,11,0.11
+DoS GoldenEye,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,7,0.07
+DoS GoldenEye,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,20,0.2
+DoS GoldenEye,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,15,0.15
+DoS GoldenEye,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,41,0.41
+DoS GoldenEye,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,47,0.47
+DoS GoldenEye,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,22,0.22
+DoS GoldenEye,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,20,0.2
+DoS GoldenEye,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,33,0.33
+DoS GoldenEye,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,28,0.28
+DoS GoldenEye,Active Min,min_mean_max,Active Min > Active Mean,71,0.71
+DoS GoldenEye,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,86,0.86
+DoS GoldenEye,Active Max,min_mean_max,Active Mean > Active Max,51,0.51
+DoS GoldenEye,Idle Min,min_mean_max,Idle Min > Idle Mean,38,0.38
+DoS GoldenEye,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,65,0.65
+DoS GoldenEye,Idle Max,min_mean_max,Idle Mean > Idle Max,39,0.39
+DoS GoldenEye,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DoS GoldenEye,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DoS GoldenEye,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DoS GoldenEye,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DoS GoldenEye,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DoS GoldenEye,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DoS GoldenEye,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DoS GoldenEye,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DoS GoldenEye,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DoS GoldenEye,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DoS GoldenEye,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,64,0.64
+DoS GoldenEye,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,59,0.59
+DoS GoldenEye,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,39,0.39
+DoS GoldenEye,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,64,0.64
+DoS GoldenEye,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DoS GoldenEye,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DoS GoldenEye,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DoS GoldenEye,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DoS Hulk,Average Packet Size,nonfinite,finite,0,0.0
+DoS Hulk,Average Packet Size,negative,nonnegative,0,0.0
+DoS Hulk,Packet Length Mean,nonfinite,finite,0,0.0
+DoS Hulk,Packet Length Mean,negative,nonnegative,0,0.0
+DoS Hulk,Fwd IAT Max,nonfinite,finite,0,0.0
+DoS Hulk,Fwd IAT Max,negative,nonnegative,5,0.05
+DoS Hulk,Flow Duration,nonfinite,finite,0,0.0
+DoS Hulk,Flow Duration,negative,nonnegative,3,0.03
+DoS Hulk,Flow IAT Max,nonfinite,finite,0,0.0
+DoS Hulk,Flow IAT Max,negative,nonnegative,5,0.05
+DoS Hulk,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+DoS Hulk,Subflow Fwd Bytes,negative,nonnegative,57,0.57
+DoS Hulk,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+DoS Hulk,Total Length of Fwd Packets,negative,nonnegative,59,0.59
+DoS Hulk,Fwd IAT Mean,nonfinite,finite,0,0.0
+DoS Hulk,Fwd IAT Mean,negative,nonnegative,4,0.04
+DoS Hulk,Fwd Packet Length Max,nonfinite,finite,0,0.0
+DoS Hulk,Fwd Packet Length Max,negative,nonnegative,9,0.09
+DoS Hulk,Flow Packets/s,nonfinite,finite,0,0.0
+DoS Hulk,Flow Packets/s,negative,nonnegative,37,0.37
+DoS Hulk,Fwd Packets/s,nonfinite,finite,0,0.0
+DoS Hulk,Fwd Packets/s,negative,nonnegative,30,0.3
+DoS Hulk,Flow IAT Mean,nonfinite,finite,0,0.0
+DoS Hulk,Flow IAT Mean,negative,nonnegative,4,0.04
+DoS Hulk,Packet Length Std,nonfinite,finite,0,0.0
+DoS Hulk,Packet Length Std,negative,nonnegative,0,0.0
+DoS Hulk,Packet Length Variance,nonfinite,finite,0,0.0
+DoS Hulk,Packet Length Variance,negative,nonnegative,2,0.02
+DoS Hulk,Max Packet Length,nonfinite,finite,0,0.0
+DoS Hulk,Max Packet Length,negative,nonnegative,0,0.0
+DoS Hulk,Fwd Header Length.1,nonfinite,finite,0,0.0
+DoS Hulk,Fwd Header Length.1,negative,nonnegative,51,0.51
+DoS Hulk,Fwd Header Length,nonfinite,finite,0,0.0
+DoS Hulk,Fwd Header Length,negative,nonnegative,66,0.66
+DoS Hulk,Fwd IAT Total,nonfinite,finite,0,0.0
+DoS Hulk,Fwd IAT Total,negative,nonnegative,1,0.01
+DoS Hulk,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+DoS Hulk,Fwd Packet Length Mean,negative,nonnegative,5,0.05
+DoS Hulk,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+DoS Hulk,Avg Fwd Segment Size,negative,nonnegative,5,0.05
+DoS Hulk,Flow IAT Std,nonfinite,finite,0,0.0
+DoS Hulk,Flow IAT Std,negative,nonnegative,4,0.04
+DoS Hulk,Bwd Packets/s,nonfinite,finite,0,0.0
+DoS Hulk,Bwd Packets/s,negative,nonnegative,40,0.4
+DoS Hulk,Flow Bytes/s,nonfinite,finite,0,0.0
+DoS Hulk,Flow Bytes/s,negative,nonnegative,45,0.45
+DoS Hulk,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+DoS Hulk,Bwd Packet Length Mean,negative,nonnegative,0,0.0
+DoS Hulk,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+DoS Hulk,Avg Bwd Segment Size,negative,nonnegative,0,0.0
+DoS Hulk,Bwd Header Length,nonfinite,finite,0,0.0
+DoS Hulk,Bwd Header Length,negative,nonnegative,52,0.52
+DoS Hulk,Fwd IAT Std,nonfinite,finite,0,0.0
+DoS Hulk,Fwd IAT Std,negative,nonnegative,3,0.03
+DoS Hulk,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+DoS Hulk,Total Length of Bwd Packets,negative,nonnegative,39,0.39
+DoS Hulk,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+DoS Hulk,Subflow Bwd Bytes,negative,nonnegative,59,0.59
+DoS Hulk,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+DoS Hulk,Bwd Packet Length Max,nonfinite,finite,0,0.0
+DoS Hulk,Bwd Packet Length Max,negative,nonnegative,0,0.0
+DoS Hulk,Fwd Packet Length Std,nonfinite,finite,0,0.0
+DoS Hulk,Fwd Packet Length Std,negative,nonnegative,4,0.04
+DoS Hulk,Bwd IAT Max,nonfinite,finite,0,0.0
+DoS Hulk,Bwd IAT Max,negative,nonnegative,40,0.4
+DoS Hulk,Bwd IAT Mean,nonfinite,finite,0,0.0
+DoS Hulk,Bwd IAT Mean,negative,nonnegative,53,0.53
+DoS Hulk,Bwd Packet Length Std,nonfinite,finite,0,0.0
+DoS Hulk,Bwd Packet Length Std,negative,nonnegative,0,0.0
+DoS Hulk,Bwd IAT Total,nonfinite,finite,0,0.0
+DoS Hulk,Bwd IAT Total,negative,nonnegative,26,0.26
+DoS Hulk,Destination Port,nonfinite,finite,0,0.0
+DoS Hulk,Destination Port,negative,nonnegative,53,0.53
+DoS Hulk,Total Backward Packets,nonfinite,finite,0,0.0
+DoS Hulk,Total Backward Packets,negative,nonnegative,63,0.63
+DoS Hulk,Subflow Bwd Packets,nonfinite,finite,0,0.0
+DoS Hulk,Subflow Bwd Packets,negative,nonnegative,40,0.4
+DoS Hulk,Bwd IAT Std,nonfinite,finite,0,0.0
+DoS Hulk,Bwd IAT Std,negative,nonnegative,29,0.29
+DoS Hulk,Subflow Fwd Packets,nonfinite,finite,0,0.0
+DoS Hulk,Subflow Fwd Packets,negative,nonnegative,56,0.56
+DoS Hulk,Total Fwd Packets,nonfinite,finite,0,0.0
+DoS Hulk,Total Fwd Packets,negative,nonnegative,40,0.4
+DoS Hulk,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+DoS Hulk,Fwd IAT Min,nonfinite,finite,0,0.0
+DoS Hulk,Fwd IAT Min,negative,nonnegative,85,0.85
+DoS Hulk,act_data_pkt_fwd,nonfinite,finite,0,0.0
+DoS Hulk,act_data_pkt_fwd,negative,nonnegative,41,0.41
+DoS Hulk,Bwd IAT Min,nonfinite,finite,0,0.0
+DoS Hulk,Bwd IAT Min,negative,nonnegative,76,0.76
+DoS Hulk,min_seg_size_forward,nonfinite,finite,0,0.0
+DoS Hulk,min_seg_size_forward,negative,nonnegative,52,0.52
+DoS Hulk,Flow IAT Min,nonfinite,finite,0,0.0
+DoS Hulk,Flow IAT Min,negative,negative except unresolved sentinel,42,0.42
+DoS Hulk,Idle Max,nonfinite,finite,0,0.0
+DoS Hulk,Idle Max,negative,nonnegative,2,0.02
+DoS Hulk,Idle Mean,nonfinite,finite,0,0.0
+DoS Hulk,Idle Mean,negative,nonnegative,2,0.02
+DoS Hulk,Idle Min,nonfinite,finite,0,0.0
+DoS Hulk,Idle Min,negative,nonnegative,4,0.04
+DoS Hulk,Active Max,nonfinite,finite,0,0.0
+DoS Hulk,Active Max,negative,nonnegative,56,0.56
+DoS Hulk,Active Mean,nonfinite,finite,0,0.0
+DoS Hulk,Active Mean,negative,nonnegative,61,0.61
+DoS Hulk,Fwd Packet Length Min,nonfinite,finite,0,0.0
+DoS Hulk,Fwd Packet Length Min,negative,nonnegative,32,0.32
+DoS Hulk,Active Min,nonfinite,finite,0,0.0
+DoS Hulk,Active Min,negative,nonnegative,49,0.49
+DoS Hulk,Min Packet Length,nonfinite,finite,0,0.0
+DoS Hulk,Min Packet Length,negative,nonnegative,46,0.46
+DoS Hulk,Bwd Packet Length Min,nonfinite,finite,0,0.0
+DoS Hulk,Bwd Packet Length Min,negative,nonnegative,31,0.31
+DoS Hulk,Down/Up Ratio,nonfinite,finite,0,0.0
+DoS Hulk,Down/Up Ratio,negative,nonnegative,6,0.06
+DoS Hulk,Idle Std,nonfinite,finite,0,0.0
+DoS Hulk,Idle Std,negative,nonnegative,52,0.52
+DoS Hulk,Active Std,nonfinite,finite,0,0.0
+DoS Hulk,Active Std,negative,nonnegative,64,0.64
+DoS Hulk,SYN Flag Count,nonfinite,finite,0,0.0
+DoS Hulk,SYN Flag Count,negative,nonnegative,80,0.8
+DoS Hulk,Fwd PSH Flags,nonfinite,finite,0,0.0
+DoS Hulk,Fwd PSH Flags,negative,nonnegative,73,0.73
+DoS Hulk,PSH Flag Count,nonfinite,finite,0,0.0
+DoS Hulk,PSH Flag Count,negative,nonnegative,16,0.16
+DoS Hulk,URG Flag Count,nonfinite,finite,0,0.0
+DoS Hulk,URG Flag Count,negative,nonnegative,46,0.46
+DoS Hulk,Bwd Header Length,integrality,integer-valued,97,0.97
+DoS Hulk,Bwd IAT Max,integrality,integer-valued,36,0.36
+DoS Hulk,Bwd IAT Min,integrality,integer-valued,71,0.71
+DoS Hulk,Bwd IAT Total,integrality,integer-valued,3,0.03
+DoS Hulk,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+DoS Hulk,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+DoS Hulk,Destination Port,integrality,integer-valued,100,1.0
+DoS Hulk,Down/Up Ratio,integrality,integer-valued,100,1.0
+DoS Hulk,Flow Duration,integrality,integer-valued,0,0.0
+DoS Hulk,Fwd Header Length,integrality,integer-valued,82,0.82
+DoS Hulk,Fwd Header Length.1,integrality,integer-valued,77,0.77
+DoS Hulk,Fwd IAT Max,integrality,integer-valued,0,0.0
+DoS Hulk,Fwd IAT Min,integrality,integer-valued,61,0.61
+DoS Hulk,Fwd IAT Total,integrality,integer-valued,0,0.0
+DoS Hulk,Fwd PSH Flags,integrality,integer-valued,100,1.0
+DoS Hulk,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+DoS Hulk,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+DoS Hulk,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+DoS Hulk,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+DoS Hulk,Max Packet Length,integrality,integer-valued,100,1.0
+DoS Hulk,Min Packet Length,integrality,integer-valued,100,1.0
+DoS Hulk,PSH Flag Count,integrality,integer-valued,100,1.0
+DoS Hulk,SYN Flag Count,integrality,integer-valued,100,1.0
+DoS Hulk,Subflow Bwd Bytes,integrality,integer-valued,99,0.99
+DoS Hulk,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+DoS Hulk,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+DoS Hulk,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+DoS Hulk,Total Backward Packets,integrality,integer-valued,100,1.0
+DoS Hulk,Total Fwd Packets,integrality,integer-valued,100,1.0
+DoS Hulk,Total Length of Bwd Packets,integrality,integer-valued,97,0.97
+DoS Hulk,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+DoS Hulk,URG Flag Count,integrality,integer-valued,100,1.0
+DoS Hulk,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+DoS Hulk,min_seg_size_forward,integrality,integer-valued,99,0.99
+DoS Hulk,Destination Port,bounds,"[0,65535]",53,0.53
+DoS Hulk,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",23,0.23
+DoS Hulk,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",31,0.31
+DoS Hulk,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,6,0.06
+DoS Hulk,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,15,0.15
+DoS Hulk,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,13,0.13
+DoS Hulk,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,0,0.0
+DoS Hulk,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,0,0.0
+DoS Hulk,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,0,0.0
+DoS Hulk,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,0,0.0
+DoS Hulk,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,0,0.0
+DoS Hulk,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,0,0.0
+DoS Hulk,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,6,0.06
+DoS Hulk,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,8,0.08
+DoS Hulk,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,5,0.05
+DoS Hulk,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,4,0.04
+DoS Hulk,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,7,0.07
+DoS Hulk,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,5,0.05
+DoS Hulk,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,45,0.45
+DoS Hulk,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,54,0.54
+DoS Hulk,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,30,0.3
+DoS Hulk,Active Min,min_mean_max,Active Min > Active Mean,68,0.68
+DoS Hulk,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,81,0.81
+DoS Hulk,Active Max,min_mean_max,Active Mean > Active Max,47,0.47
+DoS Hulk,Idle Min,min_mean_max,Idle Min > Idle Mean,44,0.44
+DoS Hulk,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,76,0.76
+DoS Hulk,Idle Max,min_mean_max,Idle Mean > Idle Max,53,0.53
+DoS Hulk,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DoS Hulk,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DoS Hulk,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DoS Hulk,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DoS Hulk,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DoS Hulk,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DoS Hulk,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DoS Hulk,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DoS Hulk,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DoS Hulk,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DoS Hulk,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,85,0.85
+DoS Hulk,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,92,0.92
+DoS Hulk,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,61,0.61
+DoS Hulk,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,77,0.77
+DoS Hulk,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DoS Hulk,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DoS Hulk,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DoS Hulk,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DoS Slowhttptest,Average Packet Size,nonfinite,finite,0,0.0
+DoS Slowhttptest,Average Packet Size,negative,nonnegative,18,0.18
+DoS Slowhttptest,Packet Length Mean,nonfinite,finite,0,0.0
+DoS Slowhttptest,Packet Length Mean,negative,nonnegative,8,0.08
+DoS Slowhttptest,Fwd IAT Max,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd IAT Max,negative,nonnegative,8,0.08
+DoS Slowhttptest,Flow Duration,nonfinite,finite,0,0.0
+DoS Slowhttptest,Flow Duration,negative,nonnegative,10,0.1
+DoS Slowhttptest,Flow IAT Max,nonfinite,finite,0,0.0
+DoS Slowhttptest,Flow IAT Max,negative,nonnegative,9,0.09
+DoS Slowhttptest,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+DoS Slowhttptest,Subflow Fwd Bytes,negative,nonnegative,38,0.38
+DoS Slowhttptest,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+DoS Slowhttptest,Total Length of Fwd Packets,negative,nonnegative,33,0.33
+DoS Slowhttptest,Fwd IAT Mean,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd IAT Mean,negative,nonnegative,8,0.08
+DoS Slowhttptest,Fwd Packet Length Max,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd Packet Length Max,negative,nonnegative,40,0.4
+DoS Slowhttptest,Flow Packets/s,nonfinite,finite,0,0.0
+DoS Slowhttptest,Flow Packets/s,negative,nonnegative,50,0.5
+DoS Slowhttptest,Fwd Packets/s,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd Packets/s,negative,nonnegative,48,0.48
+DoS Slowhttptest,Flow IAT Mean,nonfinite,finite,0,0.0
+DoS Slowhttptest,Flow IAT Mean,negative,nonnegative,2,0.02
+DoS Slowhttptest,Packet Length Std,nonfinite,finite,0,0.0
+DoS Slowhttptest,Packet Length Std,negative,nonnegative,33,0.33
+DoS Slowhttptest,Packet Length Variance,nonfinite,finite,0,0.0
+DoS Slowhttptest,Packet Length Variance,negative,nonnegative,36,0.36
+DoS Slowhttptest,Max Packet Length,nonfinite,finite,0,0.0
+DoS Slowhttptest,Max Packet Length,negative,nonnegative,18,0.18
+DoS Slowhttptest,Fwd Header Length.1,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd Header Length.1,negative,nonnegative,57,0.57
+DoS Slowhttptest,Fwd Header Length,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd Header Length,negative,nonnegative,42,0.42
+DoS Slowhttptest,Fwd IAT Total,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd IAT Total,negative,nonnegative,9,0.09
+DoS Slowhttptest,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd Packet Length Mean,negative,nonnegative,30,0.3
+DoS Slowhttptest,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+DoS Slowhttptest,Avg Fwd Segment Size,negative,nonnegative,28,0.28
+DoS Slowhttptest,Flow IAT Std,nonfinite,finite,0,0.0
+DoS Slowhttptest,Flow IAT Std,negative,nonnegative,10,0.1
+DoS Slowhttptest,Bwd Packets/s,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd Packets/s,negative,nonnegative,48,0.48
+DoS Slowhttptest,Flow Bytes/s,nonfinite,finite,0,0.0
+DoS Slowhttptest,Flow Bytes/s,negative,nonnegative,46,0.46
+DoS Slowhttptest,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd Packet Length Mean,negative,nonnegative,23,0.23
+DoS Slowhttptest,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+DoS Slowhttptest,Avg Bwd Segment Size,negative,nonnegative,22,0.22
+DoS Slowhttptest,Bwd Header Length,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd Header Length,negative,nonnegative,68,0.68
+DoS Slowhttptest,Fwd IAT Std,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd IAT Std,negative,nonnegative,9,0.09
+DoS Slowhttptest,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+DoS Slowhttptest,Total Length of Bwd Packets,negative,nonnegative,43,0.43
+DoS Slowhttptest,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+DoS Slowhttptest,Subflow Bwd Bytes,negative,nonnegative,54,0.54
+DoS Slowhttptest,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd Packet Length Max,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd Packet Length Max,negative,nonnegative,4,0.04
+DoS Slowhttptest,Fwd Packet Length Std,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd Packet Length Std,negative,nonnegative,32,0.32
+DoS Slowhttptest,Bwd IAT Max,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd IAT Max,negative,nonnegative,56,0.56
+DoS Slowhttptest,Bwd IAT Mean,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd IAT Mean,negative,nonnegative,55,0.55
+DoS Slowhttptest,Bwd Packet Length Std,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd Packet Length Std,negative,nonnegative,21,0.21
+DoS Slowhttptest,Bwd IAT Total,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd IAT Total,negative,nonnegative,57,0.57
+DoS Slowhttptest,Destination Port,nonfinite,finite,0,0.0
+DoS Slowhttptest,Destination Port,negative,nonnegative,63,0.63
+DoS Slowhttptest,Total Backward Packets,nonfinite,finite,0,0.0
+DoS Slowhttptest,Total Backward Packets,negative,nonnegative,64,0.64
+DoS Slowhttptest,Subflow Bwd Packets,nonfinite,finite,0,0.0
+DoS Slowhttptest,Subflow Bwd Packets,negative,nonnegative,66,0.66
+DoS Slowhttptest,Bwd IAT Std,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd IAT Std,negative,nonnegative,55,0.55
+DoS Slowhttptest,Subflow Fwd Packets,nonfinite,finite,0,0.0
+DoS Slowhttptest,Subflow Fwd Packets,negative,nonnegative,50,0.5
+DoS Slowhttptest,Total Fwd Packets,nonfinite,finite,0,0.0
+DoS Slowhttptest,Total Fwd Packets,negative,nonnegative,50,0.5
+DoS Slowhttptest,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd IAT Min,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd IAT Min,negative,nonnegative,52,0.52
+DoS Slowhttptest,act_data_pkt_fwd,nonfinite,finite,0,0.0
+DoS Slowhttptest,act_data_pkt_fwd,negative,nonnegative,34,0.34
+DoS Slowhttptest,Bwd IAT Min,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd IAT Min,negative,nonnegative,54,0.54
+DoS Slowhttptest,min_seg_size_forward,nonfinite,finite,0,0.0
+DoS Slowhttptest,min_seg_size_forward,negative,nonnegative,83,0.83
+DoS Slowhttptest,Flow IAT Min,nonfinite,finite,0,0.0
+DoS Slowhttptest,Flow IAT Min,negative,negative except unresolved sentinel,32,0.32
+DoS Slowhttptest,Idle Max,nonfinite,finite,0,0.0
+DoS Slowhttptest,Idle Max,negative,nonnegative,9,0.09
+DoS Slowhttptest,Idle Mean,nonfinite,finite,0,0.0
+DoS Slowhttptest,Idle Mean,negative,nonnegative,18,0.18
+DoS Slowhttptest,Idle Min,nonfinite,finite,0,0.0
+DoS Slowhttptest,Idle Min,negative,nonnegative,31,0.31
+DoS Slowhttptest,Active Max,nonfinite,finite,0,0.0
+DoS Slowhttptest,Active Max,negative,nonnegative,12,0.12
+DoS Slowhttptest,Active Mean,nonfinite,finite,0,0.0
+DoS Slowhttptest,Active Mean,negative,nonnegative,17,0.17
+DoS Slowhttptest,Fwd Packet Length Min,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd Packet Length Min,negative,nonnegative,13,0.13
+DoS Slowhttptest,Active Min,nonfinite,finite,0,0.0
+DoS Slowhttptest,Active Min,negative,nonnegative,17,0.17
+DoS Slowhttptest,Min Packet Length,nonfinite,finite,0,0.0
+DoS Slowhttptest,Min Packet Length,negative,nonnegative,44,0.44
+DoS Slowhttptest,Bwd Packet Length Min,nonfinite,finite,0,0.0
+DoS Slowhttptest,Bwd Packet Length Min,negative,nonnegative,51,0.51
+DoS Slowhttptest,Down/Up Ratio,nonfinite,finite,0,0.0
+DoS Slowhttptest,Down/Up Ratio,negative,nonnegative,36,0.36
+DoS Slowhttptest,Idle Std,nonfinite,finite,0,0.0
+DoS Slowhttptest,Idle Std,negative,nonnegative,22,0.22
+DoS Slowhttptest,Active Std,nonfinite,finite,0,0.0
+DoS Slowhttptest,Active Std,negative,nonnegative,44,0.44
+DoS Slowhttptest,SYN Flag Count,nonfinite,finite,0,0.0
+DoS Slowhttptest,SYN Flag Count,negative,nonnegative,42,0.42
+DoS Slowhttptest,Fwd PSH Flags,nonfinite,finite,0,0.0
+DoS Slowhttptest,Fwd PSH Flags,negative,nonnegative,42,0.42
+DoS Slowhttptest,PSH Flag Count,nonfinite,finite,0,0.0
+DoS Slowhttptest,PSH Flag Count,negative,nonnegative,2,0.02
+DoS Slowhttptest,URG Flag Count,nonfinite,finite,0,0.0
+DoS Slowhttptest,URG Flag Count,negative,nonnegative,34,0.34
+DoS Slowhttptest,Bwd Header Length,integrality,integer-valued,98,0.98
+DoS Slowhttptest,Bwd IAT Max,integrality,integer-valued,41,0.41
+DoS Slowhttptest,Bwd IAT Min,integrality,integer-valued,59,0.59
+DoS Slowhttptest,Bwd IAT Total,integrality,integer-valued,1,0.01
+DoS Slowhttptest,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Destination Port,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Down/Up Ratio,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Flow Duration,integrality,integer-valued,0,0.0
+DoS Slowhttptest,Fwd Header Length,integrality,integer-valued,76,0.76
+DoS Slowhttptest,Fwd Header Length.1,integrality,integer-valued,72,0.72
+DoS Slowhttptest,Fwd IAT Max,integrality,integer-valued,2,0.02
+DoS Slowhttptest,Fwd IAT Min,integrality,integer-valued,78,0.78
+DoS Slowhttptest,Fwd IAT Total,integrality,integer-valued,0,0.0
+DoS Slowhttptest,Fwd PSH Flags,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Max Packet Length,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Min Packet Length,integrality,integer-valued,100,1.0
+DoS Slowhttptest,PSH Flag Count,integrality,integer-valued,100,1.0
+DoS Slowhttptest,SYN Flag Count,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Subflow Bwd Bytes,integrality,integer-valued,97,0.97
+DoS Slowhttptest,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Total Backward Packets,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Total Fwd Packets,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Total Length of Bwd Packets,integrality,integer-valued,99,0.99
+DoS Slowhttptest,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+DoS Slowhttptest,URG Flag Count,integrality,integer-valued,100,1.0
+DoS Slowhttptest,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+DoS Slowhttptest,min_seg_size_forward,integrality,integer-valued,100,1.0
+DoS Slowhttptest,Destination Port,bounds,"[0,65535]",63,0.63
+DoS Slowhttptest,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",3,0.03
+DoS Slowhttptest,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",38,0.38
+DoS Slowhttptest,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,38,0.38
+DoS Slowhttptest,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,59,0.59
+DoS Slowhttptest,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,48,0.48
+DoS Slowhttptest,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,23,0.23
+DoS Slowhttptest,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,30,0.3
+DoS Slowhttptest,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,8,0.08
+DoS Slowhttptest,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,8,0.08
+DoS Slowhttptest,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,30,0.3
+DoS Slowhttptest,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,24,0.24
+DoS Slowhttptest,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,1,0.01
+DoS Slowhttptest,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,12,0.12
+DoS Slowhttptest,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,12,0.12
+DoS Slowhttptest,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,8,0.08
+DoS Slowhttptest,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,13,0.13
+DoS Slowhttptest,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,9,0.09
+DoS Slowhttptest,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,51,0.51
+DoS Slowhttptest,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,59,0.59
+DoS Slowhttptest,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,51,0.51
+DoS Slowhttptest,Active Min,min_mean_max,Active Min > Active Mean,33,0.33
+DoS Slowhttptest,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,58,0.58
+DoS Slowhttptest,Active Max,min_mean_max,Active Mean > Active Max,45,0.45
+DoS Slowhttptest,Idle Min,min_mean_max,Idle Min > Idle Mean,28,0.28
+DoS Slowhttptest,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,30,0.3
+DoS Slowhttptest,Idle Max,min_mean_max,Idle Mean > Idle Max,10,0.1
+DoS Slowhttptest,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DoS Slowhttptest,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DoS Slowhttptest,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DoS Slowhttptest,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DoS Slowhttptest,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DoS Slowhttptest,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DoS Slowhttptest,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DoS Slowhttptest,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DoS Slowhttptest,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DoS Slowhttptest,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DoS Slowhttptest,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,69,0.69
+DoS Slowhttptest,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,77,0.77
+DoS Slowhttptest,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,58,0.58
+DoS Slowhttptest,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,70,0.7
+DoS Slowhttptest,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DoS Slowhttptest,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DoS Slowhttptest,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DoS Slowhttptest,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DoS slowloris,Average Packet Size,nonfinite,finite,0,0.0
+DoS slowloris,Average Packet Size,negative,nonnegative,29,0.29
+DoS slowloris,Packet Length Mean,nonfinite,finite,0,0.0
+DoS slowloris,Packet Length Mean,negative,nonnegative,39,0.39
+DoS slowloris,Fwd IAT Max,nonfinite,finite,0,0.0
+DoS slowloris,Fwd IAT Max,negative,nonnegative,15,0.15
+DoS slowloris,Flow Duration,nonfinite,finite,0,0.0
+DoS slowloris,Flow Duration,negative,nonnegative,4,0.04
+DoS slowloris,Flow IAT Max,nonfinite,finite,0,0.0
+DoS slowloris,Flow IAT Max,negative,nonnegative,2,0.02
+DoS slowloris,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+DoS slowloris,Subflow Fwd Bytes,negative,nonnegative,36,0.36
+DoS slowloris,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+DoS slowloris,Total Length of Fwd Packets,negative,nonnegative,35,0.35
+DoS slowloris,Fwd IAT Mean,nonfinite,finite,0,0.0
+DoS slowloris,Fwd IAT Mean,negative,nonnegative,26,0.26
+DoS slowloris,Fwd Packet Length Max,nonfinite,finite,0,0.0
+DoS slowloris,Fwd Packet Length Max,negative,nonnegative,32,0.32
+DoS slowloris,Flow Packets/s,nonfinite,finite,0,0.0
+DoS slowloris,Flow Packets/s,negative,nonnegative,47,0.47
+DoS slowloris,Fwd Packets/s,nonfinite,finite,0,0.0
+DoS slowloris,Fwd Packets/s,negative,nonnegative,62,0.62
+DoS slowloris,Flow IAT Mean,nonfinite,finite,0,0.0
+DoS slowloris,Flow IAT Mean,negative,nonnegative,0,0.0
+DoS slowloris,Packet Length Std,nonfinite,finite,0,0.0
+DoS slowloris,Packet Length Std,negative,nonnegative,50,0.5
+DoS slowloris,Packet Length Variance,nonfinite,finite,0,0.0
+DoS slowloris,Packet Length Variance,negative,nonnegative,43,0.43
+DoS slowloris,Max Packet Length,nonfinite,finite,0,0.0
+DoS slowloris,Max Packet Length,negative,nonnegative,42,0.42
+DoS slowloris,Fwd Header Length.1,nonfinite,finite,0,0.0
+DoS slowloris,Fwd Header Length.1,negative,nonnegative,44,0.44
+DoS slowloris,Fwd Header Length,nonfinite,finite,0,0.0
+DoS slowloris,Fwd Header Length,negative,nonnegative,55,0.55
+DoS slowloris,Fwd IAT Total,nonfinite,finite,0,0.0
+DoS slowloris,Fwd IAT Total,negative,nonnegative,3,0.03
+DoS slowloris,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+DoS slowloris,Fwd Packet Length Mean,negative,nonnegative,29,0.29
+DoS slowloris,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+DoS slowloris,Avg Fwd Segment Size,negative,nonnegative,27,0.27
+DoS slowloris,Flow IAT Std,nonfinite,finite,0,0.0
+DoS slowloris,Flow IAT Std,negative,nonnegative,6,0.06
+DoS slowloris,Bwd Packets/s,nonfinite,finite,0,0.0
+DoS slowloris,Bwd Packets/s,negative,nonnegative,46,0.46
+DoS slowloris,Flow Bytes/s,nonfinite,finite,0,0.0
+DoS slowloris,Flow Bytes/s,negative,nonnegative,43,0.43
+DoS slowloris,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+DoS slowloris,Bwd Packet Length Mean,negative,nonnegative,73,0.73
+DoS slowloris,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+DoS slowloris,Avg Bwd Segment Size,negative,nonnegative,61,0.61
+DoS slowloris,Bwd Header Length,nonfinite,finite,0,0.0
+DoS slowloris,Bwd Header Length,negative,nonnegative,69,0.69
+DoS slowloris,Fwd IAT Std,nonfinite,finite,0,0.0
+DoS slowloris,Fwd IAT Std,negative,nonnegative,18,0.18
+DoS slowloris,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+DoS slowloris,Total Length of Bwd Packets,negative,nonnegative,45,0.45
+DoS slowloris,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+DoS slowloris,Subflow Bwd Bytes,negative,nonnegative,64,0.64
+DoS slowloris,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+DoS slowloris,Bwd Packet Length Max,nonfinite,finite,0,0.0
+DoS slowloris,Bwd Packet Length Max,negative,nonnegative,56,0.56
+DoS slowloris,Fwd Packet Length Std,nonfinite,finite,0,0.0
+DoS slowloris,Fwd Packet Length Std,negative,nonnegative,21,0.21
+DoS slowloris,Bwd IAT Max,nonfinite,finite,0,0.0
+DoS slowloris,Bwd IAT Max,negative,nonnegative,9,0.09
+DoS slowloris,Bwd IAT Mean,nonfinite,finite,0,0.0
+DoS slowloris,Bwd IAT Mean,negative,nonnegative,17,0.17
+DoS slowloris,Bwd Packet Length Std,nonfinite,finite,0,0.0
+DoS slowloris,Bwd Packet Length Std,negative,nonnegative,49,0.49
+DoS slowloris,Bwd IAT Total,nonfinite,finite,0,0.0
+DoS slowloris,Bwd IAT Total,negative,nonnegative,14,0.14
+DoS slowloris,Destination Port,nonfinite,finite,0,0.0
+DoS slowloris,Destination Port,negative,nonnegative,62,0.62
+DoS slowloris,Total Backward Packets,nonfinite,finite,0,0.0
+DoS slowloris,Total Backward Packets,negative,nonnegative,59,0.59
+DoS slowloris,Subflow Bwd Packets,nonfinite,finite,0,0.0
+DoS slowloris,Subflow Bwd Packets,negative,nonnegative,61,0.61
+DoS slowloris,Bwd IAT Std,nonfinite,finite,0,0.0
+DoS slowloris,Bwd IAT Std,negative,nonnegative,10,0.1
+DoS slowloris,Subflow Fwd Packets,nonfinite,finite,0,0.0
+DoS slowloris,Subflow Fwd Packets,negative,nonnegative,54,0.54
+DoS slowloris,Total Fwd Packets,nonfinite,finite,0,0.0
+DoS slowloris,Total Fwd Packets,negative,nonnegative,45,0.45
+DoS slowloris,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+DoS slowloris,Fwd IAT Min,nonfinite,finite,0,0.0
+DoS slowloris,Fwd IAT Min,negative,nonnegative,36,0.36
+DoS slowloris,act_data_pkt_fwd,nonfinite,finite,0,0.0
+DoS slowloris,act_data_pkt_fwd,negative,nonnegative,44,0.44
+DoS slowloris,Bwd IAT Min,nonfinite,finite,0,0.0
+DoS slowloris,Bwd IAT Min,negative,nonnegative,22,0.22
+DoS slowloris,min_seg_size_forward,nonfinite,finite,0,0.0
+DoS slowloris,min_seg_size_forward,negative,nonnegative,59,0.59
+DoS slowloris,Flow IAT Min,nonfinite,finite,0,0.0
+DoS slowloris,Flow IAT Min,negative,negative except unresolved sentinel,31,0.31
+DoS slowloris,Idle Max,nonfinite,finite,0,0.0
+DoS slowloris,Idle Max,negative,nonnegative,17,0.17
+DoS slowloris,Idle Mean,nonfinite,finite,0,0.0
+DoS slowloris,Idle Mean,negative,nonnegative,12,0.12
+DoS slowloris,Idle Min,nonfinite,finite,0,0.0
+DoS slowloris,Idle Min,negative,nonnegative,18,0.18
+DoS slowloris,Active Max,nonfinite,finite,0,0.0
+DoS slowloris,Active Max,negative,nonnegative,32,0.32
+DoS slowloris,Active Mean,nonfinite,finite,0,0.0
+DoS slowloris,Active Mean,negative,nonnegative,31,0.31
+DoS slowloris,Fwd Packet Length Min,nonfinite,finite,0,0.0
+DoS slowloris,Fwd Packet Length Min,negative,nonnegative,39,0.39
+DoS slowloris,Active Min,nonfinite,finite,0,0.0
+DoS slowloris,Active Min,negative,nonnegative,43,0.43
+DoS slowloris,Min Packet Length,nonfinite,finite,0,0.0
+DoS slowloris,Min Packet Length,negative,nonnegative,46,0.46
+DoS slowloris,Bwd Packet Length Min,nonfinite,finite,0,0.0
+DoS slowloris,Bwd Packet Length Min,negative,nonnegative,29,0.29
+DoS slowloris,Down/Up Ratio,nonfinite,finite,0,0.0
+DoS slowloris,Down/Up Ratio,negative,nonnegative,32,0.32
+DoS slowloris,Idle Std,nonfinite,finite,0,0.0
+DoS slowloris,Idle Std,negative,nonnegative,31,0.31
+DoS slowloris,Active Std,nonfinite,finite,0,0.0
+DoS slowloris,Active Std,negative,nonnegative,25,0.25
+DoS slowloris,SYN Flag Count,nonfinite,finite,0,0.0
+DoS slowloris,SYN Flag Count,negative,nonnegative,41,0.41
+DoS slowloris,Fwd PSH Flags,nonfinite,finite,0,0.0
+DoS slowloris,Fwd PSH Flags,negative,nonnegative,46,0.46
+DoS slowloris,PSH Flag Count,nonfinite,finite,0,0.0
+DoS slowloris,PSH Flag Count,negative,nonnegative,0,0.0
+DoS slowloris,URG Flag Count,nonfinite,finite,0,0.0
+DoS slowloris,URG Flag Count,negative,nonnegative,63,0.63
+DoS slowloris,Bwd Header Length,integrality,integer-valued,99,0.99
+DoS slowloris,Bwd IAT Max,integrality,integer-valued,18,0.18
+DoS slowloris,Bwd IAT Min,integrality,integer-valued,28,0.28
+DoS slowloris,Bwd IAT Total,integrality,integer-valued,1,0.01
+DoS slowloris,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+DoS slowloris,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+DoS slowloris,Destination Port,integrality,integer-valued,100,1.0
+DoS slowloris,Down/Up Ratio,integrality,integer-valued,100,1.0
+DoS slowloris,Flow Duration,integrality,integer-valued,0,0.0
+DoS slowloris,Fwd Header Length,integrality,integer-valued,73,0.73
+DoS slowloris,Fwd Header Length.1,integrality,integer-valued,81,0.81
+DoS slowloris,Fwd IAT Max,integrality,integer-valued,4,0.04
+DoS slowloris,Fwd IAT Min,integrality,integer-valued,45,0.45
+DoS slowloris,Fwd IAT Total,integrality,integer-valued,0,0.0
+DoS slowloris,Fwd PSH Flags,integrality,integer-valued,100,1.0
+DoS slowloris,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+DoS slowloris,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+DoS slowloris,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+DoS slowloris,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+DoS slowloris,Max Packet Length,integrality,integer-valued,100,1.0
+DoS slowloris,Min Packet Length,integrality,integer-valued,100,1.0
+DoS slowloris,PSH Flag Count,integrality,integer-valued,100,1.0
+DoS slowloris,SYN Flag Count,integrality,integer-valued,100,1.0
+DoS slowloris,Subflow Bwd Bytes,integrality,integer-valued,99,0.99
+DoS slowloris,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+DoS slowloris,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+DoS slowloris,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+DoS slowloris,Total Backward Packets,integrality,integer-valued,100,1.0
+DoS slowloris,Total Fwd Packets,integrality,integer-valued,100,1.0
+DoS slowloris,Total Length of Bwd Packets,integrality,integer-valued,98,0.98
+DoS slowloris,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+DoS slowloris,URG Flag Count,integrality,integer-valued,100,1.0
+DoS slowloris,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+DoS slowloris,min_seg_size_forward,integrality,integer-valued,100,1.0
+DoS slowloris,Destination Port,bounds,"[0,65535]",62,0.62
+DoS slowloris,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",0,0.0
+DoS slowloris,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",43,0.43
+DoS slowloris,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,30,0.3
+DoS slowloris,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,52,0.52
+DoS slowloris,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,42,0.42
+DoS slowloris,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,76,0.76
+DoS slowloris,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,87,0.87
+DoS slowloris,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,48,0.48
+DoS slowloris,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,40,0.4
+DoS slowloris,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,60,0.6
+DoS slowloris,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,45,0.45
+DoS slowloris,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,7,0.07
+DoS slowloris,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,16,0.16
+DoS slowloris,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,10,0.1
+DoS slowloris,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,15,0.15
+DoS slowloris,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,35,0.35
+DoS slowloris,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,24,0.24
+DoS slowloris,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,5,0.05
+DoS slowloris,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,23,0.23
+DoS slowloris,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,20,0.2
+DoS slowloris,Active Min,min_mean_max,Active Min > Active Mean,25,0.25
+DoS slowloris,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,32,0.32
+DoS slowloris,Active Max,min_mean_max,Active Mean > Active Max,26,0.26
+DoS slowloris,Idle Min,min_mean_max,Idle Min > Idle Mean,26,0.26
+DoS slowloris,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,44,0.44
+DoS slowloris,Idle Max,min_mean_max,Idle Mean > Idle Max,38,0.38
+DoS slowloris,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DoS slowloris,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+DoS slowloris,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DoS slowloris,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+DoS slowloris,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DoS slowloris,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+DoS slowloris,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DoS slowloris,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+DoS slowloris,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DoS slowloris,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+DoS slowloris,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,71,0.71
+DoS slowloris,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,75,0.75
+DoS slowloris,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,58,0.58
+DoS slowloris,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,82,0.82
+DoS slowloris,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DoS slowloris,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+DoS slowloris,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+DoS slowloris,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+FTP-Patator,Average Packet Size,nonfinite,finite,0,0.0
+FTP-Patator,Average Packet Size,negative,nonnegative,36,0.36
+FTP-Patator,Packet Length Mean,nonfinite,finite,0,0.0
+FTP-Patator,Packet Length Mean,negative,nonnegative,37,0.37
+FTP-Patator,Fwd IAT Max,nonfinite,finite,0,0.0
+FTP-Patator,Fwd IAT Max,negative,nonnegative,33,0.33
+FTP-Patator,Flow Duration,nonfinite,finite,0,0.0
+FTP-Patator,Flow Duration,negative,nonnegative,30,0.3
+FTP-Patator,Flow IAT Max,nonfinite,finite,0,0.0
+FTP-Patator,Flow IAT Max,negative,nonnegative,38,0.38
+FTP-Patator,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+FTP-Patator,Subflow Fwd Bytes,negative,nonnegative,25,0.25
+FTP-Patator,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+FTP-Patator,Total Length of Fwd Packets,negative,nonnegative,30,0.3
+FTP-Patator,Fwd IAT Mean,nonfinite,finite,0,0.0
+FTP-Patator,Fwd IAT Mean,negative,nonnegative,32,0.32
+FTP-Patator,Fwd Packet Length Max,nonfinite,finite,0,0.0
+FTP-Patator,Fwd Packet Length Max,negative,nonnegative,53,0.53
+FTP-Patator,Flow Packets/s,nonfinite,finite,0,0.0
+FTP-Patator,Flow Packets/s,negative,nonnegative,42,0.42
+FTP-Patator,Fwd Packets/s,nonfinite,finite,0,0.0
+FTP-Patator,Fwd Packets/s,negative,nonnegative,16,0.16
+FTP-Patator,Flow IAT Mean,nonfinite,finite,0,0.0
+FTP-Patator,Flow IAT Mean,negative,nonnegative,61,0.61
+FTP-Patator,Packet Length Std,nonfinite,finite,0,0.0
+FTP-Patator,Packet Length Std,negative,nonnegative,25,0.25
+FTP-Patator,Packet Length Variance,nonfinite,finite,0,0.0
+FTP-Patator,Packet Length Variance,negative,nonnegative,57,0.57
+FTP-Patator,Max Packet Length,nonfinite,finite,0,0.0
+FTP-Patator,Max Packet Length,negative,nonnegative,45,0.45
+FTP-Patator,Fwd Header Length.1,nonfinite,finite,0,0.0
+FTP-Patator,Fwd Header Length.1,negative,nonnegative,30,0.3
+FTP-Patator,Fwd Header Length,nonfinite,finite,0,0.0
+FTP-Patator,Fwd Header Length,negative,nonnegative,34,0.34
+FTP-Patator,Fwd IAT Total,nonfinite,finite,0,0.0
+FTP-Patator,Fwd IAT Total,negative,nonnegative,28,0.28
+FTP-Patator,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+FTP-Patator,Fwd Packet Length Mean,negative,nonnegative,42,0.42
+FTP-Patator,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+FTP-Patator,Avg Fwd Segment Size,negative,nonnegative,32,0.32
+FTP-Patator,Flow IAT Std,nonfinite,finite,0,0.0
+FTP-Patator,Flow IAT Std,negative,nonnegative,24,0.24
+FTP-Patator,Bwd Packets/s,nonfinite,finite,0,0.0
+FTP-Patator,Bwd Packets/s,negative,nonnegative,49,0.49
+FTP-Patator,Flow Bytes/s,nonfinite,finite,0,0.0
+FTP-Patator,Flow Bytes/s,negative,nonnegative,61,0.61
+FTP-Patator,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+FTP-Patator,Bwd Packet Length Mean,negative,nonnegative,33,0.33
+FTP-Patator,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+FTP-Patator,Avg Bwd Segment Size,negative,nonnegative,51,0.51
+FTP-Patator,Bwd Header Length,nonfinite,finite,0,0.0
+FTP-Patator,Bwd Header Length,negative,nonnegative,58,0.58
+FTP-Patator,Fwd IAT Std,nonfinite,finite,0,0.0
+FTP-Patator,Fwd IAT Std,negative,nonnegative,27,0.27
+FTP-Patator,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+FTP-Patator,Total Length of Bwd Packets,negative,nonnegative,30,0.3
+FTP-Patator,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+FTP-Patator,Subflow Bwd Bytes,negative,nonnegative,59,0.59
+FTP-Patator,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+FTP-Patator,Bwd Packet Length Max,nonfinite,finite,0,0.0
+FTP-Patator,Bwd Packet Length Max,negative,nonnegative,39,0.39
+FTP-Patator,Fwd Packet Length Std,nonfinite,finite,0,0.0
+FTP-Patator,Fwd Packet Length Std,negative,nonnegative,30,0.3
+FTP-Patator,Bwd IAT Max,nonfinite,finite,0,0.0
+FTP-Patator,Bwd IAT Max,negative,nonnegative,40,0.4
+FTP-Patator,Bwd IAT Mean,nonfinite,finite,0,0.0
+FTP-Patator,Bwd IAT Mean,negative,nonnegative,51,0.51
+FTP-Patator,Bwd Packet Length Std,nonfinite,finite,0,0.0
+FTP-Patator,Bwd Packet Length Std,negative,nonnegative,45,0.45
+FTP-Patator,Bwd IAT Total,nonfinite,finite,0,0.0
+FTP-Patator,Bwd IAT Total,negative,nonnegative,34,0.34
+FTP-Patator,Destination Port,nonfinite,finite,0,0.0
+FTP-Patator,Destination Port,negative,nonnegative,54,0.54
+FTP-Patator,Total Backward Packets,nonfinite,finite,0,0.0
+FTP-Patator,Total Backward Packets,negative,nonnegative,43,0.43
+FTP-Patator,Subflow Bwd Packets,nonfinite,finite,0,0.0
+FTP-Patator,Subflow Bwd Packets,negative,nonnegative,81,0.81
+FTP-Patator,Bwd IAT Std,nonfinite,finite,0,0.0
+FTP-Patator,Bwd IAT Std,negative,nonnegative,20,0.2
+FTP-Patator,Subflow Fwd Packets,nonfinite,finite,0,0.0
+FTP-Patator,Subflow Fwd Packets,negative,nonnegative,51,0.51
+FTP-Patator,Total Fwd Packets,nonfinite,finite,0,0.0
+FTP-Patator,Total Fwd Packets,negative,nonnegative,45,0.45
+FTP-Patator,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+FTP-Patator,Fwd IAT Min,nonfinite,finite,0,0.0
+FTP-Patator,Fwd IAT Min,negative,nonnegative,68,0.68
+FTP-Patator,act_data_pkt_fwd,nonfinite,finite,0,0.0
+FTP-Patator,act_data_pkt_fwd,negative,nonnegative,42,0.42
+FTP-Patator,Bwd IAT Min,nonfinite,finite,0,0.0
+FTP-Patator,Bwd IAT Min,negative,nonnegative,69,0.69
+FTP-Patator,min_seg_size_forward,nonfinite,finite,0,0.0
+FTP-Patator,min_seg_size_forward,negative,nonnegative,45,0.45
+FTP-Patator,Flow IAT Min,nonfinite,finite,0,0.0
+FTP-Patator,Flow IAT Min,negative,negative except unresolved sentinel,39,0.39
+FTP-Patator,Idle Max,nonfinite,finite,0,0.0
+FTP-Patator,Idle Max,negative,nonnegative,78,0.78
+FTP-Patator,Idle Mean,nonfinite,finite,0,0.0
+FTP-Patator,Idle Mean,negative,nonnegative,71,0.71
+FTP-Patator,Idle Min,nonfinite,finite,0,0.0
+FTP-Patator,Idle Min,negative,nonnegative,48,0.48
+FTP-Patator,Active Max,nonfinite,finite,0,0.0
+FTP-Patator,Active Max,negative,nonnegative,52,0.52
+FTP-Patator,Active Mean,nonfinite,finite,0,0.0
+FTP-Patator,Active Mean,negative,nonnegative,81,0.81
+FTP-Patator,Fwd Packet Length Min,nonfinite,finite,0,0.0
+FTP-Patator,Fwd Packet Length Min,negative,nonnegative,46,0.46
+FTP-Patator,Active Min,nonfinite,finite,0,0.0
+FTP-Patator,Active Min,negative,nonnegative,69,0.69
+FTP-Patator,Min Packet Length,nonfinite,finite,0,0.0
+FTP-Patator,Min Packet Length,negative,nonnegative,50,0.5
+FTP-Patator,Bwd Packet Length Min,nonfinite,finite,0,0.0
+FTP-Patator,Bwd Packet Length Min,negative,nonnegative,61,0.61
+FTP-Patator,Down/Up Ratio,nonfinite,finite,0,0.0
+FTP-Patator,Down/Up Ratio,negative,nonnegative,27,0.27
+FTP-Patator,Idle Std,nonfinite,finite,0,0.0
+FTP-Patator,Idle Std,negative,nonnegative,70,0.7
+FTP-Patator,Active Std,nonfinite,finite,0,0.0
+FTP-Patator,Active Std,negative,nonnegative,44,0.44
+FTP-Patator,SYN Flag Count,nonfinite,finite,0,0.0
+FTP-Patator,SYN Flag Count,negative,nonnegative,28,0.28
+FTP-Patator,Fwd PSH Flags,nonfinite,finite,0,0.0
+FTP-Patator,Fwd PSH Flags,negative,nonnegative,23,0.23
+FTP-Patator,PSH Flag Count,nonfinite,finite,0,0.0
+FTP-Patator,PSH Flag Count,negative,nonnegative,28,0.28
+FTP-Patator,URG Flag Count,nonfinite,finite,0,0.0
+FTP-Patator,URG Flag Count,negative,nonnegative,39,0.39
+FTP-Patator,Bwd Header Length,integrality,integer-valued,100,1.0
+FTP-Patator,Bwd IAT Max,integrality,integer-valued,70,0.7
+FTP-Patator,Bwd IAT Min,integrality,integer-valued,75,0.75
+FTP-Patator,Bwd IAT Total,integrality,integer-valued,18,0.18
+FTP-Patator,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+FTP-Patator,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+FTP-Patator,Destination Port,integrality,integer-valued,100,1.0
+FTP-Patator,Down/Up Ratio,integrality,integer-valued,100,1.0
+FTP-Patator,Flow Duration,integrality,integer-valued,0,0.0
+FTP-Patator,Fwd Header Length,integrality,integer-valued,84,0.84
+FTP-Patator,Fwd Header Length.1,integrality,integer-valued,88,0.88
+FTP-Patator,Fwd IAT Max,integrality,integer-valued,16,0.16
+FTP-Patator,Fwd IAT Min,integrality,integer-valued,85,0.85
+FTP-Patator,Fwd IAT Total,integrality,integer-valued,0,0.0
+FTP-Patator,Fwd PSH Flags,integrality,integer-valued,100,1.0
+FTP-Patator,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+FTP-Patator,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+FTP-Patator,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+FTP-Patator,Init_Win_bytes_forward,integrality,integer-valued,99,0.99
+FTP-Patator,Max Packet Length,integrality,integer-valued,100,1.0
+FTP-Patator,Min Packet Length,integrality,integer-valued,100,1.0
+FTP-Patator,PSH Flag Count,integrality,integer-valued,100,1.0
+FTP-Patator,SYN Flag Count,integrality,integer-valued,100,1.0
+FTP-Patator,Subflow Bwd Bytes,integrality,integer-valued,100,1.0
+FTP-Patator,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+FTP-Patator,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+FTP-Patator,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+FTP-Patator,Total Backward Packets,integrality,integer-valued,100,1.0
+FTP-Patator,Total Fwd Packets,integrality,integer-valued,100,1.0
+FTP-Patator,Total Length of Bwd Packets,integrality,integer-valued,99,0.99
+FTP-Patator,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+FTP-Patator,URG Flag Count,integrality,integer-valued,100,1.0
+FTP-Patator,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+FTP-Patator,min_seg_size_forward,integrality,integer-valued,99,0.99
+FTP-Patator,Destination Port,bounds,"[0,65535]",54,0.54
+FTP-Patator,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",24,0.24
+FTP-Patator,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",36,0.36
+FTP-Patator,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,45,0.45
+FTP-Patator,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,65,0.65
+FTP-Patator,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,57,0.57
+FTP-Patator,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,32,0.32
+FTP-Patator,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,50,0.5
+FTP-Patator,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,42,0.42
+FTP-Patator,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,38,0.38
+FTP-Patator,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,65,0.65
+FTP-Patator,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,46,0.46
+FTP-Patator,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,57,0.57
+FTP-Patator,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,57,0.57
+FTP-Patator,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,34,0.34
+FTP-Patator,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,6,0.06
+FTP-Patator,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,40,0.4
+FTP-Patator,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,37,0.37
+FTP-Patator,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,18,0.18
+FTP-Patator,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,41,0.41
+FTP-Patator,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,33,0.33
+FTP-Patator,Active Min,min_mean_max,Active Min > Active Mean,70,0.7
+FTP-Patator,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,86,0.86
+FTP-Patator,Active Max,min_mean_max,Active Mean > Active Max,31,0.31
+FTP-Patator,Idle Min,min_mean_max,Idle Min > Idle Mean,69,0.69
+FTP-Patator,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,89,0.89
+FTP-Patator,Idle Max,min_mean_max,Idle Mean > Idle Max,52,0.52
+FTP-Patator,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+FTP-Patator,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+FTP-Patator,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+FTP-Patator,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+FTP-Patator,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+FTP-Patator,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+FTP-Patator,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+FTP-Patator,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+FTP-Patator,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+FTP-Patator,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+FTP-Patator,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,60,0.6
+FTP-Patator,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,60,0.6
+FTP-Patator,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,64,0.64
+FTP-Patator,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,57,0.57
+FTP-Patator,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+FTP-Patator,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+FTP-Patator,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+FTP-Patator,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+PortScan,Average Packet Size,nonfinite,finite,0,0.0
+PortScan,Average Packet Size,negative,nonnegative,55,0.55
+PortScan,Packet Length Mean,nonfinite,finite,0,0.0
+PortScan,Packet Length Mean,negative,nonnegative,48,0.48
+PortScan,Fwd IAT Max,nonfinite,finite,0,0.0
+PortScan,Fwd IAT Max,negative,nonnegative,57,0.57
+PortScan,Flow Duration,nonfinite,finite,0,0.0
+PortScan,Flow Duration,negative,nonnegative,50,0.5
+PortScan,Flow IAT Max,nonfinite,finite,0,0.0
+PortScan,Flow IAT Max,negative,nonnegative,48,0.48
+PortScan,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+PortScan,Subflow Fwd Bytes,negative,nonnegative,45,0.45
+PortScan,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+PortScan,Total Length of Fwd Packets,negative,nonnegative,57,0.57
+PortScan,Fwd IAT Mean,nonfinite,finite,0,0.0
+PortScan,Fwd IAT Mean,negative,nonnegative,51,0.51
+PortScan,Fwd Packet Length Max,nonfinite,finite,0,0.0
+PortScan,Fwd Packet Length Max,negative,nonnegative,53,0.53
+PortScan,Flow Packets/s,nonfinite,finite,0,0.0
+PortScan,Flow Packets/s,negative,nonnegative,3,0.03
+PortScan,Fwd Packets/s,nonfinite,finite,0,0.0
+PortScan,Fwd Packets/s,negative,nonnegative,11,0.11
+PortScan,Flow IAT Mean,nonfinite,finite,0,0.0
+PortScan,Flow IAT Mean,negative,nonnegative,46,0.46
+PortScan,Packet Length Std,nonfinite,finite,0,0.0
+PortScan,Packet Length Std,negative,nonnegative,43,0.43
+PortScan,Packet Length Variance,nonfinite,finite,0,0.0
+PortScan,Packet Length Variance,negative,nonnegative,34,0.34
+PortScan,Max Packet Length,nonfinite,finite,0,0.0
+PortScan,Max Packet Length,negative,nonnegative,47,0.47
+PortScan,Fwd Header Length.1,nonfinite,finite,0,0.0
+PortScan,Fwd Header Length.1,negative,nonnegative,25,0.25
+PortScan,Fwd Header Length,nonfinite,finite,0,0.0
+PortScan,Fwd Header Length,negative,nonnegative,48,0.48
+PortScan,Fwd IAT Total,nonfinite,finite,0,0.0
+PortScan,Fwd IAT Total,negative,nonnegative,66,0.66
+PortScan,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+PortScan,Fwd Packet Length Mean,negative,nonnegative,49,0.49
+PortScan,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+PortScan,Avg Fwd Segment Size,negative,nonnegative,56,0.56
+PortScan,Flow IAT Std,nonfinite,finite,0,0.0
+PortScan,Flow IAT Std,negative,nonnegative,75,0.75
+PortScan,Bwd Packets/s,nonfinite,finite,0,0.0
+PortScan,Bwd Packets/s,negative,nonnegative,0,0.0
+PortScan,Flow Bytes/s,nonfinite,finite,0,0.0
+PortScan,Flow Bytes/s,negative,nonnegative,69,0.69
+PortScan,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+PortScan,Bwd Packet Length Mean,negative,nonnegative,28,0.28
+PortScan,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+PortScan,Avg Bwd Segment Size,negative,nonnegative,41,0.41
+PortScan,Bwd Header Length,nonfinite,finite,0,0.0
+PortScan,Bwd Header Length,negative,nonnegative,31,0.31
+PortScan,Fwd IAT Std,nonfinite,finite,0,0.0
+PortScan,Fwd IAT Std,negative,nonnegative,64,0.64
+PortScan,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+PortScan,Total Length of Bwd Packets,negative,nonnegative,35,0.35
+PortScan,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+PortScan,Subflow Bwd Bytes,negative,nonnegative,60,0.6
+PortScan,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+PortScan,Bwd Packet Length Max,nonfinite,finite,0,0.0
+PortScan,Bwd Packet Length Max,negative,nonnegative,55,0.55
+PortScan,Fwd Packet Length Std,nonfinite,finite,0,0.0
+PortScan,Fwd Packet Length Std,negative,nonnegative,46,0.46
+PortScan,Bwd IAT Max,nonfinite,finite,0,0.0
+PortScan,Bwd IAT Max,negative,nonnegative,53,0.53
+PortScan,Bwd IAT Mean,nonfinite,finite,0,0.0
+PortScan,Bwd IAT Mean,negative,nonnegative,55,0.55
+PortScan,Bwd Packet Length Std,nonfinite,finite,0,0.0
+PortScan,Bwd Packet Length Std,negative,nonnegative,53,0.53
+PortScan,Bwd IAT Total,nonfinite,finite,0,0.0
+PortScan,Bwd IAT Total,negative,nonnegative,79,0.79
+PortScan,Destination Port,nonfinite,finite,0,0.0
+PortScan,Destination Port,negative,nonnegative,2,0.02
+PortScan,Total Backward Packets,nonfinite,finite,0,0.0
+PortScan,Total Backward Packets,negative,nonnegative,41,0.41
+PortScan,Subflow Bwd Packets,nonfinite,finite,0,0.0
+PortScan,Subflow Bwd Packets,negative,nonnegative,47,0.47
+PortScan,Bwd IAT Std,nonfinite,finite,0,0.0
+PortScan,Bwd IAT Std,negative,nonnegative,59,0.59
+PortScan,Subflow Fwd Packets,nonfinite,finite,0,0.0
+PortScan,Subflow Fwd Packets,negative,nonnegative,31,0.31
+PortScan,Total Fwd Packets,nonfinite,finite,0,0.0
+PortScan,Total Fwd Packets,negative,nonnegative,40,0.4
+PortScan,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+PortScan,Fwd IAT Min,nonfinite,finite,0,0.0
+PortScan,Fwd IAT Min,negative,nonnegative,25,0.25
+PortScan,act_data_pkt_fwd,nonfinite,finite,0,0.0
+PortScan,act_data_pkt_fwd,negative,nonnegative,72,0.72
+PortScan,Bwd IAT Min,nonfinite,finite,0,0.0
+PortScan,Bwd IAT Min,negative,nonnegative,48,0.48
+PortScan,min_seg_size_forward,nonfinite,finite,0,0.0
+PortScan,min_seg_size_forward,negative,nonnegative,50,0.5
+PortScan,Flow IAT Min,nonfinite,finite,0,0.0
+PortScan,Flow IAT Min,negative,negative except unresolved sentinel,42,0.42
+PortScan,Idle Max,nonfinite,finite,0,0.0
+PortScan,Idle Max,negative,nonnegative,50,0.5
+PortScan,Idle Mean,nonfinite,finite,0,0.0
+PortScan,Idle Mean,negative,nonnegative,69,0.69
+PortScan,Idle Min,nonfinite,finite,0,0.0
+PortScan,Idle Min,negative,nonnegative,50,0.5
+PortScan,Active Max,nonfinite,finite,0,0.0
+PortScan,Active Max,negative,nonnegative,77,0.77
+PortScan,Active Mean,nonfinite,finite,0,0.0
+PortScan,Active Mean,negative,nonnegative,71,0.71
+PortScan,Fwd Packet Length Min,nonfinite,finite,0,0.0
+PortScan,Fwd Packet Length Min,negative,nonnegative,36,0.36
+PortScan,Active Min,nonfinite,finite,0,0.0
+PortScan,Active Min,negative,nonnegative,77,0.77
+PortScan,Min Packet Length,nonfinite,finite,0,0.0
+PortScan,Min Packet Length,negative,nonnegative,41,0.41
+PortScan,Bwd Packet Length Min,nonfinite,finite,0,0.0
+PortScan,Bwd Packet Length Min,negative,nonnegative,27,0.27
+PortScan,Down/Up Ratio,nonfinite,finite,0,0.0
+PortScan,Down/Up Ratio,negative,nonnegative,0,0.0
+PortScan,Idle Std,nonfinite,finite,0,0.0
+PortScan,Idle Std,negative,nonnegative,60,0.6
+PortScan,Active Std,nonfinite,finite,0,0.0
+PortScan,Active Std,negative,nonnegative,75,0.75
+PortScan,SYN Flag Count,nonfinite,finite,0,0.0
+PortScan,SYN Flag Count,negative,nonnegative,72,0.72
+PortScan,Fwd PSH Flags,nonfinite,finite,0,0.0
+PortScan,Fwd PSH Flags,negative,nonnegative,60,0.6
+PortScan,PSH Flag Count,nonfinite,finite,0,0.0
+PortScan,PSH Flag Count,negative,nonnegative,0,0.0
+PortScan,URG Flag Count,nonfinite,finite,0,0.0
+PortScan,URG Flag Count,negative,nonnegative,51,0.51
+PortScan,Bwd Header Length,integrality,integer-valued,99,0.99
+PortScan,Bwd IAT Max,integrality,integer-valued,55,0.55
+PortScan,Bwd IAT Min,integrality,integer-valued,84,0.84
+PortScan,Bwd IAT Total,integrality,integer-valued,1,0.01
+PortScan,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+PortScan,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+PortScan,Destination Port,integrality,integer-valued,100,1.0
+PortScan,Down/Up Ratio,integrality,integer-valued,100,1.0
+PortScan,Flow Duration,integrality,integer-valued,0,0.0
+PortScan,Fwd Header Length,integrality,integer-valued,93,0.93
+PortScan,Fwd Header Length.1,integrality,integer-valued,88,0.88
+PortScan,Fwd IAT Max,integrality,integer-valued,2,0.02
+PortScan,Fwd IAT Min,integrality,integer-valued,88,0.88
+PortScan,Fwd IAT Total,integrality,integer-valued,0,0.0
+PortScan,Fwd PSH Flags,integrality,integer-valued,100,1.0
+PortScan,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+PortScan,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+PortScan,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+PortScan,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+PortScan,Max Packet Length,integrality,integer-valued,100,1.0
+PortScan,Min Packet Length,integrality,integer-valued,100,1.0
+PortScan,PSH Flag Count,integrality,integer-valued,100,1.0
+PortScan,SYN Flag Count,integrality,integer-valued,100,1.0
+PortScan,Subflow Bwd Bytes,integrality,integer-valued,98,0.98
+PortScan,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+PortScan,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+PortScan,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+PortScan,Total Backward Packets,integrality,integer-valued,100,1.0
+PortScan,Total Fwd Packets,integrality,integer-valued,100,1.0
+PortScan,Total Length of Bwd Packets,integrality,integer-valued,100,1.0
+PortScan,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+PortScan,URG Flag Count,integrality,integer-valued,100,1.0
+PortScan,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+PortScan,min_seg_size_forward,integrality,integer-valued,100,1.0
+PortScan,Destination Port,bounds,"[0,65535]",2,0.02
+PortScan,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",21,0.21
+PortScan,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",37,0.37
+PortScan,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,58,0.58
+PortScan,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,85,0.85
+PortScan,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,55,0.55
+PortScan,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,33,0.33
+PortScan,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,85,0.85
+PortScan,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,61,0.61
+PortScan,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,46,0.46
+PortScan,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,76,0.76
+PortScan,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,50,0.5
+PortScan,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,47,0.47
+PortScan,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,78,0.78
+PortScan,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,53,0.53
+PortScan,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,70,0.7
+PortScan,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,89,0.89
+PortScan,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,60,0.6
+PortScan,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,68,0.68
+PortScan,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,90,0.9
+PortScan,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,49,0.49
+PortScan,Active Min,min_mean_max,Active Min > Active Mean,49,0.49
+PortScan,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,90,0.9
+PortScan,Active Max,min_mean_max,Active Mean > Active Max,76,0.76
+PortScan,Idle Min,min_mean_max,Idle Min > Idle Mean,66,0.66
+PortScan,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,82,0.82
+PortScan,Idle Max,min_mean_max,Idle Mean > Idle Max,35,0.35
+PortScan,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+PortScan,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+PortScan,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+PortScan,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+PortScan,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+PortScan,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+PortScan,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+PortScan,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+PortScan,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+PortScan,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+PortScan,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,78,0.78
+PortScan,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,83,0.83
+PortScan,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,44,0.44
+PortScan,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,66,0.66
+PortScan,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+PortScan,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+PortScan,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+PortScan,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+SSH-Patator,Average Packet Size,nonfinite,finite,0,0.0
+SSH-Patator,Average Packet Size,negative,nonnegative,0,0.0
+SSH-Patator,Packet Length Mean,nonfinite,finite,0,0.0
+SSH-Patator,Packet Length Mean,negative,nonnegative,0,0.0
+SSH-Patator,Fwd IAT Max,nonfinite,finite,0,0.0
+SSH-Patator,Fwd IAT Max,negative,nonnegative,2,0.02
+SSH-Patator,Flow Duration,nonfinite,finite,0,0.0
+SSH-Patator,Flow Duration,negative,nonnegative,0,0.0
+SSH-Patator,Flow IAT Max,nonfinite,finite,0,0.0
+SSH-Patator,Flow IAT Max,negative,nonnegative,0,0.0
+SSH-Patator,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+SSH-Patator,Subflow Fwd Bytes,negative,nonnegative,0,0.0
+SSH-Patator,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+SSH-Patator,Total Length of Fwd Packets,negative,nonnegative,0,0.0
+SSH-Patator,Fwd IAT Mean,nonfinite,finite,0,0.0
+SSH-Patator,Fwd IAT Mean,negative,nonnegative,0,0.0
+SSH-Patator,Fwd Packet Length Max,nonfinite,finite,0,0.0
+SSH-Patator,Fwd Packet Length Max,negative,nonnegative,0,0.0
+SSH-Patator,Flow Packets/s,nonfinite,finite,0,0.0
+SSH-Patator,Flow Packets/s,negative,nonnegative,63,0.63
+SSH-Patator,Fwd Packets/s,nonfinite,finite,0,0.0
+SSH-Patator,Fwd Packets/s,negative,nonnegative,65,0.65
+SSH-Patator,Flow IAT Mean,nonfinite,finite,0,0.0
+SSH-Patator,Flow IAT Mean,negative,nonnegative,9,0.09
+SSH-Patator,Packet Length Std,nonfinite,finite,0,0.0
+SSH-Patator,Packet Length Std,negative,nonnegative,0,0.0
+SSH-Patator,Packet Length Variance,nonfinite,finite,0,0.0
+SSH-Patator,Packet Length Variance,negative,nonnegative,12,0.12
+SSH-Patator,Max Packet Length,nonfinite,finite,0,0.0
+SSH-Patator,Max Packet Length,negative,nonnegative,0,0.0
+SSH-Patator,Fwd Header Length.1,nonfinite,finite,0,0.0
+SSH-Patator,Fwd Header Length.1,negative,nonnegative,25,0.25
+SSH-Patator,Fwd Header Length,nonfinite,finite,0,0.0
+SSH-Patator,Fwd Header Length,negative,nonnegative,63,0.63
+SSH-Patator,Fwd IAT Total,nonfinite,finite,0,0.0
+SSH-Patator,Fwd IAT Total,negative,nonnegative,0,0.0
+SSH-Patator,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+SSH-Patator,Fwd Packet Length Mean,negative,nonnegative,0,0.0
+SSH-Patator,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+SSH-Patator,Avg Fwd Segment Size,negative,nonnegative,0,0.0
+SSH-Patator,Flow IAT Std,nonfinite,finite,0,0.0
+SSH-Patator,Flow IAT Std,negative,nonnegative,2,0.02
+SSH-Patator,Bwd Packets/s,nonfinite,finite,0,0.0
+SSH-Patator,Bwd Packets/s,negative,nonnegative,46,0.46
+SSH-Patator,Flow Bytes/s,nonfinite,finite,0,0.0
+SSH-Patator,Flow Bytes/s,negative,nonnegative,58,0.58
+SSH-Patator,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+SSH-Patator,Bwd Packet Length Mean,negative,nonnegative,0,0.0
+SSH-Patator,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+SSH-Patator,Avg Bwd Segment Size,negative,nonnegative,0,0.0
+SSH-Patator,Bwd Header Length,nonfinite,finite,0,0.0
+SSH-Patator,Bwd Header Length,negative,nonnegative,75,0.75
+SSH-Patator,Fwd IAT Std,nonfinite,finite,0,0.0
+SSH-Patator,Fwd IAT Std,negative,nonnegative,0,0.0
+SSH-Patator,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+SSH-Patator,Total Length of Bwd Packets,negative,nonnegative,31,0.31
+SSH-Patator,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+SSH-Patator,Subflow Bwd Bytes,negative,nonnegative,46,0.46
+SSH-Patator,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+SSH-Patator,Bwd Packet Length Max,nonfinite,finite,0,0.0
+SSH-Patator,Bwd Packet Length Max,negative,nonnegative,0,0.0
+SSH-Patator,Fwd Packet Length Std,nonfinite,finite,0,0.0
+SSH-Patator,Fwd Packet Length Std,negative,nonnegative,0,0.0
+SSH-Patator,Bwd IAT Max,nonfinite,finite,0,0.0
+SSH-Patator,Bwd IAT Max,negative,nonnegative,0,0.0
+SSH-Patator,Bwd IAT Mean,nonfinite,finite,0,0.0
+SSH-Patator,Bwd IAT Mean,negative,nonnegative,16,0.16
+SSH-Patator,Bwd Packet Length Std,nonfinite,finite,0,0.0
+SSH-Patator,Bwd Packet Length Std,negative,nonnegative,0,0.0
+SSH-Patator,Bwd IAT Total,nonfinite,finite,0,0.0
+SSH-Patator,Bwd IAT Total,negative,nonnegative,0,0.0
+SSH-Patator,Destination Port,nonfinite,finite,0,0.0
+SSH-Patator,Destination Port,negative,nonnegative,46,0.46
+SSH-Patator,Total Backward Packets,nonfinite,finite,0,0.0
+SSH-Patator,Total Backward Packets,negative,nonnegative,5,0.05
+SSH-Patator,Subflow Bwd Packets,nonfinite,finite,0,0.0
+SSH-Patator,Subflow Bwd Packets,negative,nonnegative,33,0.33
+SSH-Patator,Bwd IAT Std,nonfinite,finite,0,0.0
+SSH-Patator,Bwd IAT Std,negative,nonnegative,2,0.02
+SSH-Patator,Subflow Fwd Packets,nonfinite,finite,0,0.0
+SSH-Patator,Subflow Fwd Packets,negative,nonnegative,12,0.12
+SSH-Patator,Total Fwd Packets,nonfinite,finite,0,0.0
+SSH-Patator,Total Fwd Packets,negative,nonnegative,9,0.09
+SSH-Patator,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+SSH-Patator,Fwd IAT Min,nonfinite,finite,0,0.0
+SSH-Patator,Fwd IAT Min,negative,nonnegative,36,0.36
+SSH-Patator,act_data_pkt_fwd,nonfinite,finite,0,0.0
+SSH-Patator,act_data_pkt_fwd,negative,nonnegative,39,0.39
+SSH-Patator,Bwd IAT Min,nonfinite,finite,0,0.0
+SSH-Patator,Bwd IAT Min,negative,nonnegative,60,0.6
+SSH-Patator,min_seg_size_forward,nonfinite,finite,0,0.0
+SSH-Patator,min_seg_size_forward,negative,nonnegative,24,0.24
+SSH-Patator,Flow IAT Min,nonfinite,finite,0,0.0
+SSH-Patator,Flow IAT Min,negative,negative except unresolved sentinel,34,0.34
+SSH-Patator,Idle Max,nonfinite,finite,0,0.0
+SSH-Patator,Idle Max,negative,nonnegative,68,0.68
+SSH-Patator,Idle Mean,nonfinite,finite,0,0.0
+SSH-Patator,Idle Mean,negative,nonnegative,15,0.15
+SSH-Patator,Idle Min,nonfinite,finite,0,0.0
+SSH-Patator,Idle Min,negative,nonnegative,64,0.64
+SSH-Patator,Active Max,nonfinite,finite,0,0.0
+SSH-Patator,Active Max,negative,nonnegative,79,0.79
+SSH-Patator,Active Mean,nonfinite,finite,0,0.0
+SSH-Patator,Active Mean,negative,nonnegative,72,0.72
+SSH-Patator,Fwd Packet Length Min,nonfinite,finite,0,0.0
+SSH-Patator,Fwd Packet Length Min,negative,nonnegative,37,0.37
+SSH-Patator,Active Min,nonfinite,finite,0,0.0
+SSH-Patator,Active Min,negative,nonnegative,59,0.59
+SSH-Patator,Min Packet Length,nonfinite,finite,0,0.0
+SSH-Patator,Min Packet Length,negative,nonnegative,65,0.65
+SSH-Patator,Bwd Packet Length Min,nonfinite,finite,0,0.0
+SSH-Patator,Bwd Packet Length Min,negative,nonnegative,40,0.4
+SSH-Patator,Down/Up Ratio,nonfinite,finite,0,0.0
+SSH-Patator,Down/Up Ratio,negative,nonnegative,0,0.0
+SSH-Patator,Idle Std,nonfinite,finite,0,0.0
+SSH-Patator,Idle Std,negative,nonnegative,53,0.53
+SSH-Patator,Active Std,nonfinite,finite,0,0.0
+SSH-Patator,Active Std,negative,nonnegative,70,0.7
+SSH-Patator,SYN Flag Count,nonfinite,finite,0,0.0
+SSH-Patator,SYN Flag Count,negative,nonnegative,79,0.79
+SSH-Patator,Fwd PSH Flags,nonfinite,finite,0,0.0
+SSH-Patator,Fwd PSH Flags,negative,nonnegative,71,0.71
+SSH-Patator,PSH Flag Count,nonfinite,finite,0,0.0
+SSH-Patator,PSH Flag Count,negative,nonnegative,0,0.0
+SSH-Patator,URG Flag Count,nonfinite,finite,0,0.0
+SSH-Patator,URG Flag Count,negative,nonnegative,61,0.61
+SSH-Patator,Bwd Header Length,integrality,integer-valued,100,1.0
+SSH-Patator,Bwd IAT Max,integrality,integer-valued,70,0.7
+SSH-Patator,Bwd IAT Min,integrality,integer-valued,86,0.86
+SSH-Patator,Bwd IAT Total,integrality,integer-valued,0,0.0
+SSH-Patator,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+SSH-Patator,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+SSH-Patator,Destination Port,integrality,integer-valued,100,1.0
+SSH-Patator,Down/Up Ratio,integrality,integer-valued,100,1.0
+SSH-Patator,Flow Duration,integrality,integer-valued,0,0.0
+SSH-Patator,Fwd Header Length,integrality,integer-valued,99,0.99
+SSH-Patator,Fwd Header Length.1,integrality,integer-valued,98,0.98
+SSH-Patator,Fwd IAT Max,integrality,integer-valued,4,0.04
+SSH-Patator,Fwd IAT Min,integrality,integer-valued,83,0.83
+SSH-Patator,Fwd IAT Total,integrality,integer-valued,0,0.0
+SSH-Patator,Fwd PSH Flags,integrality,integer-valued,100,1.0
+SSH-Patator,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+SSH-Patator,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+SSH-Patator,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+SSH-Patator,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+SSH-Patator,Max Packet Length,integrality,integer-valued,100,1.0
+SSH-Patator,Min Packet Length,integrality,integer-valued,100,1.0
+SSH-Patator,PSH Flag Count,integrality,integer-valued,100,1.0
+SSH-Patator,SYN Flag Count,integrality,integer-valued,100,1.0
+SSH-Patator,Subflow Bwd Bytes,integrality,integer-valued,98,0.98
+SSH-Patator,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+SSH-Patator,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+SSH-Patator,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+SSH-Patator,Total Backward Packets,integrality,integer-valued,100,1.0
+SSH-Patator,Total Fwd Packets,integrality,integer-valued,100,1.0
+SSH-Patator,Total Length of Bwd Packets,integrality,integer-valued,99,0.99
+SSH-Patator,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+SSH-Patator,URG Flag Count,integrality,integer-valued,100,1.0
+SSH-Patator,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+SSH-Patator,min_seg_size_forward,integrality,integer-valued,100,1.0
+SSH-Patator,Destination Port,bounds,"[0,65535]",46,0.46
+SSH-Patator,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",0,0.0
+SSH-Patator,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",41,0.41
+SSH-Patator,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,0,0.0
+SSH-Patator,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,0,0.0
+SSH-Patator,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,0,0.0
+SSH-Patator,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,0,0.0
+SSH-Patator,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,0,0.0
+SSH-Patator,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,0,0.0
+SSH-Patator,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,0,0.0
+SSH-Patator,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,0,0.0
+SSH-Patator,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,0,0.0
+SSH-Patator,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,9,0.09
+SSH-Patator,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,9,0.09
+SSH-Patator,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,0,0.0
+SSH-Patator,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,0,0.0
+SSH-Patator,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,7,0.07
+SSH-Patator,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,7,0.07
+SSH-Patator,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,17,0.17
+SSH-Patator,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,17,0.17
+SSH-Patator,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,0,0.0
+SSH-Patator,Active Min,min_mean_max,Active Min > Active Mean,71,0.71
+SSH-Patator,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,95,0.95
+SSH-Patator,Active Max,min_mean_max,Active Mean > Active Max,66,0.66
+SSH-Patator,Idle Min,min_mean_max,Idle Min > Idle Mean,17,0.17
+SSH-Patator,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,91,0.91
+SSH-Patator,Idle Max,min_mean_max,Idle Mean > Idle Max,84,0.84
+SSH-Patator,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+SSH-Patator,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+SSH-Patator,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+SSH-Patator,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+SSH-Patator,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+SSH-Patator,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+SSH-Patator,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+SSH-Patator,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+SSH-Patator,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+SSH-Patator,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+SSH-Patator,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,74,0.74
+SSH-Patator,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,81,0.81
+SSH-Patator,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,4,0.04
+SSH-Patator,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,65,0.65
+SSH-Patator,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+SSH-Patator,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+SSH-Patator,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+SSH-Patator,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+Web Attack � Brute Force,Average Packet Size,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Average Packet Size,negative,nonnegative,42,0.42
+Web Attack � Brute Force,Packet Length Mean,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Packet Length Mean,negative,nonnegative,32,0.32
+Web Attack � Brute Force,Fwd IAT Max,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd IAT Max,negative,nonnegative,0,0.0
+Web Attack � Brute Force,Flow Duration,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Flow Duration,negative,nonnegative,0,0.0
+Web Attack � Brute Force,Flow IAT Max,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Flow IAT Max,negative,nonnegative,0,0.0
+Web Attack � Brute Force,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Subflow Fwd Bytes,negative,nonnegative,33,0.33
+Web Attack � Brute Force,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Total Length of Fwd Packets,negative,nonnegative,44,0.44
+Web Attack � Brute Force,Fwd IAT Mean,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd IAT Mean,negative,nonnegative,0,0.0
+Web Attack � Brute Force,Fwd Packet Length Max,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd Packet Length Max,negative,nonnegative,46,0.46
+Web Attack � Brute Force,Flow Packets/s,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Flow Packets/s,negative,nonnegative,67,0.67
+Web Attack � Brute Force,Fwd Packets/s,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd Packets/s,negative,nonnegative,36,0.36
+Web Attack � Brute Force,Flow IAT Mean,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Flow IAT Mean,negative,nonnegative,0,0.0
+Web Attack � Brute Force,Packet Length Std,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Packet Length Std,negative,nonnegative,11,0.11
+Web Attack � Brute Force,Packet Length Variance,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Packet Length Variance,negative,nonnegative,44,0.44
+Web Attack � Brute Force,Max Packet Length,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Max Packet Length,negative,nonnegative,31,0.31
+Web Attack � Brute Force,Fwd Header Length.1,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd Header Length.1,negative,nonnegative,16,0.16
+Web Attack � Brute Force,Fwd Header Length,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd Header Length,negative,nonnegative,55,0.55
+Web Attack � Brute Force,Fwd IAT Total,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd IAT Total,negative,nonnegative,0,0.0
+Web Attack � Brute Force,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd Packet Length Mean,negative,nonnegative,53,0.53
+Web Attack � Brute Force,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Avg Fwd Segment Size,negative,nonnegative,52,0.52
+Web Attack � Brute Force,Flow IAT Std,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Flow IAT Std,negative,nonnegative,0,0.0
+Web Attack � Brute Force,Bwd Packets/s,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd Packets/s,negative,nonnegative,48,0.48
+Web Attack � Brute Force,Flow Bytes/s,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Flow Bytes/s,negative,nonnegative,51,0.51
+Web Attack � Brute Force,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd Packet Length Mean,negative,nonnegative,27,0.27
+Web Attack � Brute Force,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Avg Bwd Segment Size,negative,nonnegative,37,0.37
+Web Attack � Brute Force,Bwd Header Length,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd Header Length,negative,nonnegative,52,0.52
+Web Attack � Brute Force,Fwd IAT Std,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd IAT Std,negative,nonnegative,0,0.0
+Web Attack � Brute Force,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Total Length of Bwd Packets,negative,nonnegative,44,0.44
+Web Attack � Brute Force,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Subflow Bwd Bytes,negative,nonnegative,74,0.74
+Web Attack � Brute Force,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd Packet Length Max,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd Packet Length Max,negative,nonnegative,39,0.39
+Web Attack � Brute Force,Fwd Packet Length Std,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd Packet Length Std,negative,nonnegative,42,0.42
+Web Attack � Brute Force,Bwd IAT Max,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd IAT Max,negative,nonnegative,48,0.48
+Web Attack � Brute Force,Bwd IAT Mean,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd IAT Mean,negative,nonnegative,49,0.49
+Web Attack � Brute Force,Bwd Packet Length Std,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd Packet Length Std,negative,nonnegative,39,0.39
+Web Attack � Brute Force,Bwd IAT Total,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd IAT Total,negative,nonnegative,41,0.41
+Web Attack � Brute Force,Destination Port,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Destination Port,negative,nonnegative,70,0.7
+Web Attack � Brute Force,Total Backward Packets,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Total Backward Packets,negative,nonnegative,69,0.69
+Web Attack � Brute Force,Subflow Bwd Packets,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Subflow Bwd Packets,negative,nonnegative,41,0.41
+Web Attack � Brute Force,Bwd IAT Std,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd IAT Std,negative,nonnegative,45,0.45
+Web Attack � Brute Force,Subflow Fwd Packets,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Subflow Fwd Packets,negative,nonnegative,36,0.36
+Web Attack � Brute Force,Total Fwd Packets,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Total Fwd Packets,negative,nonnegative,42,0.42
+Web Attack � Brute Force,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd IAT Min,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd IAT Min,negative,nonnegative,51,0.51
+Web Attack � Brute Force,act_data_pkt_fwd,nonfinite,finite,0,0.0
+Web Attack � Brute Force,act_data_pkt_fwd,negative,nonnegative,63,0.63
+Web Attack � Brute Force,Bwd IAT Min,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd IAT Min,negative,nonnegative,50,0.5
+Web Attack � Brute Force,min_seg_size_forward,nonfinite,finite,0,0.0
+Web Attack � Brute Force,min_seg_size_forward,negative,nonnegative,22,0.22
+Web Attack � Brute Force,Flow IAT Min,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Flow IAT Min,negative,negative except unresolved sentinel,50,0.5
+Web Attack � Brute Force,Idle Max,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Idle Max,negative,nonnegative,50,0.5
+Web Attack � Brute Force,Idle Mean,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Idle Mean,negative,nonnegative,51,0.51
+Web Attack � Brute Force,Idle Min,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Idle Min,negative,nonnegative,39,0.39
+Web Attack � Brute Force,Active Max,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Active Max,negative,nonnegative,62,0.62
+Web Attack � Brute Force,Active Mean,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Active Mean,negative,nonnegative,70,0.7
+Web Attack � Brute Force,Fwd Packet Length Min,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd Packet Length Min,negative,nonnegative,39,0.39
+Web Attack � Brute Force,Active Min,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Active Min,negative,nonnegative,49,0.49
+Web Attack � Brute Force,Min Packet Length,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Min Packet Length,negative,nonnegative,34,0.34
+Web Attack � Brute Force,Bwd Packet Length Min,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Bwd Packet Length Min,negative,nonnegative,48,0.48
+Web Attack � Brute Force,Down/Up Ratio,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Down/Up Ratio,negative,nonnegative,45,0.45
+Web Attack � Brute Force,Idle Std,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Idle Std,negative,nonnegative,52,0.52
+Web Attack � Brute Force,Active Std,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Active Std,negative,nonnegative,62,0.62
+Web Attack � Brute Force,SYN Flag Count,nonfinite,finite,0,0.0
+Web Attack � Brute Force,SYN Flag Count,negative,nonnegative,60,0.6
+Web Attack � Brute Force,Fwd PSH Flags,nonfinite,finite,0,0.0
+Web Attack � Brute Force,Fwd PSH Flags,negative,nonnegative,75,0.75
+Web Attack � Brute Force,PSH Flag Count,nonfinite,finite,0,0.0
+Web Attack � Brute Force,PSH Flag Count,negative,nonnegative,0,0.0
+Web Attack � Brute Force,URG Flag Count,nonfinite,finite,0,0.0
+Web Attack � Brute Force,URG Flag Count,negative,nonnegative,47,0.47
+Web Attack � Brute Force,Bwd Header Length,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Bwd IAT Max,integrality,integer-valued,51,0.51
+Web Attack � Brute Force,Bwd IAT Min,integrality,integer-valued,91,0.91
+Web Attack � Brute Force,Bwd IAT Total,integrality,integer-valued,0,0.0
+Web Attack � Brute Force,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Destination Port,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Down/Up Ratio,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Flow Duration,integrality,integer-valued,0,0.0
+Web Attack � Brute Force,Fwd Header Length,integrality,integer-valued,98,0.98
+Web Attack � Brute Force,Fwd Header Length.1,integrality,integer-valued,94,0.94
+Web Attack � Brute Force,Fwd IAT Max,integrality,integer-valued,49,0.49
+Web Attack � Brute Force,Fwd IAT Min,integrality,integer-valued,88,0.88
+Web Attack � Brute Force,Fwd IAT Total,integrality,integer-valued,0,0.0
+Web Attack � Brute Force,Fwd PSH Flags,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Init_Win_bytes_backward,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Max Packet Length,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Min Packet Length,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,PSH Flag Count,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,SYN Flag Count,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Subflow Bwd Bytes,integrality,integer-valued,99,0.99
+Web Attack � Brute Force,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Total Backward Packets,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Total Fwd Packets,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Total Length of Bwd Packets,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,URG Flag Count,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,min_seg_size_forward,integrality,integer-valued,100,1.0
+Web Attack � Brute Force,Destination Port,bounds,"[0,65535]",70,0.7
+Web Attack � Brute Force,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",0,0.0
+Web Attack � Brute Force,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",0,0.0
+Web Attack � Brute Force,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,56,0.56
+Web Attack � Brute Force,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,70,0.7
+Web Attack � Brute Force,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,45,0.45
+Web Attack � Brute Force,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,26,0.26
+Web Attack � Brute Force,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,60,0.6
+Web Attack � Brute Force,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,44,0.44
+Web Attack � Brute Force,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,30,0.3
+Web Attack � Brute Force,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,54,0.54
+Web Attack � Brute Force,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,35,0.35
+Web Attack � Brute Force,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,0,0.0
+Web Attack � Brute Force,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,0,0.0
+Web Attack � Brute Force,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,0,0.0
+Web Attack � Brute Force,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,0,0.0
+Web Attack � Brute Force,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,2,0.02
+Web Attack � Brute Force,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,2,0.02
+Web Attack � Brute Force,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,49,0.49
+Web Attack � Brute Force,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,74,0.74
+Web Attack � Brute Force,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,49,0.49
+Web Attack � Brute Force,Active Min,min_mean_max,Active Min > Active Mean,72,0.72
+Web Attack � Brute Force,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,92,0.92
+Web Attack � Brute Force,Active Max,min_mean_max,Active Mean > Active Max,52,0.52
+Web Attack � Brute Force,Idle Min,min_mean_max,Idle Min > Idle Mean,56,0.56
+Web Attack � Brute Force,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,89,0.89
+Web Attack � Brute Force,Idle Max,min_mean_max,Idle Mean > Idle Max,48,0.48
+Web Attack � Brute Force,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+Web Attack � Brute Force,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+Web Attack � Brute Force,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+Web Attack � Brute Force,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+Web Attack � Brute Force,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+Web Attack � Brute Force,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+Web Attack � Brute Force,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+Web Attack � Brute Force,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+Web Attack � Brute Force,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+Web Attack � Brute Force,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+Web Attack � Brute Force,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,91,0.91
+Web Attack � Brute Force,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,86,0.86
+Web Attack � Brute Force,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,57,0.57
+Web Attack � Brute Force,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,67,0.67
+Web Attack � Brute Force,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+Web Attack � Brute Force,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+Web Attack � Brute Force,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+Web Attack � Brute Force,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+Web Attack � XSS,Average Packet Size,nonfinite,finite,0,0.0
+Web Attack � XSS,Average Packet Size,negative,nonnegative,46,0.46
+Web Attack � XSS,Packet Length Mean,nonfinite,finite,0,0.0
+Web Attack � XSS,Packet Length Mean,negative,nonnegative,32,0.32
+Web Attack � XSS,Fwd IAT Max,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd IAT Max,negative,nonnegative,0,0.0
+Web Attack � XSS,Flow Duration,nonfinite,finite,0,0.0
+Web Attack � XSS,Flow Duration,negative,nonnegative,0,0.0
+Web Attack � XSS,Flow IAT Max,nonfinite,finite,0,0.0
+Web Attack � XSS,Flow IAT Max,negative,nonnegative,0,0.0
+Web Attack � XSS,Subflow Fwd Bytes,nonfinite,finite,0,0.0
+Web Attack � XSS,Subflow Fwd Bytes,negative,nonnegative,43,0.43
+Web Attack � XSS,Total Length of Fwd Packets,nonfinite,finite,0,0.0
+Web Attack � XSS,Total Length of Fwd Packets,negative,nonnegative,46,0.46
+Web Attack � XSS,Fwd IAT Mean,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd IAT Mean,negative,nonnegative,0,0.0
+Web Attack � XSS,Fwd Packet Length Max,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd Packet Length Max,negative,nonnegative,52,0.52
+Web Attack � XSS,Flow Packets/s,nonfinite,finite,0,0.0
+Web Attack � XSS,Flow Packets/s,negative,nonnegative,60,0.6
+Web Attack � XSS,Fwd Packets/s,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd Packets/s,negative,nonnegative,38,0.38
+Web Attack � XSS,Flow IAT Mean,nonfinite,finite,0,0.0
+Web Attack � XSS,Flow IAT Mean,negative,nonnegative,0,0.0
+Web Attack � XSS,Packet Length Std,nonfinite,finite,0,0.0
+Web Attack � XSS,Packet Length Std,negative,nonnegative,42,0.42
+Web Attack � XSS,Packet Length Variance,nonfinite,finite,0,0.0
+Web Attack � XSS,Packet Length Variance,negative,nonnegative,36,0.36
+Web Attack � XSS,Max Packet Length,nonfinite,finite,0,0.0
+Web Attack � XSS,Max Packet Length,negative,nonnegative,50,0.5
+Web Attack � XSS,Fwd Header Length.1,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd Header Length.1,negative,nonnegative,11,0.11
+Web Attack � XSS,Fwd Header Length,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd Header Length,negative,nonnegative,34,0.34
+Web Attack � XSS,Fwd IAT Total,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd IAT Total,negative,nonnegative,0,0.0
+Web Attack � XSS,Fwd Packet Length Mean,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd Packet Length Mean,negative,nonnegative,68,0.68
+Web Attack � XSS,Avg Fwd Segment Size,nonfinite,finite,0,0.0
+Web Attack � XSS,Avg Fwd Segment Size,negative,nonnegative,66,0.66
+Web Attack � XSS,Flow IAT Std,nonfinite,finite,0,0.0
+Web Attack � XSS,Flow IAT Std,negative,nonnegative,0,0.0
+Web Attack � XSS,Bwd Packets/s,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd Packets/s,negative,nonnegative,50,0.5
+Web Attack � XSS,Flow Bytes/s,nonfinite,finite,0,0.0
+Web Attack � XSS,Flow Bytes/s,negative,nonnegative,29,0.29
+Web Attack � XSS,Bwd Packet Length Mean,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd Packet Length Mean,negative,nonnegative,30,0.3
+Web Attack � XSS,Avg Bwd Segment Size,nonfinite,finite,0,0.0
+Web Attack � XSS,Avg Bwd Segment Size,negative,nonnegative,20,0.2
+Web Attack � XSS,Bwd Header Length,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd Header Length,negative,nonnegative,69,0.69
+Web Attack � XSS,Fwd IAT Std,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd IAT Std,negative,nonnegative,0,0.0
+Web Attack � XSS,Total Length of Bwd Packets,nonfinite,finite,0,0.0
+Web Attack � XSS,Total Length of Bwd Packets,negative,nonnegative,51,0.51
+Web Attack � XSS,Subflow Bwd Bytes,nonfinite,finite,0,0.0
+Web Attack � XSS,Subflow Bwd Bytes,negative,nonnegative,74,0.74
+Web Attack � XSS,Init_Win_bytes_backward,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd Packet Length Max,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd Packet Length Max,negative,nonnegative,27,0.27
+Web Attack � XSS,Fwd Packet Length Std,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd Packet Length Std,negative,nonnegative,68,0.68
+Web Attack � XSS,Bwd IAT Max,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd IAT Max,negative,nonnegative,47,0.47
+Web Attack � XSS,Bwd IAT Mean,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd IAT Mean,negative,nonnegative,75,0.75
+Web Attack � XSS,Bwd Packet Length Std,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd Packet Length Std,negative,nonnegative,18,0.18
+Web Attack � XSS,Bwd IAT Total,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd IAT Total,negative,nonnegative,86,0.86
+Web Attack � XSS,Destination Port,nonfinite,finite,0,0.0
+Web Attack � XSS,Destination Port,negative,nonnegative,65,0.65
+Web Attack � XSS,Total Backward Packets,nonfinite,finite,0,0.0
+Web Attack � XSS,Total Backward Packets,negative,nonnegative,77,0.77
+Web Attack � XSS,Subflow Bwd Packets,nonfinite,finite,0,0.0
+Web Attack � XSS,Subflow Bwd Packets,negative,nonnegative,69,0.69
+Web Attack � XSS,Bwd IAT Std,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd IAT Std,negative,nonnegative,70,0.7
+Web Attack � XSS,Subflow Fwd Packets,nonfinite,finite,0,0.0
+Web Attack � XSS,Subflow Fwd Packets,negative,nonnegative,32,0.32
+Web Attack � XSS,Total Fwd Packets,nonfinite,finite,0,0.0
+Web Attack � XSS,Total Fwd Packets,negative,nonnegative,61,0.61
+Web Attack � XSS,Init_Win_bytes_forward,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd IAT Min,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd IAT Min,negative,nonnegative,52,0.52
+Web Attack � XSS,act_data_pkt_fwd,nonfinite,finite,0,0.0
+Web Attack � XSS,act_data_pkt_fwd,negative,nonnegative,44,0.44
+Web Attack � XSS,Bwd IAT Min,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd IAT Min,negative,nonnegative,62,0.62
+Web Attack � XSS,min_seg_size_forward,nonfinite,finite,0,0.0
+Web Attack � XSS,min_seg_size_forward,negative,nonnegative,32,0.32
+Web Attack � XSS,Flow IAT Min,nonfinite,finite,0,0.0
+Web Attack � XSS,Flow IAT Min,negative,negative except unresolved sentinel,17,0.17
+Web Attack � XSS,Idle Max,nonfinite,finite,0,0.0
+Web Attack � XSS,Idle Max,negative,nonnegative,64,0.64
+Web Attack � XSS,Idle Mean,nonfinite,finite,0,0.0
+Web Attack � XSS,Idle Mean,negative,nonnegative,47,0.47
+Web Attack � XSS,Idle Min,nonfinite,finite,0,0.0
+Web Attack � XSS,Idle Min,negative,nonnegative,43,0.43
+Web Attack � XSS,Active Max,nonfinite,finite,0,0.0
+Web Attack � XSS,Active Max,negative,nonnegative,75,0.75
+Web Attack � XSS,Active Mean,nonfinite,finite,0,0.0
+Web Attack � XSS,Active Mean,negative,nonnegative,75,0.75
+Web Attack � XSS,Fwd Packet Length Min,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd Packet Length Min,negative,nonnegative,54,0.54
+Web Attack � XSS,Active Min,nonfinite,finite,0,0.0
+Web Attack � XSS,Active Min,negative,nonnegative,71,0.71
+Web Attack � XSS,Min Packet Length,nonfinite,finite,0,0.0
+Web Attack � XSS,Min Packet Length,negative,nonnegative,60,0.6
+Web Attack � XSS,Bwd Packet Length Min,nonfinite,finite,0,0.0
+Web Attack � XSS,Bwd Packet Length Min,negative,nonnegative,67,0.67
+Web Attack � XSS,Down/Up Ratio,nonfinite,finite,0,0.0
+Web Attack � XSS,Down/Up Ratio,negative,nonnegative,56,0.56
+Web Attack � XSS,Idle Std,nonfinite,finite,0,0.0
+Web Attack � XSS,Idle Std,negative,nonnegative,57,0.57
+Web Attack � XSS,Active Std,nonfinite,finite,0,0.0
+Web Attack � XSS,Active Std,negative,nonnegative,71,0.71
+Web Attack � XSS,SYN Flag Count,nonfinite,finite,0,0.0
+Web Attack � XSS,SYN Flag Count,negative,nonnegative,71,0.71
+Web Attack � XSS,Fwd PSH Flags,nonfinite,finite,0,0.0
+Web Attack � XSS,Fwd PSH Flags,negative,nonnegative,67,0.67
+Web Attack � XSS,PSH Flag Count,nonfinite,finite,0,0.0
+Web Attack � XSS,PSH Flag Count,negative,nonnegative,0,0.0
+Web Attack � XSS,URG Flag Count,nonfinite,finite,0,0.0
+Web Attack � XSS,URG Flag Count,negative,nonnegative,60,0.6
+Web Attack � XSS,Bwd Header Length,integrality,integer-valued,99,0.99
+Web Attack � XSS,Bwd IAT Max,integrality,integer-valued,44,0.44
+Web Attack � XSS,Bwd IAT Min,integrality,integer-valued,79,0.79
+Web Attack � XSS,Bwd IAT Total,integrality,integer-valued,0,0.0
+Web Attack � XSS,Bwd Packet Length Max,integrality,integer-valued,100,1.0
+Web Attack � XSS,Bwd Packet Length Min,integrality,integer-valued,100,1.0
+Web Attack � XSS,Destination Port,integrality,integer-valued,100,1.0
+Web Attack � XSS,Down/Up Ratio,integrality,integer-valued,100,1.0
+Web Attack � XSS,Flow Duration,integrality,integer-valued,0,0.0
+Web Attack � XSS,Fwd Header Length,integrality,integer-valued,95,0.95
+Web Attack � XSS,Fwd Header Length.1,integrality,integer-valued,93,0.93
+Web Attack � XSS,Fwd IAT Max,integrality,integer-valued,57,0.57
+Web Attack � XSS,Fwd IAT Min,integrality,integer-valued,94,0.94
+Web Attack � XSS,Fwd IAT Total,integrality,integer-valued,0,0.0
+Web Attack � XSS,Fwd PSH Flags,integrality,integer-valued,100,1.0
+Web Attack � XSS,Fwd Packet Length Max,integrality,integer-valued,100,1.0
+Web Attack � XSS,Fwd Packet Length Min,integrality,integer-valued,100,1.0
+Web Attack � XSS,Init_Win_bytes_backward,integrality,integer-valued,99,0.99
+Web Attack � XSS,Init_Win_bytes_forward,integrality,integer-valued,100,1.0
+Web Attack � XSS,Max Packet Length,integrality,integer-valued,100,1.0
+Web Attack � XSS,Min Packet Length,integrality,integer-valued,100,1.0
+Web Attack � XSS,PSH Flag Count,integrality,integer-valued,100,1.0
+Web Attack � XSS,SYN Flag Count,integrality,integer-valued,100,1.0
+Web Attack � XSS,Subflow Bwd Bytes,integrality,integer-valued,100,1.0
+Web Attack � XSS,Subflow Bwd Packets,integrality,integer-valued,100,1.0
+Web Attack � XSS,Subflow Fwd Bytes,integrality,integer-valued,100,1.0
+Web Attack � XSS,Subflow Fwd Packets,integrality,integer-valued,100,1.0
+Web Attack � XSS,Total Backward Packets,integrality,integer-valued,100,1.0
+Web Attack � XSS,Total Fwd Packets,integrality,integer-valued,100,1.0
+Web Attack � XSS,Total Length of Bwd Packets,integrality,integer-valued,99,0.99
+Web Attack � XSS,Total Length of Fwd Packets,integrality,integer-valued,100,1.0
+Web Attack � XSS,URG Flag Count,integrality,integer-valued,100,1.0
+Web Attack � XSS,act_data_pkt_fwd,integrality,integer-valued,100,1.0
+Web Attack � XSS,min_seg_size_forward,integrality,integer-valued,100,1.0
+Web Attack � XSS,Destination Port,bounds,"[0,65535]",65,0.65
+Web Attack � XSS,Init_Win_bytes_forward,bounds,"-1 or [0,65535]",0,0.0
+Web Attack � XSS,Init_Win_bytes_backward,bounds,"-1 or [0,65535]",0,0.0
+Web Attack � XSS,Fwd Packet Length Min,min_mean_max,Fwd Packet Length Min > Fwd Packet Length Mean,63,0.63
+Web Attack � XSS,Fwd Packet Length Mean,min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,76,0.76
+Web Attack � XSS,Fwd Packet Length Max,min_mean_max,Fwd Packet Length Mean > Fwd Packet Length Max,48,0.48
+Web Attack � XSS,Bwd Packet Length Min,min_mean_max,Bwd Packet Length Min > Bwd Packet Length Mean,28,0.28
+Web Attack � XSS,Bwd Packet Length Mean,min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,44,0.44
+Web Attack � XSS,Bwd Packet Length Max,min_mean_max,Bwd Packet Length Mean > Bwd Packet Length Max,25,0.25
+Web Attack � XSS,Min Packet Length,min_mean_max,Min Packet Length > Packet Length Mean,33,0.33
+Web Attack � XSS,Packet Length Mean,min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,72,0.72
+Web Attack � XSS,Max Packet Length,min_mean_max,Packet Length Mean > Max Packet Length,55,0.55
+Web Attack � XSS,Flow IAT Min,min_mean_max,Flow IAT Min > Flow IAT Mean,0,0.0
+Web Attack � XSS,Flow IAT Mean,min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,0,0.0
+Web Attack � XSS,Flow IAT Max,min_mean_max,Flow IAT Mean > Flow IAT Max,0,0.0
+Web Attack � XSS,Fwd IAT Min,min_mean_max,Fwd IAT Min > Fwd IAT Mean,0,0.0
+Web Attack � XSS,Fwd IAT Mean,min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,1,0.01
+Web Attack � XSS,Fwd IAT Max,min_mean_max,Fwd IAT Mean > Fwd IAT Max,1,0.01
+Web Attack � XSS,Bwd IAT Min,min_mean_max,Bwd IAT Min > Bwd IAT Mean,67,0.67
+Web Attack � XSS,Bwd IAT Mean,min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,77,0.77
+Web Attack � XSS,Bwd IAT Max,min_mean_max,Bwd IAT Mean > Bwd IAT Max,29,0.29
+Web Attack � XSS,Active Min,min_mean_max,Active Min > Active Mean,59,0.59
+Web Attack � XSS,Active Mean,min_mean_max,Active Min <= Active Mean <= Active Max,94,0.94
+Web Attack � XSS,Active Max,min_mean_max,Active Mean > Active Max,67,0.67
+Web Attack � XSS,Idle Min,min_mean_max,Idle Min > Idle Mean,50,0.5
+Web Attack � XSS,Idle Mean,min_mean_max,Idle Min <= Idle Mean <= Idle Max,90,0.9
+Web Attack � XSS,Idle Max,min_mean_max,Idle Mean > Idle Max,65,0.65
+Web Attack � XSS,Fwd Header Length.1,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+Web Attack � XSS,Fwd Header Length,cross_feature_coherence,Fwd Header Length.1 = Fwd Header Length,100,1.0
+Web Attack � XSS,Avg Fwd Segment Size,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+Web Attack � XSS,Fwd Packet Length Mean,cross_feature_coherence,Avg Fwd Segment Size = Fwd Packet Length Mean,100,1.0
+Web Attack � XSS,Subflow Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+Web Attack � XSS,Total Fwd Packets,cross_feature_coherence,Subflow Fwd Packets = Total Fwd Packets,100,1.0
+Web Attack � XSS,Subflow Bwd Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+Web Attack � XSS,Total Backward Packets,cross_feature_coherence,Subflow Bwd Packets = Total Backward Packets,100,1.0
+Web Attack � XSS,Avg Bwd Segment Size,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+Web Attack � XSS,Bwd Packet Length Mean,cross_feature_coherence,Avg Bwd Segment Size = Bwd Packet Length Mean,100,1.0
+Web Attack � XSS,Fwd PSH Flags,cross_feature_coherence,Fwd PSH Flags <= Total Fwd Packets,91,0.91
+Web Attack � XSS,SYN Flag Count,cross_feature_coherence,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,89,0.89
+Web Attack � XSS,PSH Flag Count,cross_feature_coherence,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,69,0.69
+Web Attack � XSS,URG Flag Count,cross_feature_coherence,URG Flag Count <= Total Fwd Packets + Total Backward Packets,80,0.8
+Web Attack � XSS,Subflow Fwd Bytes,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+Web Attack � XSS,Total Length of Fwd Packets,monitoring_only,monitor: Subflow Fwd Bytes ≈ Total Length of Fwd Packets,100,1.0
+Web Attack � XSS,Subflow Bwd Bytes,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0
+Web Attack � XSS,Total Length of Bwd Packets,monitoring_only,monitor: Subflow Bwd Bytes ≈ Total Length of Bwd Packets,100,1.0

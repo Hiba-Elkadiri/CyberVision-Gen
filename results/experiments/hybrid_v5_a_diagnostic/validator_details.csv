@@ -1,0 +1,176 @@
+group,rule_type,variable_or_relation,hard_constraint,rows,violation_count,violation_rate,unresolved_sentinel_count
+__all__,nonfinite,Average Packet Size,True,60,0,0.0,0
+__all__,nonfinite,Packet Length Mean,True,60,0,0.0,0
+__all__,nonfinite,Fwd IAT Max,True,60,0,0.0,0
+__all__,nonfinite,Flow Duration,True,60,0,0.0,0
+__all__,nonfinite,Flow IAT Max,True,60,0,0.0,0
+__all__,nonfinite,Subflow Fwd Bytes,True,60,0,0.0,0
+__all__,nonfinite,Total Length of Fwd Packets,True,60,0,0.0,0
+__all__,nonfinite,Fwd IAT Mean,True,60,0,0.0,0
+__all__,nonfinite,Fwd Packet Length Max,True,60,0,0.0,0
+__all__,nonfinite,Flow Packets/s,True,60,0,0.0,0
+__all__,nonfinite,Fwd Packets/s,True,60,0,0.0,0
+__all__,nonfinite,Flow IAT Mean,True,60,0,0.0,0
+__all__,nonfinite,Packet Length Std,True,60,0,0.0,0
+__all__,nonfinite,Packet Length Variance,True,60,0,0.0,0
+__all__,nonfinite,Max Packet Length,True,60,0,0.0,0
+__all__,nonfinite,Fwd Header Length,True,60,0,0.0,0
+__all__,nonfinite,Fwd IAT Total,True,60,0,0.0,0
+__all__,nonfinite,Fwd Packet Length Mean,True,60,0,0.0,0
+__all__,nonfinite,Flow IAT Std,True,60,0,0.0,0
+__all__,nonfinite,Bwd Packets/s,True,60,0,0.0,0
+__all__,nonfinite,Flow Bytes/s,True,60,0,0.0,0
+__all__,nonfinite,Bwd Packet Length Mean,True,60,0,0.0,0
+__all__,nonfinite,Bwd Header Length,True,60,0,0.0,0
+__all__,nonfinite,Fwd IAT Std,True,60,0,0.0,0
+__all__,nonfinite,Total Length of Bwd Packets,True,60,0,0.0,0
+__all__,nonfinite,Subflow Bwd Bytes,True,60,0,0.0,0
+__all__,nonfinite,Init_Win_bytes_backward,True,60,0,0.0,0
+__all__,nonfinite,Bwd Packet Length Max,True,60,0,0.0,0
+__all__,nonfinite,Fwd Packet Length Std,True,60,0,0.0,0
+__all__,nonfinite,Bwd IAT Max,True,60,0,0.0,0
+__all__,nonfinite,Bwd IAT Mean,True,60,0,0.0,0
+__all__,nonfinite,Bwd Packet Length Std,True,60,0,0.0,0
+__all__,nonfinite,Bwd IAT Total,True,60,0,0.0,0
+__all__,nonfinite,Destination Port,True,60,0,0.0,0
+__all__,nonfinite,Total Backward Packets,True,60,0,0.0,0
+__all__,nonfinite,Subflow Bwd Packets,True,60,0,0.0,0
+__all__,nonfinite,Bwd IAT Std,True,60,0,0.0,0
+__all__,nonfinite,Subflow Fwd Packets,True,60,0,0.0,0
+__all__,nonfinite,Total Fwd Packets,True,60,0,0.0,0
+__all__,nonfinite,Init_Win_bytes_forward,True,60,0,0.0,0
+__all__,nonfinite,Fwd IAT Min,True,60,0,0.0,0
+__all__,nonfinite,act_data_pkt_fwd,True,60,0,0.0,0
+__all__,nonfinite,Bwd IAT Min,True,60,0,0.0,0
+__all__,nonfinite,min_seg_size_forward,True,60,0,0.0,0
+__all__,nonfinite,Flow IAT Min,True,60,0,0.0,0
+__all__,nonfinite,Idle Max,True,60,0,0.0,0
+__all__,nonfinite,Idle Mean,True,60,0,0.0,0
+__all__,nonfinite,Idle Min,True,60,0,0.0,0
+__all__,nonfinite,Active Max,True,60,0,0.0,0
+__all__,nonfinite,Active Mean,True,60,0,0.0,0
+__all__,nonfinite,Fwd Packet Length Min,True,60,0,0.0,0
+__all__,nonfinite,Active Min,True,60,0,0.0,0
+__all__,nonfinite,Min Packet Length,True,60,0,0.0,0
+__all__,nonfinite,Bwd Packet Length Min,True,60,0,0.0,0
+__all__,nonfinite,Down/Up Ratio,True,60,0,0.0,0
+__all__,nonfinite,Idle Std,True,60,0,0.0,0
+__all__,nonfinite,Active Std,True,60,0,0.0,0
+__all__,nonfinite,SYN Flag Count,True,60,0,0.0,0
+__all__,nonfinite,Fwd PSH Flags,True,60,0,0.0,0
+__all__,nonfinite,PSH Flag Count,True,60,0,0.0,0
+__all__,nonfinite,URG Flag Count,True,60,0,0.0,0
+__all__,nonnegative,Active Max,True,60,0,0.0,0
+__all__,nonnegative,Active Mean,True,60,0,0.0,0
+__all__,nonnegative,Active Min,True,60,0,0.0,0
+__all__,nonnegative,Active Std,True,60,0,0.0,0
+__all__,nonnegative,Average Packet Size,True,60,0,0.0,0
+__all__,nonnegative,Bwd Header Length,True,60,53,0.8833333333333333,0
+__all__,nonnegative,Bwd IAT Max,True,60,0,0.0,0
+__all__,nonnegative,Bwd IAT Mean,True,60,0,0.0,0
+__all__,nonnegative,Bwd IAT Min,True,60,0,0.0,0
+__all__,nonnegative,Bwd IAT Std,True,60,31,0.5166666666666667,0
+__all__,nonnegative,Bwd IAT Total,True,60,29,0.48333333333333334,0
+__all__,nonnegative,Bwd Packet Length Max,True,60,0,0.0,0
+__all__,nonnegative,Bwd Packet Length Mean,True,60,0,0.0,0
+__all__,nonnegative,Bwd Packet Length Min,True,60,0,0.0,0
+__all__,nonnegative,Bwd Packet Length Std,True,60,0,0.0,0
+__all__,nonnegative,Bwd Packets/s,True,60,60,1.0,0
+__all__,nonnegative,Destination Port,True,60,1,0.016666666666666666,0
+__all__,nonnegative,Down/Up Ratio,True,60,0,0.0,0
+__all__,nonnegative,Flow Bytes/s,True,60,23,0.38333333333333336,0
+__all__,nonnegative,Flow Duration,True,60,0,0.0,0
+__all__,nonnegative,Flow IAT Max,True,60,0,0.0,0
+__all__,nonnegative,Flow IAT Mean,True,60,60,1.0,0
+__all__,nonnegative,Flow IAT Std,True,60,0,0.0,0
+__all__,nonnegative,Flow Packets/s,True,60,0,0.0,0
+__all__,nonnegative,Fwd Header Length,True,60,26,0.43333333333333335,0
+__all__,nonnegative,Fwd IAT Max,True,60,0,0.0,0
+__all__,nonnegative,Fwd IAT Mean,True,60,1,0.016666666666666666,0
+__all__,nonnegative,Fwd IAT Min,True,60,3,0.05,0
+__all__,nonnegative,Fwd IAT Std,True,60,0,0.0,0
+__all__,nonnegative,Fwd IAT Total,True,60,21,0.35,0
+__all__,nonnegative,Fwd PSH Flags,True,60,0,0.0,0
+__all__,nonnegative,Fwd Packet Length Max,True,60,0,0.0,0
+__all__,nonnegative,Fwd Packet Length Mean,True,60,0,0.0,0
+__all__,nonnegative,Fwd Packet Length Min,True,60,0,0.0,0
+__all__,nonnegative,Fwd Packet Length Std,True,60,0,0.0,0
+__all__,nonnegative,Fwd Packets/s,True,60,30,0.5,0
+__all__,nonnegative,Idle Max,True,60,0,0.0,0
+__all__,nonnegative,Idle Mean,True,60,0,0.0,0
+__all__,nonnegative,Idle Min,True,60,0,0.0,0
+__all__,nonnegative,Idle Std,True,60,0,0.0,0
+__all__,nonnegative,Max Packet Length,True,60,0,0.0,0
+__all__,nonnegative,Min Packet Length,True,60,0,0.0,0
+__all__,nonnegative,PSH Flag Count,True,60,0,0.0,0
+__all__,nonnegative,Packet Length Mean,True,60,0,0.0,0
+__all__,nonnegative,Packet Length Std,True,60,0,0.0,0
+__all__,nonnegative,Packet Length Variance,True,60,60,1.0,0
+__all__,nonnegative,SYN Flag Count,True,60,0,0.0,0
+__all__,nonnegative,Subflow Bwd Bytes,True,60,60,1.0,0
+__all__,nonnegative,Subflow Bwd Packets,True,60,0,0.0,0
+__all__,nonnegative,Subflow Fwd Bytes,True,60,30,0.5,0
+__all__,nonnegative,Subflow Fwd Packets,True,60,8,0.13333333333333333,0
+__all__,nonnegative,Total Backward Packets,True,60,4,0.06666666666666667,0
+__all__,nonnegative,Total Fwd Packets,True,60,0,0.0,0
+__all__,nonnegative,Total Length of Bwd Packets,True,60,15,0.25,0
+__all__,nonnegative,Total Length of Fwd Packets,True,60,4,0.06666666666666667,0
+__all__,nonnegative,URG Flag Count,True,60,0,0.0,0
+__all__,nonnegative,act_data_pkt_fwd,True,60,7,0.11666666666666667,0
+__all__,nonnegative,min_seg_size_forward,True,60,3,0.05,0
+__all__,sentinel_unresolved,Flow IAT Min=-1,False,60,0,0.0,0
+__all__,nonnegative_unresolved_sentinel,Flow IAT Min,True,60,8,0.13333333333333333,0
+__all__,sentinel_allowed,Init_Win_bytes_forward=-1,False,60,0,0.0,0
+__all__,sentinel_allowed,Init_Win_bytes_backward=-1,False,60,0,0.0,0
+__all__,integer,Bwd Header Length,True,60,0,0.0,0
+__all__,integer,Bwd IAT Max,True,60,0,0.0,0
+__all__,integer,Bwd IAT Min,True,60,0,0.0,0
+__all__,integer,Bwd IAT Total,True,60,0,0.0,0
+__all__,integer,Bwd Packet Length Max,True,60,0,0.0,0
+__all__,integer,Bwd Packet Length Min,True,60,0,0.0,0
+__all__,integer,Destination Port,True,60,0,0.0,0
+__all__,integer,Down/Up Ratio,True,60,0,0.0,0
+__all__,integer,Flow Duration,True,60,0,0.0,0
+__all__,integer,Fwd Header Length,True,60,0,0.0,0
+__all__,integer,Fwd IAT Max,True,60,0,0.0,0
+__all__,integer,Fwd IAT Min,True,60,0,0.0,0
+__all__,integer,Fwd IAT Total,True,60,0,0.0,0
+__all__,integer,Fwd PSH Flags,True,60,0,0.0,0
+__all__,integer,Fwd Packet Length Max,True,60,0,0.0,0
+__all__,integer,Fwd Packet Length Min,True,60,0,0.0,0
+__all__,integer,Init_Win_bytes_backward,True,60,0,0.0,0
+__all__,integer,Init_Win_bytes_forward,True,60,0,0.0,0
+__all__,integer,Max Packet Length,True,60,0,0.0,0
+__all__,integer,Min Packet Length,True,60,0,0.0,0
+__all__,integer,PSH Flag Count,True,60,0,0.0,0
+__all__,integer,SYN Flag Count,True,60,0,0.0,0
+__all__,integer,Subflow Bwd Bytes,True,60,0,0.0,0
+__all__,integer,Subflow Bwd Packets,True,60,0,0.0,0
+__all__,integer,Subflow Fwd Bytes,True,60,0,0.0,0
+__all__,integer,Subflow Fwd Packets,True,60,0,0.0,0
+__all__,integer,Total Backward Packets,True,60,0,0.0,0
+__all__,integer,Total Fwd Packets,True,60,0,0.0,0
+__all__,integer,Total Length of Bwd Packets,True,60,0,0.0,0
+__all__,integer,Total Length of Fwd Packets,True,60,0,0.0,0
+__all__,integer,URG Flag Count,True,60,0,0.0,0
+__all__,integer,act_data_pkt_fwd,True,60,0,0.0,0
+__all__,integer,min_seg_size_forward,True,60,0,0.0,0
+__all__,bounds,Destination Port,True,60,1,0.016666666666666666,0
+__all__,bounds_with_sentinel,Init_Win_bytes_forward,True,60,0,0.0,0
+__all__,bounds_with_sentinel,Init_Win_bytes_backward,True,60,0,0.0,0
+__all__,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,True,60,0,0.0,0
+__all__,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,True,60,0,0.0,0
+__all__,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,True,60,0,0.0,0
+__all__,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,True,60,0,0.0,0
+__all__,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,True,60,0,0.0,0
+__all__,ordered_min_mean_max,Active Min <= Active Mean <= Active Max,True,60,0,0.0,0
+__all__,ordered_min_mean_max,Idle Min <= Idle Mean <= Idle Max,True,60,0,0.0,0
+__all__,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,60,60,1.0,0
+__all__,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,False,60,0,0.0,0
+__all__,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,False,60,0,0.0,0
+__all__,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,False,60,0,0.0,0
+__all__,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,False,60,0,0.0,0
+__all__,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,60,60,1.0,60
+__all__,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,60,43,0.7166666666666667,43
+__all__,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,60,60,1.0,60
+__all__,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,60,60,1.0,60

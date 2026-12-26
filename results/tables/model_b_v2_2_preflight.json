@@ -1,0 +1,44 @@
+{
+  "status": "passed_v2_2_no_optimizer_preflight",
+  "feature_count": 61,
+  "classes": 12,
+  "output_shape": [
+    24,
+    61
+  ],
+  "critic_shape": [
+    24
+  ],
+  "family_losses": {
+    "nonnegative": 0.016270204062868856,
+    "integer": 0.09256489378220972,
+    "bounds": 0.005125317547989091,
+    "min_mean_max": 0.01800996853238596,
+    "event_count_upper_bounds": 0.0
+  },
+  "weights": {
+    "nonnegative": 1.0,
+    "integer": 0.1,
+    "bounds": 1.0,
+    "min_mean_max": 0.2,
+    "event_count_upper_bounds": 0.0
+  },
+  "gradient_probes_finite": true,
+  "generator_gradient_norm": 0.49942976250449816,
+  "monitor_rows": 120,
+  "monitor_invalid_rows": 0,
+  "counter_violation_fixture_invalid_rows": 0,
+  "counter_fixture_reported_audit_only": true,
+  "checkpoint_hashes_before": {
+    "models\\model_a_conditional_wgan_gp.pt": "4a10e992f7003bb829426bfd64f3ef6a09add3cbc98fcd45f626428e67851dd0",
+    "models\\model_b_conditional_wgan_gp.pt": "a7254c175c1f9bd8c5816236eafe9e9587dd82bcb8a5994fcbbdf63b2cad15a1"
+  },
+  "checkpoint_hashes_after": {
+    "models\\model_a_conditional_wgan_gp.pt": "4a10e992f7003bb829426bfd64f3ef6a09add3cbc98fcd45f626428e67851dd0",
+    "models\\model_b_conditional_wgan_gp.pt": "a7254c175c1f9bd8c5816236eafe9e9587dd82bcb8a5994fcbbdf63b2cad15a1"
+  },
+  "optimizer_created": false,
+  "optimizer_step": false,
+  "checkpoint_saved": false,
+  "test_csv_read": false
+}

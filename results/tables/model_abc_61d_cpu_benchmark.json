@@ -1,0 +1,127 @@
+{
+  "benchmark_id": "abc_61d_cpu_microbenchmark_v1",
+  "seed": 58021,
+  "device": "cpu",
+  "torch_threads": 2,
+  "fit_path": "data/processed/model_b_v2/train_fit.csv",
+  "fit_rows_read": 50000,
+  "batch_size": 32,
+  "features": 61,
+  "fit_slice_read_seconds": 1.1826140000484884,
+  "batch_class_counts": {
+    "BENIGN": 16,
+    "DDoS": 16
+  },
+  "models": [
+    {
+      "model": "A61",
+      "selected_classes": [
+        "BENIGN",
+        "DDoS"
+      ],
+      "class_sampling_probabilities_for_C": [
+        0.19814481827722694,
+        0.801855181722773
+      ],
+      "critic_update_seconds": 0.1212816999759525,
+      "generator_update_seconds": 0.020185900037176907,
+      "batch_update_seconds": 0.1414676000131294,
+      "critic_loss": 9.398431777954102,
+      "wasserstein_term": 0.0015966743230819702,
+      "gradient_penalty": 0.9396834969520569,
+      "generator_loss": 0.08714072406291962,
+      "generator_gradient_l2": 0.34864822563805486,
+      "critic_gradients_finite": true,
+      "generator_gradients_finite": true,
+      "generated_shape": [
+        32,
+        61
+      ],
+      "checkpoint_written": false
+    },
+    {
+      "model": "Bv2_2",
+      "selected_classes": [
+        "BENIGN",
+        "DDoS"
+      ],
+      "class_sampling_probabilities_for_C": [
+        0.19814481827722694,
+        0.801855181722773
+      ],
+      "critic_update_seconds": 0.01289269991684705,
+      "generator_update_seconds": 0.030644699931144714,
+      "batch_update_seconds": 0.043537399847991765,
+      "critic_loss": 9.296692848205566,
+      "wasserstein_term": 0.0014155395328998566,
+      "gradient_penalty": 0.929527759552002,
+      "generator_loss": 0.09602539525662657,
+      "generator_gradient_l2": 0.5127866799453076,
+      "critic_gradients_finite": true,
+      "generator_gradients_finite": true,
+      "generated_shape": [
+        32,
+        61
+      ],
+      "checkpoint_written": false,
+      "penalty_nonnegative": 0.020439540915039932,
+      "penalty_integer": 0.07657102006717513,
+      "penalty_bounds": 1.750104426447587e-05,
+      "penalty_min_mean_max": 0.016470322529301883,
+      "penalty_event_count_upper_bounds": 0.0,
+      "plausibility_batch_rows": 32,
+      "plausibility_invalid_rows": 32,
+      "plausibility_invalid_rate": 1.0,
+      "plausibility_check_note": "Outputs from B microbenchmark immediately after its one measured generator update; diagnostic only, no checkpoint written."
+    },
+    {
+      "model": "C61",
+      "selected_classes": [
+        "BENIGN",
+        "DDoS"
+      ],
+      "class_sampling_probabilities_for_C": [
+        0.19814481827722694,
+        0.801855181722773
+      ],
+      "critic_update_seconds": 0.006373199983499944,
+      "generator_update_seconds": 0.004290799959562719,
+      "batch_update_seconds": 0.010663999943062663,
+      "critic_loss": 9.34362506866455,
+      "wasserstein_term": 0.02513137459754944,
+      "gradient_penalty": 0.9318493604660034,
+      "generator_loss": -0.003868721192702651,
+      "generator_gradient_l2": 0.3821352607774737,
+      "critic_gradients_finite": true,
+      "generator_gradients_finite": true,
+      "generated_shape": [
+        32,
+        61
+      ],
+      "checkpoint_written": false
+    }
+  ],
+  "memory": {
+    "rss_before_models_gb": 0.2707366943359375,
+    "rss_after_gb": 0.35340118408203125,
+    "rss_peak_during_updates_gb": 0.3558006286621094,
+    "available_ram_before_gb": 1.04254150390625,
+    "available_ram_after_gb": 1.2183647155761719,
+    "available_ram_min_during_updates_gb": 1.0435142517089844,
+    "available_ram_safety_floor_gb": 0.5
+  },
+  "access_contract": {
+    "train_fit_read": true,
+    "train_monitor_read": false,
+    "test_csv_read": false,
+    "optimizer_created": true,
+    "optimizer_steps": 6,
+    "checkpoint_written": false,
+    "synthetic_dataset_written": false
+  },
+  "caveats": [
+    "One measured update per component is a noisy throughput estimate.",
+    "Only BENIGN and DDoS appear in the bounded first 50,000 train_fit rows.",
+    "This is not evidence of convergence or rare-class learning."
+  ]
+}

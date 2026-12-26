@@ -1,0 +1,212 @@
+class_id,label_exact,rule_type,feature_or_relation,violations,rows
+class_00,BENIGN,nonnegative,Bwd Header Length,5,5
+class_00,BENIGN,nonnegative,Flow Bytes/s,5,5
+class_00,BENIGN,nonnegative,Flow IAT Max,5,5
+class_00,BENIGN,nonnegative,Flow IAT Mean,5,5
+class_00,BENIGN,nonnegative,Flow Packets/s,5,5
+class_00,BENIGN,nonnegative,Fwd IAT Min,5,5
+class_00,BENIGN,nonnegative,min_seg_size_forward,5,5
+class_00,BENIGN,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_00,BENIGN,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_00,BENIGN,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_00,BENIGN,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,3,5
+class_00,BENIGN,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_00,BENIGN,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_00,BENIGN,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,2,5
+class_00,BENIGN,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,3,5
+class_00,BENIGN,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_00,BENIGN,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,3,5
+class_00,BENIGN,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_01,Bot,nonnegative,Bwd Header Length,3,5
+class_01,Bot,nonnegative,Flow Bytes/s,5,5
+class_01,Bot,nonnegative,Flow IAT Max,5,5
+class_01,Bot,nonnegative,Flow IAT Mean,5,5
+class_01,Bot,nonnegative,Flow Packets/s,5,5
+class_01,Bot,nonnegative,Fwd IAT Min,5,5
+class_01,Bot,nonnegative,min_seg_size_forward,5,5
+class_01,Bot,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_01,Bot,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_01,Bot,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_01,Bot,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,2,5
+class_01,Bot,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_01,Bot,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_01,Bot,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,1,5
+class_01,Bot,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,2,5
+class_01,Bot,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_01,Bot,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_02,DDoS,nonnegative,Bwd Header Length,5,5
+class_02,DDoS,nonnegative,Flow Bytes/s,5,5
+class_02,DDoS,nonnegative,Flow IAT Max,5,5
+class_02,DDoS,nonnegative,Flow IAT Mean,5,5
+class_02,DDoS,nonnegative,Flow Packets/s,5,5
+class_02,DDoS,nonnegative,Fwd IAT Min,1,5
+class_02,DDoS,nonnegative,min_seg_size_forward,5,5
+class_02,DDoS,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_02,DDoS,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_02,DDoS,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_02,DDoS,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,3,5
+class_02,DDoS,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_02,DDoS,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_02,DDoS,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,1,5
+class_02,DDoS,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,1,5
+class_02,DDoS,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_02,DDoS,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,4,5
+class_02,DDoS,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,4,5
+class_03,DoS GoldenEye,nonnegative,Bwd Header Length,5,5
+class_03,DoS GoldenEye,nonnegative,Flow Bytes/s,5,5
+class_03,DoS GoldenEye,nonnegative,Flow IAT Max,5,5
+class_03,DoS GoldenEye,nonnegative,Flow IAT Mean,5,5
+class_03,DoS GoldenEye,nonnegative,Flow Packets/s,5,5
+class_03,DoS GoldenEye,nonnegative,Fwd IAT Min,3,5
+class_03,DoS GoldenEye,nonnegative,min_seg_size_forward,5,5
+class_03,DoS GoldenEye,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_03,DoS GoldenEye,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_03,DoS GoldenEye,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_03,DoS GoldenEye,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_03,DoS GoldenEye,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_03,DoS GoldenEye,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,1,5
+class_03,DoS GoldenEye,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_03,DoS GoldenEye,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,3,5
+class_03,DoS GoldenEye,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_04,DoS Hulk,nonnegative,Bwd Header Length,5,5
+class_04,DoS Hulk,nonnegative,Flow Bytes/s,5,5
+class_04,DoS Hulk,nonnegative,Flow IAT Max,5,5
+class_04,DoS Hulk,nonnegative,Flow IAT Mean,5,5
+class_04,DoS Hulk,nonnegative,Flow Packets/s,5,5
+class_04,DoS Hulk,nonnegative,Fwd IAT Min,2,5
+class_04,DoS Hulk,nonnegative,min_seg_size_forward,5,5
+class_04,DoS Hulk,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_04,DoS Hulk,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_04,DoS Hulk,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_04,DoS Hulk,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,3,5
+class_04,DoS Hulk,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_04,DoS Hulk,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_04,DoS Hulk,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,1,5
+class_04,DoS Hulk,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,3,5
+class_04,DoS Hulk,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_04,DoS Hulk,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,2,5
+class_04,DoS Hulk,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,4,5
+class_05,DoS Slowhttptest,nonnegative,Bwd Header Length,5,5
+class_05,DoS Slowhttptest,nonnegative,Flow Bytes/s,5,5
+class_05,DoS Slowhttptest,nonnegative,Flow IAT Max,5,5
+class_05,DoS Slowhttptest,nonnegative,Flow IAT Mean,5,5
+class_05,DoS Slowhttptest,nonnegative,Flow Packets/s,5,5
+class_05,DoS Slowhttptest,nonnegative,Fwd IAT Min,1,5
+class_05,DoS Slowhttptest,nonnegative,min_seg_size_forward,5,5
+class_05,DoS Slowhttptest,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_05,DoS Slowhttptest,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_05,DoS Slowhttptest,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,4,5
+class_05,DoS Slowhttptest,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,4,5
+class_05,DoS Slowhttptest,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_05,DoS Slowhttptest,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_05,DoS Slowhttptest,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,1,5
+class_05,DoS Slowhttptest,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,1,5
+class_05,DoS Slowhttptest,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_05,DoS Slowhttptest,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5
+class_05,DoS Slowhttptest,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_06,DoS slowloris,nonnegative,Bwd Header Length,4,5
+class_06,DoS slowloris,nonnegative,Flow Bytes/s,5,5
+class_06,DoS slowloris,nonnegative,Flow IAT Max,5,5
+class_06,DoS slowloris,nonnegative,Flow IAT Mean,5,5
+class_06,DoS slowloris,nonnegative,Flow Packets/s,5,5
+class_06,DoS slowloris,nonnegative,Fwd IAT Min,3,5
+class_06,DoS slowloris,nonnegative,min_seg_size_forward,5,5
+class_06,DoS slowloris,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_06,DoS slowloris,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,4,5
+class_06,DoS slowloris,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_06,DoS slowloris,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,4,5
+class_06,DoS slowloris,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_06,DoS slowloris,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_06,DoS slowloris,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,3,5
+class_06,DoS slowloris,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_06,DoS slowloris,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,4,5
+class_06,DoS slowloris,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_07,FTP-Patator,nonnegative,Bwd Header Length,4,5
+class_07,FTP-Patator,nonnegative,Flow Bytes/s,4,5
+class_07,FTP-Patator,nonnegative,Flow IAT Max,5,5
+class_07,FTP-Patator,nonnegative,Flow IAT Mean,5,5
+class_07,FTP-Patator,nonnegative,Flow Packets/s,5,5
+class_07,FTP-Patator,nonnegative,Fwd IAT Min,4,5
+class_07,FTP-Patator,nonnegative,min_seg_size_forward,5,5
+class_07,FTP-Patator,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_07,FTP-Patator,bounds_with_sentinel,Init_Win_bytes_forward,1,5
+class_07,FTP-Patator,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_07,FTP-Patator,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_07,FTP-Patator,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,2,5
+class_07,FTP-Patator,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_07,FTP-Patator,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_07,FTP-Patator,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,1,5
+class_07,FTP-Patator,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_07,FTP-Patator,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,1,5
+class_07,FTP-Patator,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_08,PortScan,nonnegative,Bwd Header Length,5,5
+class_08,PortScan,nonnegative,Flow Bytes/s,5,5
+class_08,PortScan,nonnegative,Flow IAT Max,5,5
+class_08,PortScan,nonnegative,Flow IAT Mean,5,5
+class_08,PortScan,nonnegative,Flow Packets/s,5,5
+class_08,PortScan,nonnegative,Fwd IAT Min,3,5
+class_08,PortScan,nonnegative,min_seg_size_forward,5,5
+class_08,PortScan,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_08,PortScan,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_08,PortScan,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_08,PortScan,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,1,5
+class_08,PortScan,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_08,PortScan,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_08,PortScan,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,2,5
+class_08,PortScan,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,3,5
+class_08,PortScan,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_08,PortScan,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,2,5
+class_08,PortScan,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_09,SSH-Patator,nonnegative,Bwd Header Length,5,5
+class_09,SSH-Patator,nonnegative,Flow Bytes/s,5,5
+class_09,SSH-Patator,nonnegative,Flow IAT Max,5,5
+class_09,SSH-Patator,nonnegative,Flow IAT Mean,5,5
+class_09,SSH-Patator,nonnegative,Flow Packets/s,5,5
+class_09,SSH-Patator,nonnegative,Fwd IAT Min,2,5
+class_09,SSH-Patator,nonnegative,min_seg_size_forward,5,5
+class_09,SSH-Patator,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_09,SSH-Patator,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_09,SSH-Patator,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_09,SSH-Patator,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,4,5
+class_09,SSH-Patator,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_09,SSH-Patator,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_09,SSH-Patator,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,2,5
+class_09,SSH-Patator,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,2,5
+class_09,SSH-Patator,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_09,SSH-Patator,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,3,5
+class_09,SSH-Patator,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_10,Web Attack � Brute Force,nonnegative,Bwd Header Length,4,5
+class_10,Web Attack � Brute Force,nonnegative,Flow Bytes/s,5,5
+class_10,Web Attack � Brute Force,nonnegative,Flow IAT Max,5,5
+class_10,Web Attack � Brute Force,nonnegative,Flow IAT Mean,5,5
+class_10,Web Attack � Brute Force,nonnegative,Flow Packets/s,5,5
+class_10,Web Attack � Brute Force,nonnegative,Fwd IAT Min,3,5
+class_10,Web Attack � Brute Force,nonnegative,min_seg_size_forward,5,5
+class_10,Web Attack � Brute Force,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_10,Web Attack � Brute Force,bounds_with_sentinel,Init_Win_bytes_forward,1,5
+class_10,Web Attack � Brute Force,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_10,Web Attack � Brute Force,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_10,Web Attack � Brute Force,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,4,5
+class_10,Web Attack � Brute Force,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_10,Web Attack � Brute Force,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_10,Web Attack � Brute Force,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,2,5
+class_10,Web Attack � Brute Force,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,2,5
+class_10,Web Attack � Brute Force,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_10,Web Attack � Brute Force,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,3,5
+class_10,Web Attack � Brute Force,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5
+class_11,Web Attack � XSS,nonnegative,Bwd Header Length,5,5
+class_11,Web Attack � XSS,nonnegative,Flow Bytes/s,5,5
+class_11,Web Attack � XSS,nonnegative,Flow IAT Max,5,5
+class_11,Web Attack � XSS,nonnegative,Flow IAT Mean,5,5
+class_11,Web Attack � XSS,nonnegative,Flow Packets/s,5,5
+class_11,Web Attack � XSS,nonnegative,Fwd IAT Min,5,5
+class_11,Web Attack � XSS,nonnegative,min_seg_size_forward,5,5
+class_11,Web Attack � XSS,nonnegative_unresolved_sentinel,Flow IAT Min,5,5
+class_11,Web Attack � XSS,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5
+class_11,Web Attack � XSS,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5
+class_11,Web Attack � XSS,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5
+class_11,Web Attack � XSS,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5
+class_11,Web Attack � XSS,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,2,5
+class_11,Web Attack � XSS,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5
+class_11,Web Attack � XSS,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5
+class_11,Web Attack � XSS,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5

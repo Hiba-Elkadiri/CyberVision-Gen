@@ -1,0 +1,85 @@
+feature,label_exact,class_id,negative_count_train_fit,negative_rate_train_fit,negative_min,negative_q01,negative_median,negative_q99,negative_max
+Flow IAT Max,BENIGN,class_00,64,4.8456178579189134e-05,-11.99999999627471,-11.99999999627471,-1.0,-1.0,-1.0
+Flow IAT Max,Bot,class_01,0,0.0,,,,,
+Flow IAT Max,DDoS,class_02,0,0.0,,,,,
+Flow IAT Max,DoS GoldenEye,class_03,0,0.0,,,,,
+Flow IAT Max,DoS Hulk,class_04,0,0.0,,,,,
+Flow IAT Max,DoS Slowhttptest,class_05,0,0.0,,,,,
+Flow IAT Max,DoS slowloris,class_06,0,0.0,,,,,
+Flow IAT Max,FTP-Patator,class_07,0,0.0,,,,,
+Flow IAT Max,PortScan,class_08,0,0.0,,,,,
+Flow IAT Max,SSH-Patator,class_09,0,0.0,,,,,
+Flow IAT Max,Web Attack � Brute Force,class_10,0,0.0,,,,,
+Flow IAT Max,Web Attack � XSS,class_11,0,0.0,,,,,
+Flow Packets/s,BENIGN,class_00,64,4.8456178579189134e-05,-1999999.9999999998,-1999999.9999999998,-1999999.9999999998,-166666.66670000006,-166666.66670000006
+Flow Packets/s,Bot,class_01,0,0.0,,,,,
+Flow Packets/s,DDoS,class_02,0,0.0,,,,,
+Flow Packets/s,DoS GoldenEye,class_03,0,0.0,,,,,
+Flow Packets/s,DoS Hulk,class_04,0,0.0,,,,,
+Flow Packets/s,DoS Slowhttptest,class_05,0,0.0,,,,,
+Flow Packets/s,DoS slowloris,class_06,0,0.0,,,,,
+Flow Packets/s,FTP-Patator,class_07,0,0.0,,,,,
+Flow Packets/s,PortScan,class_08,0,0.0,,,,,
+Flow Packets/s,SSH-Patator,class_09,0,0.0,,,,,
+Flow Packets/s,Web Attack � Brute Force,class_10,0,0.0,,,,,
+Flow Packets/s,Web Attack � XSS,class_11,0,0.0,,,,,
+Flow IAT Mean,BENIGN,class_00,64,4.8456178579189134e-05,-11.999999999534339,-11.999999999534339,-0.9999999997671694,-0.9999999997671694,-0.9999999997671694
+Flow IAT Mean,Bot,class_01,0,0.0,,,,,
+Flow IAT Mean,DDoS,class_02,0,0.0,,,,,
+Flow IAT Mean,DoS GoldenEye,class_03,0,0.0,,,,,
+Flow IAT Mean,DoS Hulk,class_04,0,0.0,,,,,
+Flow IAT Mean,DoS Slowhttptest,class_05,0,0.0,,,,,
+Flow IAT Mean,DoS slowloris,class_06,0,0.0,,,,,
+Flow IAT Mean,FTP-Patator,class_07,0,0.0,,,,,
+Flow IAT Mean,PortScan,class_08,0,0.0,,,,,
+Flow IAT Mean,SSH-Patator,class_09,0,0.0,,,,,
+Flow IAT Mean,Web Attack � Brute Force,class_10,0,0.0,,,,,
+Flow IAT Mean,Web Attack � XSS,class_11,0,0.0,,,,,
+min_seg_size_forward,BENIGN,class_00,1277,0.0009668521882128831,-536870661.0,-83885313.0,-1.6416379367001355e-10,-1.6416379367001355e-10,-1.6416379367001355e-10
+min_seg_size_forward,Bot,class_01,0,0.0,,,,,
+min_seg_size_forward,DDoS,class_02,0,0.0,,,,,
+min_seg_size_forward,DoS GoldenEye,class_03,0,0.0,,,,,
+min_seg_size_forward,DoS Hulk,class_04,0,0.0,,,,,
+min_seg_size_forward,DoS Slowhttptest,class_05,0,0.0,,,,,
+min_seg_size_forward,DoS slowloris,class_06,0,0.0,,,,,
+min_seg_size_forward,FTP-Patator,class_07,0,0.0,,,,,
+min_seg_size_forward,PortScan,class_08,1,1.7477628635346756e-05,-1.6416379367001355e-10,-1.6416379367001355e-10,-1.6416379367001355e-10,-1.6416379367001355e-10,-1.6416379367001355e-10
+min_seg_size_forward,SSH-Patator,class_09,0,0.0,,,,,
+min_seg_size_forward,Web Attack � Brute Force,class_10,0,0.0,,,,,
+min_seg_size_forward,Web Attack � XSS,class_11,0,0.0,,,,,
+Flow Bytes/s,BENIGN,class_00,45,3.407075056349236e-05,-261000000.0,-231080000.0,-12000000.0,-813333.333351998,-666666.6666999988
+Flow Bytes/s,Bot,class_01,0,0.0,,,,,
+Flow Bytes/s,DDoS,class_02,0,0.0,,,,,
+Flow Bytes/s,DoS GoldenEye,class_03,0,0.0,,,,,
+Flow Bytes/s,DoS Hulk,class_04,0,0.0,,,,,
+Flow Bytes/s,DoS Slowhttptest,class_05,0,0.0,,,,,
+Flow Bytes/s,DoS slowloris,class_06,0,0.0,,,,,
+Flow Bytes/s,FTP-Patator,class_07,0,0.0,,,,,
+Flow Bytes/s,PortScan,class_08,0,0.0,,,,,
+Flow Bytes/s,SSH-Patator,class_09,0,0.0,,,,,
+Flow Bytes/s,Web Attack � Brute Force,class_10,0,0.0,,,,,
+Flow Bytes/s,Web Attack � XSS,class_11,0,0.0,,,,,
+Bwd Header Length,BENIGN,class_00,188553,0.14275871624440387,-1073741320.0000001,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,Bot,class_01,0,0.0,,,,,
+Bwd Header Length,DDoS,class_02,27835,0.34513329200247983,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,DoS GoldenEye,class_03,1905,0.29398148148148145,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,DoS Hulk,class_04,1215,0.011157537077000781,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,DoS Slowhttptest,class_05,1743,0.5293045854843608,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,DoS slowloris,class_06,1070,0.3154481132075472,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,FTP-Patator,class_07,35,0.009363295880149813,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,PortScan,class_08,18,0.0003145973154362416,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,SSH-Patator,class_09,7,0.0034516765285996054,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Bwd Header Length,Web Attack � Brute Force,class_10,0,0.0,,,,,
+Bwd Header Length,Web Attack � XSS,class_11,12,0.02926829268292683,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11,-4.9112713895738125e-11
+Fwd IAT Min,BENIGN,class_00,0,0.0,,,,,
+Fwd IAT Min,Bot,class_01,0,0.0,,,,,
+Fwd IAT Min,DDoS,class_02,2,2.4798512089274643e-05,-11.999999999534339,-11.88999999953201,-6.499999999417923,-1.1099999993038365,-0.9999999993015081
+Fwd IAT Min,DoS GoldenEye,class_03,2,0.00030864197530864197,-0.9999999993015081,-0.9999999993015081,-0.9999999993015081,-0.9999999993015081,-0.9999999993015081
+Fwd IAT Min,DoS Hulk,class_04,6,5.509894852839892e-05,-7.999999999534339,-7.649999999522697,-0.9999999993015081,-0.9999999993015081,-0.9999999993015081
+Fwd IAT Min,DoS Slowhttptest,class_05,0,0.0,,,,,
+Fwd IAT Min,DoS slowloris,class_06,0,0.0,,,,,
+Fwd IAT Min,FTP-Patator,class_07,0,0.0,,,,,
+Fwd IAT Min,PortScan,class_08,0,0.0,,,,,
+Fwd IAT Min,SSH-Patator,class_09,0,0.0,,,,,
+Fwd IAT Min,Web Attack � Brute Force,class_10,0,0.0,,,,,
+Fwd IAT Min,Web Attack � XSS,class_11,0,0.0,,,,,

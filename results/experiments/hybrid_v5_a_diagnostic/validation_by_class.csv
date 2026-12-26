@@ -1,0 +1,13 @@
+class,rows,invalid_rows,invalid_rate,nonfinite,integer_violations,binary_violations,order_violations
+BENIGN,5,5,1.0,0,0,0,5
+Bot,5,5,1.0,0,0,0,5
+DDoS,5,5,1.0,0,0,0,5
+DoS GoldenEye,5,5,1.0,0,0,0,5
+DoS Hulk,5,5,1.0,0,0,0,5
+DoS Slowhttptest,5,5,1.0,0,0,0,5
+DoS slowloris,5,5,1.0,0,0,0,5
+FTP-Patator,5,5,1.0,0,0,0,5
+PortScan,5,5,1.0,0,0,0,5
+SSH-Patator,5,5,1.0,0,0,0,5
+Web Attack � Brute Force,5,5,1.0,0,0,0,5
+Web Attack � XSS,5,5,1.0,0,0,0,5

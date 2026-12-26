@@ -1,0 +1,7 @@
+class,sentinel_count
+BENIGN,2177
+DDoS,9
+DoS GoldenEye,3
+DoS Hulk,115
+FTP-Patator,2
+SSH-Patator,2

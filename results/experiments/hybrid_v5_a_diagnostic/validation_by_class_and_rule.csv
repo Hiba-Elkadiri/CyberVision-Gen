@@ -1,0 +1,237 @@
+group,rule_type,variable_or_relation,hard_constraint,rows,violation_count,violation_rate,unresolved_sentinel_count
+BENIGN,nonnegative,Bwd Header Length,True,5,4,0.8,0
+Bot,nonnegative,Bwd Header Length,True,5,5,1.0,0
+DDoS,nonnegative,Bwd Header Length,True,5,5,1.0,0
+DoS GoldenEye,nonnegative,Bwd Header Length,True,5,4,0.8,0
+DoS Hulk,nonnegative,Bwd Header Length,True,5,5,1.0,0
+DoS Slowhttptest,nonnegative,Bwd Header Length,True,5,5,1.0,0
+DoS slowloris,nonnegative,Bwd Header Length,True,5,5,1.0,0
+FTP-Patator,nonnegative,Bwd Header Length,True,5,2,0.4,0
+PortScan,nonnegative,Bwd Header Length,True,5,5,1.0,0
+SSH-Patator,nonnegative,Bwd Header Length,True,5,5,1.0,0
+Web Attack � Brute Force,nonnegative,Bwd Header Length,True,5,4,0.8,0
+Web Attack � XSS,nonnegative,Bwd Header Length,True,5,4,0.8,0
+BENIGN,nonnegative,Bwd IAT Std,True,5,2,0.4,0
+DDoS,nonnegative,Bwd IAT Std,True,5,4,0.8,0
+DoS GoldenEye,nonnegative,Bwd IAT Std,True,5,4,0.8,0
+DoS Slowhttptest,nonnegative,Bwd IAT Std,True,5,4,0.8,0
+DoS slowloris,nonnegative,Bwd IAT Std,True,5,5,1.0,0
+FTP-Patator,nonnegative,Bwd IAT Std,True,5,2,0.4,0
+PortScan,nonnegative,Bwd IAT Std,True,5,4,0.8,0
+SSH-Patator,nonnegative,Bwd IAT Std,True,5,3,0.6,0
+Web Attack � Brute Force,nonnegative,Bwd IAT Std,True,5,2,0.4,0
+Web Attack � XSS,nonnegative,Bwd IAT Std,True,5,1,0.2,0
+BENIGN,nonnegative,Bwd IAT Total,True,5,2,0.4,0
+Bot,nonnegative,Bwd IAT Total,True,5,1,0.2,0
+DDoS,nonnegative,Bwd IAT Total,True,5,4,0.8,0
+DoS GoldenEye,nonnegative,Bwd IAT Total,True,5,1,0.2,0
+DoS Hulk,nonnegative,Bwd IAT Total,True,5,1,0.2,0
+DoS Slowhttptest,nonnegative,Bwd IAT Total,True,5,2,0.4,0
+DoS slowloris,nonnegative,Bwd IAT Total,True,5,2,0.4,0
+FTP-Patator,nonnegative,Bwd IAT Total,True,5,5,1.0,0
+PortScan,nonnegative,Bwd IAT Total,True,5,2,0.4,0
+SSH-Patator,nonnegative,Bwd IAT Total,True,5,4,0.8,0
+Web Attack � Brute Force,nonnegative,Bwd IAT Total,True,5,4,0.8,0
+Web Attack � XSS,nonnegative,Bwd IAT Total,True,5,1,0.2,0
+BENIGN,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+Bot,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+DDoS,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+DoS GoldenEye,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+DoS Hulk,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+DoS Slowhttptest,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+DoS slowloris,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+FTP-Patator,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+PortScan,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+SSH-Patator,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+Web Attack � Brute Force,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+Web Attack � XSS,nonnegative,Bwd Packets/s,True,5,5,1.0,0
+SSH-Patator,nonnegative,Destination Port,True,5,1,0.2,0
+BENIGN,nonnegative,Flow Bytes/s,True,5,1,0.2,0
+Bot,nonnegative,Flow Bytes/s,True,5,1,0.2,0
+DDoS,nonnegative,Flow Bytes/s,True,5,1,0.2,0
+DoS GoldenEye,nonnegative,Flow Bytes/s,True,5,4,0.8,0
+DoS Hulk,nonnegative,Flow Bytes/s,True,5,2,0.4,0
+DoS slowloris,nonnegative,Flow Bytes/s,True,5,1,0.2,0
+FTP-Patator,nonnegative,Flow Bytes/s,True,5,4,0.8,0
+SSH-Patator,nonnegative,Flow Bytes/s,True,5,3,0.6,0
+Web Attack � Brute Force,nonnegative,Flow Bytes/s,True,5,3,0.6,0
+Web Attack � XSS,nonnegative,Flow Bytes/s,True,5,3,0.6,0
+BENIGN,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+Bot,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+DDoS,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+DoS GoldenEye,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+DoS Hulk,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+DoS Slowhttptest,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+DoS slowloris,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+FTP-Patator,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+PortScan,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+SSH-Patator,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+Web Attack � Brute Force,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+Web Attack � XSS,nonnegative,Flow IAT Mean,True,5,5,1.0,0
+BENIGN,nonnegative,Fwd Header Length,True,5,4,0.8,0
+Bot,nonnegative,Fwd Header Length,True,5,2,0.4,0
+DDoS,nonnegative,Fwd Header Length,True,5,3,0.6,0
+DoS GoldenEye,nonnegative,Fwd Header Length,True,5,3,0.6,0
+DoS Hulk,nonnegative,Fwd Header Length,True,5,2,0.4,0
+DoS Slowhttptest,nonnegative,Fwd Header Length,True,5,4,0.8,0
+DoS slowloris,nonnegative,Fwd Header Length,True,5,3,0.6,0
+FTP-Patator,nonnegative,Fwd Header Length,True,5,1,0.2,0
+PortScan,nonnegative,Fwd Header Length,True,5,2,0.4,0
+Web Attack � XSS,nonnegative,Fwd Header Length,True,5,2,0.4,0
+Web Attack � XSS,nonnegative,Fwd IAT Mean,True,5,1,0.2,0
+Bot,nonnegative,Fwd IAT Min,True,5,1,0.2,0
+SSH-Patator,nonnegative,Fwd IAT Min,True,5,1,0.2,0
+Web Attack � XSS,nonnegative,Fwd IAT Min,True,5,1,0.2,0
+BENIGN,nonnegative,Fwd IAT Total,True,5,2,0.4,0
+Bot,nonnegative,Fwd IAT Total,True,5,1,0.2,0
+DDoS,nonnegative,Fwd IAT Total,True,5,3,0.6,0
+DoS GoldenEye,nonnegative,Fwd IAT Total,True,5,1,0.2,0
+DoS Hulk,nonnegative,Fwd IAT Total,True,5,1,0.2,0
+DoS Slowhttptest,nonnegative,Fwd IAT Total,True,5,1,0.2,0
+FTP-Patator,nonnegative,Fwd IAT Total,True,5,5,1.0,0
+PortScan,nonnegative,Fwd IAT Total,True,5,1,0.2,0
+SSH-Patator,nonnegative,Fwd IAT Total,True,5,2,0.4,0
+Web Attack � Brute Force,nonnegative,Fwd IAT Total,True,5,3,0.6,0
+Web Attack � XSS,nonnegative,Fwd IAT Total,True,5,1,0.2,0
+BENIGN,nonnegative,Fwd Packets/s,True,5,2,0.4,0
+Bot,nonnegative,Fwd Packets/s,True,5,3,0.6,0
+DDoS,nonnegative,Fwd Packets/s,True,5,3,0.6,0
+DoS GoldenEye,nonnegative,Fwd Packets/s,True,5,2,0.4,0
+DoS Hulk,nonnegative,Fwd Packets/s,True,5,3,0.6,0
+DoS Slowhttptest,nonnegative,Fwd Packets/s,True,5,5,1.0,0
+DoS slowloris,nonnegative,Fwd Packets/s,True,5,2,0.4,0
+FTP-Patator,nonnegative,Fwd Packets/s,True,5,2,0.4,0
+PortScan,nonnegative,Fwd Packets/s,True,5,2,0.4,0
+SSH-Patator,nonnegative,Fwd Packets/s,True,5,1,0.2,0
+Web Attack � Brute Force,nonnegative,Fwd Packets/s,True,5,4,0.8,0
+Web Attack � XSS,nonnegative,Fwd Packets/s,True,5,1,0.2,0
+BENIGN,nonnegative,Packet Length Variance,True,5,5,1.0,0
+Bot,nonnegative,Packet Length Variance,True,5,5,1.0,0
+DDoS,nonnegative,Packet Length Variance,True,5,5,1.0,0
+DoS GoldenEye,nonnegative,Packet Length Variance,True,5,5,1.0,0
+DoS Hulk,nonnegative,Packet Length Variance,True,5,5,1.0,0
+DoS Slowhttptest,nonnegative,Packet Length Variance,True,5,5,1.0,0
+DoS slowloris,nonnegative,Packet Length Variance,True,5,5,1.0,0
+FTP-Patator,nonnegative,Packet Length Variance,True,5,5,1.0,0
+PortScan,nonnegative,Packet Length Variance,True,5,5,1.0,0
+SSH-Patator,nonnegative,Packet Length Variance,True,5,5,1.0,0
+Web Attack � Brute Force,nonnegative,Packet Length Variance,True,5,5,1.0,0
+Web Attack � XSS,nonnegative,Packet Length Variance,True,5,5,1.0,0
+BENIGN,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+Bot,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+DDoS,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+DoS GoldenEye,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+DoS Hulk,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+DoS Slowhttptest,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+DoS slowloris,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+FTP-Patator,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+PortScan,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+SSH-Patator,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+Web Attack � Brute Force,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+Web Attack � XSS,nonnegative,Subflow Bwd Bytes,True,5,5,1.0,0
+BENIGN,nonnegative,Subflow Fwd Bytes,True,5,2,0.4,0
+Bot,nonnegative,Subflow Fwd Bytes,True,5,2,0.4,0
+DDoS,nonnegative,Subflow Fwd Bytes,True,5,2,0.4,0
+DoS GoldenEye,nonnegative,Subflow Fwd Bytes,True,5,3,0.6,0
+DoS Hulk,nonnegative,Subflow Fwd Bytes,True,5,4,0.8,0
+DoS Slowhttptest,nonnegative,Subflow Fwd Bytes,True,5,3,0.6,0
+DoS slowloris,nonnegative,Subflow Fwd Bytes,True,5,2,0.4,0
+FTP-Patator,nonnegative,Subflow Fwd Bytes,True,5,2,0.4,0
+PortScan,nonnegative,Subflow Fwd Bytes,True,5,4,0.8,0
+SSH-Patator,nonnegative,Subflow Fwd Bytes,True,5,4,0.8,0
+Web Attack � Brute Force,nonnegative,Subflow Fwd Bytes,True,5,1,0.2,0
+Web Attack � XSS,nonnegative,Subflow Fwd Bytes,True,5,1,0.2,0
+BENIGN,nonnegative,Subflow Fwd Packets,True,5,1,0.2,0
+Bot,nonnegative,Subflow Fwd Packets,True,5,1,0.2,0
+DDoS,nonnegative,Subflow Fwd Packets,True,5,3,0.6,0
+DoS Slowhttptest,nonnegative,Subflow Fwd Packets,True,5,1,0.2,0
+FTP-Patator,nonnegative,Subflow Fwd Packets,True,5,1,0.2,0
+PortScan,nonnegative,Subflow Fwd Packets,True,5,1,0.2,0
+BENIGN,nonnegative,Total Backward Packets,True,5,1,0.2,0
+Bot,nonnegative,Total Backward Packets,True,5,1,0.2,0
+DoS Hulk,nonnegative,Total Backward Packets,True,5,2,0.4,0
+BENIGN,nonnegative,Total Length of Bwd Packets,True,5,1,0.2,0
+DDoS,nonnegative,Total Length of Bwd Packets,True,5,1,0.2,0
+DoS GoldenEye,nonnegative,Total Length of Bwd Packets,True,5,1,0.2,0
+DoS Hulk,nonnegative,Total Length of Bwd Packets,True,5,2,0.4,0
+DoS slowloris,nonnegative,Total Length of Bwd Packets,True,5,1,0.2,0
+PortScan,nonnegative,Total Length of Bwd Packets,True,5,1,0.2,0
+SSH-Patator,nonnegative,Total Length of Bwd Packets,True,5,3,0.6,0
+Web Attack � Brute Force,nonnegative,Total Length of Bwd Packets,True,5,2,0.4,0
+Web Attack � XSS,nonnegative,Total Length of Bwd Packets,True,5,3,0.6,0
+SSH-Patator,nonnegative,Total Length of Fwd Packets,True,5,3,0.6,0
+Web Attack � Brute Force,nonnegative,Total Length of Fwd Packets,True,5,1,0.2,0
+BENIGN,nonnegative,act_data_pkt_fwd,True,5,1,0.2,0
+DDoS,nonnegative,act_data_pkt_fwd,True,5,3,0.6,0
+DoS slowloris,nonnegative,act_data_pkt_fwd,True,5,2,0.4,0
+Web Attack � XSS,nonnegative,act_data_pkt_fwd,True,5,1,0.2,0
+FTP-Patator,nonnegative,min_seg_size_forward,True,5,1,0.2,0
+PortScan,nonnegative,min_seg_size_forward,True,5,1,0.2,0
+Web Attack � Brute Force,nonnegative,min_seg_size_forward,True,5,1,0.2,0
+BENIGN,nonnegative_unresolved_sentinel,Flow IAT Min,True,5,1,0.2,0
+Bot,nonnegative_unresolved_sentinel,Flow IAT Min,True,5,2,0.4,0
+DDoS,nonnegative_unresolved_sentinel,Flow IAT Min,True,5,2,0.4,0
+DoS Hulk,nonnegative_unresolved_sentinel,Flow IAT Min,True,5,1,0.2,0
+DoS Slowhttptest,nonnegative_unresolved_sentinel,Flow IAT Min,True,5,1,0.2,0
+Web Attack � XSS,nonnegative_unresolved_sentinel,Flow IAT Min,True,5,1,0.2,0
+SSH-Patator,bounds,Destination Port,True,5,1,0.2,0
+BENIGN,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+Bot,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+DDoS,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+DoS GoldenEye,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+DoS Hulk,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+DoS Slowhttptest,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+DoS slowloris,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+FTP-Patator,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+PortScan,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+SSH-Patator,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+Web Attack � Brute Force,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+Web Attack � XSS,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,True,5,5,1.0,0
+BENIGN,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+Bot,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+DDoS,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+DoS GoldenEye,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+DoS Hulk,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+DoS Slowhttptest,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+DoS slowloris,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+FTP-Patator,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+PortScan,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+SSH-Patator,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+Web Attack � Brute Force,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+Web Attack � XSS,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,False,5,5,1.0,5
+BENIGN,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,5,1.0,5
+Bot,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,5,1.0,5
+DDoS,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,4,0.8,4
+DoS GoldenEye,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,2,0.4,2
+DoS Hulk,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,5,1.0,5
+DoS Slowhttptest,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,4,0.8,4
+DoS slowloris,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,3,0.6,3
+FTP-Patator,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,3,0.6,3
+PortScan,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,2,0.4,2
+SSH-Patator,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,3,0.6,3
+Web Attack � Brute Force,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,3,0.6,3
+Web Attack � XSS,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,False,5,4,0.8,4
+BENIGN,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+Bot,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+DDoS,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+DoS GoldenEye,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+DoS Hulk,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+DoS Slowhttptest,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+DoS slowloris,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+FTP-Patator,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+PortScan,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+SSH-Patator,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+Web Attack � Brute Force,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+Web Attack � XSS,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,False,5,5,1.0,5
+BENIGN,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+Bot,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+DDoS,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+DoS GoldenEye,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+DoS Hulk,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+DoS Slowhttptest,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+DoS slowloris,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+FTP-Patator,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+PortScan,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+SSH-Patator,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+Web Attack � Brute Force,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5
+Web Attack � XSS,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,False,5,5,1.0,5

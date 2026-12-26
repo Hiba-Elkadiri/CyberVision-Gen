@@ -1,0 +1,85 @@
+class,rows,invalid_rows,invalid_row_rate,category,rule_hits_nonexclusive,rules_violated
+BENIGN,100,100,1.0,bounds,96,3
+BENIGN,100,100,1.0,cross_feature_coherence,764,9
+BENIGN,100,100,1.0,integrality,2889,32
+BENIGN,100,100,1.0,min_mean_max,530,8
+BENIGN,100,100,1.0,monitoring_only,0,0
+BENIGN,100,100,1.0,negative,2354,62
+BENIGN,100,100,1.0,nonfinite,0,0
+Bot,100,100,1.0,bounds,32,3
+Bot,100,100,1.0,cross_feature_coherence,781,9
+Bot,100,100,1.0,integrality,2896,32
+Bot,100,100,1.0,min_mean_max,560,8
+Bot,100,100,1.0,monitoring_only,0,0
+Bot,100,100,1.0,negative,2744,62
+Bot,100,100,1.0,nonfinite,0,0
+DDoS,100,100,1.0,bounds,136,3
+DDoS,100,100,1.0,cross_feature_coherence,804,9
+DDoS,100,100,1.0,integrality,2897,32
+DDoS,100,100,1.0,min_mean_max,413,8
+DDoS,100,100,1.0,monitoring_only,0,0
+DDoS,100,100,1.0,negative,2398,62
+DDoS,100,100,1.0,nonfinite,0,0
+DoS GoldenEye,100,100,1.0,bounds,102,3
+DoS GoldenEye,100,100,1.0,cross_feature_coherence,726,9
+DoS GoldenEye,100,100,1.0,integrality,2876,32
+DoS GoldenEye,100,100,1.0,min_mean_max,303,8
+DoS GoldenEye,100,100,1.0,monitoring_only,0,0
+DoS GoldenEye,100,100,1.0,negative,1834,61
+DoS GoldenEye,100,100,1.0,nonfinite,0,0
+DoS Hulk,100,100,1.0,bounds,107,3
+DoS Hulk,100,100,1.0,cross_feature_coherence,815,9
+DoS Hulk,100,100,1.0,integrality,2822,31
+DoS Hulk,100,100,1.0,min_mean_max,241,6
+DoS Hulk,100,100,1.0,monitoring_only,0,0
+DoS Hulk,100,100,1.0,negative,1905,54
+DoS Hulk,100,100,1.0,nonfinite,0,0
+DoS Slowhttptest,100,100,1.0,bounds,104,3
+DoS Slowhttptest,100,100,1.0,cross_feature_coherence,774,9
+DoS Slowhttptest,100,100,1.0,integrality,2823,32
+DoS Slowhttptest,100,100,1.0,min_mean_max,291,8
+DoS Slowhttptest,100,100,1.0,monitoring_only,0,0
+DoS Slowhttptest,100,100,1.0,negative,2110,62
+DoS Slowhttptest,100,100,1.0,nonfinite,0,0
+DoS slowloris,100,100,1.0,bounds,105,2
+DoS slowloris,100,100,1.0,cross_feature_coherence,786,9
+DoS slowloris,100,100,1.0,integrality,2746,32
+DoS slowloris,100,100,1.0,min_mean_max,349,8
+DoS slowloris,100,100,1.0,monitoring_only,0,0
+DoS slowloris,100,100,1.0,negative,2199,60
+DoS slowloris,100,100,1.0,nonfinite,0,0
+FTP-Patator,100,100,1.0,bounds,114,3
+FTP-Patator,100,100,1.0,cross_feature_coherence,741,9
+FTP-Patator,100,100,1.0,integrality,2933,32
+FTP-Patator,100,100,1.0,min_mean_max,493,8
+FTP-Patator,100,100,1.0,monitoring_only,0,0
+FTP-Patator,100,100,1.0,negative,2729,62
+FTP-Patator,100,100,1.0,nonfinite,0,0
+PortScan,100,100,1.0,bounds,60,3
+PortScan,100,100,1.0,cross_feature_coherence,771,9
+PortScan,100,100,1.0,integrality,2908,32
+PortScan,100,100,1.0,min_mean_max,675,8
+PortScan,100,100,1.0,monitoring_only,0,0
+PortScan,100,100,1.0,negative,2909,59
+PortScan,100,100,1.0,nonfinite,0,0
+SSH-Patator,100,100,1.0,bounds,87,2
+SSH-Patator,100,100,1.0,cross_feature_coherence,724,9
+SSH-Patator,100,100,1.0,integrality,2937,31
+SSH-Patator,100,100,1.0,min_mean_max,219,5
+SSH-Patator,100,100,1.0,monitoring_only,0,0
+SSH-Patator,100,100,1.0,negative,1646,39
+SSH-Patator,100,100,1.0,nonfinite,0,0
+Web Attack � Brute Force,100,100,1.0,bounds,70,1
+Web Attack � Brute Force,100,100,1.0,cross_feature_coherence,801,9
+Web Attack � Brute Force,100,100,1.0,integrality,2970,31
+Web Attack � Brute Force,100,100,1.0,min_mean_max,441,7
+Web Attack � Brute Force,100,100,1.0,monitoring_only,0,0
+Web Attack � Brute Force,100,100,1.0,negative,2475,53
+Web Attack � Brute Force,100,100,1.0,nonfinite,0,0
+Web Attack � XSS,100,100,1.0,bounds,65,1
+Web Attack � XSS,100,100,1.0,cross_feature_coherence,829,9
+Web Attack � XSS,100,100,1.0,integrality,2959,31
+Web Attack � XSS,100,100,1.0,min_mean_max,454,7
+Web Attack � XSS,100,100,1.0,monitoring_only,0,0
+Web Attack � XSS,100,100,1.0,negative,2787,53
+Web Attack � XSS,100,100,1.0,nonfinite,0,0

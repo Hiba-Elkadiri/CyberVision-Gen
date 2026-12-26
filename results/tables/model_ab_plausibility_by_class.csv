@@ -1,0 +1,25 @@
+model,class,rows,invalid_rows,invalid_row_rate,unresolved_sentinel_count,within_synthetic_duplicate_rate
+A0,BENIGN,100,100,1.0,0,0.0
+A0,Bot,100,100,1.0,0,0.0
+A0,DDoS,100,100,1.0,0,0.0
+A0,DoS GoldenEye,100,100,1.0,0,0.0
+A0,DoS Hulk,100,100,1.0,0,0.0
+A0,DoS Slowhttptest,100,100,1.0,0,0.0
+A0,DoS slowloris,100,100,1.0,0,0.0
+A0,FTP-Patator,100,100,1.0,0,0.0
+A0,PortScan,100,100,1.0,0,0.0
+A0,SSH-Patator,100,100,1.0,0,0.0
+A0,Web Attack � Brute Force,100,100,1.0,0,0.0
+A0,Web Attack � XSS,100,100,1.0,0,0.0
+B,BENIGN,100,100,1.0,0,0.0
+B,Bot,100,100,1.0,0,0.0
+B,DDoS,100,100,1.0,0,0.0
+B,DoS GoldenEye,100,100,1.0,0,0.0
+B,DoS Hulk,100,100,1.0,0,0.0
+B,DoS Slowhttptest,100,100,1.0,0,0.0
+B,DoS slowloris,100,100,1.0,0,0.0
+B,FTP-Patator,100,100,1.0,0,0.0
+B,PortScan,100,100,1.0,0,0.0
+B,SSH-Patator,100,100,1.0,0,0.0
+B,Web Attack � Brute Force,100,100,1.0,0,0.0
+B,Web Attack � XSS,100,100,1.0,0,0.0

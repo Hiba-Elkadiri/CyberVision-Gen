@@ -1,0 +1,3 @@
+model,synthetic_rows,classes,mean_marginal_ks_class_feature,normalized_correlation_frobenius_gap,invalid_rows,hard_constraint_invalid_row_rate,exact_duplicate_rate_with_train,exact_duplicate_rate_within_synthetic,unresolved_flow_iat_min_sentinel_count,comparison_reference
+A0,1200,12,0.4988511970029239,1.4431654524063744,1200,1.0,0.0,0.0,0,train only; test.csv not read
+B,1200,12,0.7512572185672516,2.3825429765351918,1200,1.0,0.0,0.0,0,train only; test.csv not read

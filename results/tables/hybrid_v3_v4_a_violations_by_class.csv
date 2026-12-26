@@ -1,0 +1,1096 @@
+version,class,rule_type,feature_or_relation,rows,violations,rate
+v3_A,BENIGN,nonnegative,Average Packet Size,5,3,0.6
+v3_A,BENIGN,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,BENIGN,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,BENIGN,nonnegative,Bwd IAT Std,5,2,0.4
+v3_A,BENIGN,nonnegative,Bwd Packet Length Max,5,4,0.8
+v3_A,BENIGN,nonnegative,Bwd Packet Length Mean,5,3,0.6
+v3_A,BENIGN,nonnegative,Destination Port,5,1,0.2
+v3_A,BENIGN,nonnegative,Down/Up Ratio,5,2,0.4
+v3_A,BENIGN,nonnegative,Flow Bytes/s,5,4,0.8
+v3_A,BENIGN,nonnegative,Flow Duration,5,5,1.0
+v3_A,BENIGN,nonnegative,Flow IAT Max,5,4,0.8
+v3_A,BENIGN,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,BENIGN,nonnegative,Flow IAT Std,5,5,1.0
+v3_A,BENIGN,nonnegative,Fwd Header Length,5,1,0.2
+v3_A,BENIGN,nonnegative,Fwd IAT Max,5,2,0.4
+v3_A,BENIGN,nonnegative,Fwd IAT Mean,5,4,0.8
+v3_A,BENIGN,nonnegative,Fwd IAT Total,5,4,0.8
+v3_A,BENIGN,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,BENIGN,nonnegative,Fwd Packet Length Mean,5,2,0.4
+v3_A,BENIGN,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,BENIGN,nonnegative,Packet Length Mean,5,4,0.8
+v3_A,BENIGN,nonnegative,Packet Length Std,5,5,1.0
+v3_A,BENIGN,nonnegative,Subflow Bwd Bytes,5,5,1.0
+v3_A,BENIGN,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,BENIGN,nonnegative,Subflow Fwd Bytes,5,3,0.6
+v3_A,BENIGN,nonnegative,Subflow Fwd Packets,5,5,1.0
+v3_A,BENIGN,nonnegative,Total Fwd Packets,5,5,1.0
+v3_A,BENIGN,nonnegative,Total Length of Bwd Packets,5,5,1.0
+v3_A,BENIGN,nonnegative,Total Length of Fwd Packets,5,2,0.4
+v3_A,BENIGN,nonnegative,act_data_pkt_fwd,5,5,1.0
+v3_A,BENIGN,nonnegative,min_seg_size_forward,5,4,0.8
+v3_A,BENIGN,nonnegative_unresolved_sentinel,Flow IAT Min,5,3,0.6
+v3_A,BENIGN,integer,Bwd Header Length,5,5,1.0
+v3_A,BENIGN,integer,Bwd IAT Max,5,5,1.0
+v3_A,BENIGN,integer,Bwd IAT Min,5,5,1.0
+v3_A,BENIGN,integer,Bwd IAT Total,5,5,1.0
+v3_A,BENIGN,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,BENIGN,integer,Destination Port,5,5,1.0
+v3_A,BENIGN,integer,Down/Up Ratio,5,5,1.0
+v3_A,BENIGN,integer,Flow Duration,5,5,1.0
+v3_A,BENIGN,integer,Fwd Header Length,5,5,1.0
+v3_A,BENIGN,integer,Fwd IAT Max,5,5,1.0
+v3_A,BENIGN,integer,Fwd IAT Min,5,5,1.0
+v3_A,BENIGN,integer,Fwd IAT Total,5,5,1.0
+v3_A,BENIGN,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,BENIGN,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,BENIGN,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,BENIGN,integer,Max Packet Length,5,5,1.0
+v3_A,BENIGN,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,BENIGN,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,BENIGN,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,BENIGN,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,BENIGN,integer,Total Backward Packets,5,5,1.0
+v3_A,BENIGN,integer,Total Fwd Packets,5,5,1.0
+v3_A,BENIGN,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,BENIGN,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,BENIGN,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,BENIGN,integer,min_seg_size_forward,5,5,1.0
+v3_A,BENIGN,bounds,Destination Port,5,1,0.2
+v3_A,BENIGN,bounds_with_sentinel,Init_Win_bytes_forward,5,5,1.0
+v3_A,BENIGN,bounds_with_sentinel,Init_Win_bytes_backward,5,5,1.0
+v3_A,BENIGN,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,BENIGN,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,BENIGN,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0.8
+v3_A,BENIGN,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,0.8
+v3_A,BENIGN,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0.6
+v3_A,BENIGN,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,BENIGN,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,5,1.0
+v3_A,BENIGN,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,3,0.6
+v3_A,BENIGN,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,BENIGN,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,5,1.0
+v3_A,BENIGN,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,BENIGN,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,BENIGN,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,BENIGN,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,Bot,nonnegative,Average Packet Size,5,5,1.0
+v3_A,Bot,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,Bot,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,Bot,nonnegative,Bwd IAT Std,5,1,0.2
+v3_A,Bot,nonnegative,Bwd Packet Length Max,5,5,1.0
+v3_A,Bot,nonnegative,Bwd Packet Length Mean,5,1,0.2
+v3_A,Bot,nonnegative,Destination Port,5,2,0.4
+v3_A,Bot,nonnegative,Flow Bytes/s,5,4,0.8
+v3_A,Bot,nonnegative,Flow Duration,5,5,1.0
+v3_A,Bot,nonnegative,Flow IAT Max,5,4,0.8
+v3_A,Bot,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,Bot,nonnegative,Flow IAT Std,5,3,0.6
+v3_A,Bot,nonnegative,Fwd Header Length,5,2,0.4
+v3_A,Bot,nonnegative,Fwd IAT Max,5,3,0.6
+v3_A,Bot,nonnegative,Fwd IAT Mean,5,3,0.6
+v3_A,Bot,nonnegative,Fwd IAT Total,5,1,0.2
+v3_A,Bot,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,Bot,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,Bot,nonnegative,Packet Length Mean,5,5,1.0
+v3_A,Bot,nonnegative,Packet Length Std,5,5,1.0
+v3_A,Bot,nonnegative,Packet Length Variance,5,4,0.8
+v3_A,Bot,nonnegative,Subflow Bwd Bytes,5,5,1.0
+v3_A,Bot,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,Bot,nonnegative,Subflow Fwd Packets,5,5,1.0
+v3_A,Bot,nonnegative,Total Fwd Packets,5,1,0.2
+v3_A,Bot,nonnegative,Total Length of Bwd Packets,5,2,0.4
+v3_A,Bot,nonnegative,Total Length of Fwd Packets,5,4,0.8
+v3_A,Bot,nonnegative,act_data_pkt_fwd,5,5,1.0
+v3_A,Bot,nonnegative,min_seg_size_forward,5,4,0.8
+v3_A,Bot,nonnegative_unresolved_sentinel,Flow IAT Min,5,4,0.8
+v3_A,Bot,integer,Bwd Header Length,5,5,1.0
+v3_A,Bot,integer,Bwd IAT Max,5,5,1.0
+v3_A,Bot,integer,Bwd IAT Min,5,5,1.0
+v3_A,Bot,integer,Bwd IAT Total,5,5,1.0
+v3_A,Bot,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,Bot,integer,Destination Port,5,5,1.0
+v3_A,Bot,integer,Down/Up Ratio,5,5,1.0
+v3_A,Bot,integer,Flow Duration,5,5,1.0
+v3_A,Bot,integer,Fwd Header Length,5,5,1.0
+v3_A,Bot,integer,Fwd IAT Max,5,5,1.0
+v3_A,Bot,integer,Fwd IAT Min,5,5,1.0
+v3_A,Bot,integer,Fwd IAT Total,5,5,1.0
+v3_A,Bot,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,Bot,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,Bot,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,Bot,integer,Max Packet Length,5,5,1.0
+v3_A,Bot,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,Bot,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,Bot,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,Bot,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,Bot,integer,Total Backward Packets,5,5,1.0
+v3_A,Bot,integer,Total Fwd Packets,5,5,1.0
+v3_A,Bot,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,Bot,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,Bot,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,Bot,integer,min_seg_size_forward,5,5,1.0
+v3_A,Bot,bounds,Destination Port,5,2,0.4
+v3_A,Bot,bounds_with_sentinel,Init_Win_bytes_forward,5,5,1.0
+v3_A,Bot,bounds_with_sentinel,Init_Win_bytes_backward,5,3,0.6
+v3_A,Bot,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,Bot,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,Bot,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,1.0
+v3_A,Bot,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,0.8
+v3_A,Bot,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v3_A,Bot,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,Bot,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,3,0.6
+v3_A,Bot,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,1,0.2
+v3_A,Bot,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,1,0.2
+v3_A,Bot,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,Bot,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,Bot,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,Bot,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,DDoS,nonnegative,Average Packet Size,5,5,1.0
+v3_A,DDoS,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,DDoS,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,DDoS,nonnegative,Bwd IAT Std,5,3,0.6
+v3_A,DDoS,nonnegative,Bwd Packet Length Max,5,5,1.0
+v3_A,DDoS,nonnegative,Bwd Packet Length Mean,5,2,0.4
+v3_A,DDoS,nonnegative,Down/Up Ratio,5,2,0.4
+v3_A,DDoS,nonnegative,Flow Bytes/s,5,5,1.0
+v3_A,DDoS,nonnegative,Flow Duration,5,5,1.0
+v3_A,DDoS,nonnegative,Flow IAT Max,5,4,0.8
+v3_A,DDoS,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,DDoS,nonnegative,Flow IAT Std,5,5,1.0
+v3_A,DDoS,nonnegative,Fwd Header Length,5,2,0.4
+v3_A,DDoS,nonnegative,Fwd IAT Max,5,1,0.2
+v3_A,DDoS,nonnegative,Fwd IAT Mean,5,4,0.8
+v3_A,DDoS,nonnegative,Fwd IAT Total,5,4,0.8
+v3_A,DDoS,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,DDoS,nonnegative,Fwd Packet Length Mean,5,3,0.6
+v3_A,DDoS,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,DDoS,nonnegative,Packet Length Mean,5,5,1.0
+v3_A,DDoS,nonnegative,Packet Length Std,5,5,1.0
+v3_A,DDoS,nonnegative,Packet Length Variance,5,3,0.6
+v3_A,DDoS,nonnegative,Subflow Bwd Bytes,5,5,1.0
+v3_A,DDoS,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,DDoS,nonnegative,Subflow Fwd Bytes,5,3,0.6
+v3_A,DDoS,nonnegative,Subflow Fwd Packets,5,3,0.6
+v3_A,DDoS,nonnegative,Total Fwd Packets,5,5,1.0
+v3_A,DDoS,nonnegative,Total Length of Bwd Packets,5,2,0.4
+v3_A,DDoS,nonnegative,Total Length of Fwd Packets,5,4,0.8
+v3_A,DDoS,nonnegative,act_data_pkt_fwd,5,4,0.8
+v3_A,DDoS,nonnegative,min_seg_size_forward,5,1,0.2
+v3_A,DDoS,nonnegative_unresolved_sentinel,Flow IAT Min,5,4,0.8
+v3_A,DDoS,integer,Bwd Header Length,5,5,1.0
+v3_A,DDoS,integer,Bwd IAT Max,5,5,1.0
+v3_A,DDoS,integer,Bwd IAT Min,5,5,1.0
+v3_A,DDoS,integer,Bwd IAT Total,5,5,1.0
+v3_A,DDoS,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,DDoS,integer,Destination Port,5,5,1.0
+v3_A,DDoS,integer,Down/Up Ratio,5,5,1.0
+v3_A,DDoS,integer,Flow Duration,5,5,1.0
+v3_A,DDoS,integer,Fwd Header Length,5,5,1.0
+v3_A,DDoS,integer,Fwd IAT Max,5,5,1.0
+v3_A,DDoS,integer,Fwd IAT Min,5,5,1.0
+v3_A,DDoS,integer,Fwd IAT Total,5,5,1.0
+v3_A,DDoS,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,DDoS,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,DDoS,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,DDoS,integer,Max Packet Length,5,5,1.0
+v3_A,DDoS,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,DDoS,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,DDoS,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,DDoS,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,DDoS,integer,Total Backward Packets,5,5,1.0
+v3_A,DDoS,integer,Total Fwd Packets,5,5,1.0
+v3_A,DDoS,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,DDoS,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,DDoS,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,DDoS,integer,min_seg_size_forward,5,5,1.0
+v3_A,DDoS,bounds_with_sentinel,Init_Win_bytes_forward,5,4,0.8
+v3_A,DDoS,bounds_with_sentinel,Init_Win_bytes_backward,5,5,1.0
+v3_A,DDoS,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,DDoS,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,DDoS,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,1.0
+v3_A,DDoS,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1.0
+v3_A,DDoS,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,0.8
+v3_A,DDoS,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,DDoS,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,5,1.0
+v3_A,DDoS,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,DDoS,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,1,0.2
+v3_A,DDoS,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,1,0.2
+v3_A,DDoS,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,DDoS,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,DDoS,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,DDoS,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Average Packet Size,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Bwd IAT Std,5,2,0.4
+v3_A,DoS GoldenEye,nonnegative,Bwd Packet Length Max,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,Bwd Packet Length Mean,5,3,0.6
+v3_A,DoS GoldenEye,nonnegative,Down/Up Ratio,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,Flow Bytes/s,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,Flow Duration,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,Flow IAT Max,5,3,0.6
+v3_A,DoS GoldenEye,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Flow IAT Std,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Fwd Header Length,5,1,0.2
+v3_A,DoS GoldenEye,nonnegative,Fwd IAT Max,5,1,0.2
+v3_A,DoS GoldenEye,nonnegative,Fwd IAT Mean,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Fwd IAT Total,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Fwd Packet Length Max,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,Fwd Packet Length Mean,5,2,0.4
+v3_A,DoS GoldenEye,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Packet Length Mean,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Packet Length Std,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Packet Length Variance,5,2,0.4
+v3_A,DoS GoldenEye,nonnegative,Subflow Bwd Bytes,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,Subflow Fwd Bytes,5,2,0.4
+v3_A,DoS GoldenEye,nonnegative,Subflow Fwd Packets,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,Total Fwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,nonnegative,Total Length of Bwd Packets,5,3,0.6
+v3_A,DoS GoldenEye,nonnegative,Total Length of Fwd Packets,5,1,0.2
+v3_A,DoS GoldenEye,nonnegative,act_data_pkt_fwd,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative,min_seg_size_forward,5,4,0.8
+v3_A,DoS GoldenEye,nonnegative_unresolved_sentinel,Flow IAT Min,5,3,0.6
+v3_A,DoS GoldenEye,integer,Bwd Header Length,5,5,1.0
+v3_A,DoS GoldenEye,integer,Bwd IAT Max,5,5,1.0
+v3_A,DoS GoldenEye,integer,Bwd IAT Min,5,5,1.0
+v3_A,DoS GoldenEye,integer,Bwd IAT Total,5,5,1.0
+v3_A,DoS GoldenEye,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,DoS GoldenEye,integer,Destination Port,5,5,1.0
+v3_A,DoS GoldenEye,integer,Down/Up Ratio,5,5,1.0
+v3_A,DoS GoldenEye,integer,Flow Duration,5,5,1.0
+v3_A,DoS GoldenEye,integer,Fwd Header Length,5,5,1.0
+v3_A,DoS GoldenEye,integer,Fwd IAT Max,5,5,1.0
+v3_A,DoS GoldenEye,integer,Fwd IAT Min,5,5,1.0
+v3_A,DoS GoldenEye,integer,Fwd IAT Total,5,5,1.0
+v3_A,DoS GoldenEye,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,DoS GoldenEye,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,DoS GoldenEye,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,DoS GoldenEye,integer,Max Packet Length,5,5,1.0
+v3_A,DoS GoldenEye,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,DoS GoldenEye,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,DoS GoldenEye,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,integer,Total Backward Packets,5,5,1.0
+v3_A,DoS GoldenEye,integer,Total Fwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,DoS GoldenEye,integer,min_seg_size_forward,5,5,1.0
+v3_A,DoS GoldenEye,bounds_with_sentinel,Init_Win_bytes_forward,5,4,0.8
+v3_A,DoS GoldenEye,bounds_with_sentinel,Init_Win_bytes_backward,5,3,0.6
+v3_A,DoS GoldenEye,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,4,0.8
+v3_A,DoS GoldenEye,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,DoS GoldenEye,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,1.0
+v3_A,DoS GoldenEye,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1.0
+v3_A,DoS GoldenEye,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,2,0.4
+v3_A,DoS GoldenEye,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,DoS GoldenEye,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,4,0.8
+v3_A,DoS GoldenEye,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,3,0.6
+v3_A,DoS GoldenEye,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,4,0.8
+v3_A,DoS GoldenEye,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,DoS GoldenEye,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,DoS GoldenEye,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Average Packet Size,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Bwd IAT Max,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Bwd IAT Std,5,2,0.4
+v3_A,DoS Hulk,nonnegative,Bwd Packet Length Max,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Destination Port,5,1,0.2
+v3_A,DoS Hulk,nonnegative,Flow Bytes/s,5,4,0.8
+v3_A,DoS Hulk,nonnegative,Flow Duration,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Flow IAT Max,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Flow IAT Std,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Fwd Header Length,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Fwd IAT Max,5,1,0.2
+v3_A,DoS Hulk,nonnegative,Fwd IAT Mean,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Fwd IAT Total,5,4,0.8
+v3_A,DoS Hulk,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Fwd Packet Length Mean,5,3,0.6
+v3_A,DoS Hulk,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Packet Length Mean,5,3,0.6
+v3_A,DoS Hulk,nonnegative,Packet Length Std,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Packet Length Variance,5,1,0.2
+v3_A,DoS Hulk,nonnegative,Subflow Bwd Bytes,5,3,0.6
+v3_A,DoS Hulk,nonnegative,Subflow Bwd Packets,5,5,1.0
+v3_A,DoS Hulk,nonnegative,Subflow Fwd Packets,5,4,0.8
+v3_A,DoS Hulk,nonnegative,Total Fwd Packets,5,2,0.4
+v3_A,DoS Hulk,nonnegative,Total Length of Bwd Packets,5,3,0.6
+v3_A,DoS Hulk,nonnegative,act_data_pkt_fwd,5,5,1.0
+v3_A,DoS Hulk,nonnegative,min_seg_size_forward,5,2,0.4
+v3_A,DoS Hulk,nonnegative_unresolved_sentinel,Flow IAT Min,5,1,0.2
+v3_A,DoS Hulk,integer,Bwd Header Length,5,5,1.0
+v3_A,DoS Hulk,integer,Bwd IAT Max,5,5,1.0
+v3_A,DoS Hulk,integer,Bwd IAT Min,5,5,1.0
+v3_A,DoS Hulk,integer,Bwd IAT Total,5,5,1.0
+v3_A,DoS Hulk,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,DoS Hulk,integer,Destination Port,5,5,1.0
+v3_A,DoS Hulk,integer,Down/Up Ratio,5,5,1.0
+v3_A,DoS Hulk,integer,Flow Duration,5,5,1.0
+v3_A,DoS Hulk,integer,Fwd Header Length,5,5,1.0
+v3_A,DoS Hulk,integer,Fwd IAT Max,5,5,1.0
+v3_A,DoS Hulk,integer,Fwd IAT Min,5,5,1.0
+v3_A,DoS Hulk,integer,Fwd IAT Total,5,5,1.0
+v3_A,DoS Hulk,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,DoS Hulk,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,DoS Hulk,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,DoS Hulk,integer,Max Packet Length,5,5,1.0
+v3_A,DoS Hulk,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,DoS Hulk,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,DoS Hulk,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,DoS Hulk,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,DoS Hulk,integer,Total Backward Packets,5,5,1.0
+v3_A,DoS Hulk,integer,Total Fwd Packets,5,5,1.0
+v3_A,DoS Hulk,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,DoS Hulk,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,DoS Hulk,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,DoS Hulk,integer,min_seg_size_forward,5,5,1.0
+v3_A,DoS Hulk,bounds,Destination Port,5,1,0.2
+v3_A,DoS Hulk,bounds_with_sentinel,Init_Win_bytes_forward,5,5,1.0
+v3_A,DoS Hulk,bounds_with_sentinel,Init_Win_bytes_backward,5,1,0.2
+v3_A,DoS Hulk,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,DoS Hulk,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,DoS Hulk,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0.6
+v3_A,DoS Hulk,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1.0
+v3_A,DoS Hulk,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0.6
+v3_A,DoS Hulk,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,DoS Hulk,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,2,0.4
+v3_A,DoS Hulk,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,3,0.6
+v3_A,DoS Hulk,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,DoS Hulk,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,DoS Hulk,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,DoS Hulk,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,DoS Hulk,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,DoS Hulk,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Average Packet Size,5,4,0.8
+v3_A,DoS Slowhttptest,nonnegative,Bwd IAT Max,5,3,0.6
+v3_A,DoS Slowhttptest,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Bwd IAT Std,5,4,0.8
+v3_A,DoS Slowhttptest,nonnegative,Bwd Packet Length Max,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Down/Up Ratio,5,1,0.2
+v3_A,DoS Slowhttptest,nonnegative,Flow Bytes/s,5,4,0.8
+v3_A,DoS Slowhttptest,nonnegative,Flow Duration,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Flow IAT Max,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Flow IAT Std,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Fwd Header Length,5,2,0.4
+v3_A,DoS Slowhttptest,nonnegative,Fwd IAT Mean,5,3,0.6
+v3_A,DoS Slowhttptest,nonnegative,Fwd IAT Total,5,4,0.8
+v3_A,DoS Slowhttptest,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Packet Length Mean,5,4,0.8
+v3_A,DoS Slowhttptest,nonnegative,Packet Length Std,5,4,0.8
+v3_A,DoS Slowhttptest,nonnegative,Packet Length Variance,5,1,0.2
+v3_A,DoS Slowhttptest,nonnegative,Subflow Bwd Bytes,5,3,0.6
+v3_A,DoS Slowhttptest,nonnegative,Subflow Bwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative,Subflow Fwd Bytes,5,2,0.4
+v3_A,DoS Slowhttptest,nonnegative,Subflow Fwd Packets,5,3,0.6
+v3_A,DoS Slowhttptest,nonnegative,Total Fwd Packets,5,3,0.6
+v3_A,DoS Slowhttptest,nonnegative,Total Length of Bwd Packets,5,3,0.6
+v3_A,DoS Slowhttptest,nonnegative,Total Length of Fwd Packets,5,1,0.2
+v3_A,DoS Slowhttptest,nonnegative,act_data_pkt_fwd,5,4,0.8
+v3_A,DoS Slowhttptest,nonnegative,min_seg_size_forward,5,5,1.0
+v3_A,DoS Slowhttptest,nonnegative_unresolved_sentinel,Flow IAT Min,5,2,0.4
+v3_A,DoS Slowhttptest,integer,Bwd Header Length,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Bwd IAT Max,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Bwd IAT Min,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Bwd IAT Total,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Destination Port,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Down/Up Ratio,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Flow Duration,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Fwd Header Length,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Fwd IAT Max,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Fwd IAT Min,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Fwd IAT Total,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Max Packet Length,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Total Backward Packets,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Total Fwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,DoS Slowhttptest,integer,min_seg_size_forward,5,5,1.0
+v3_A,DoS Slowhttptest,bounds_with_sentinel,Init_Win_bytes_forward,5,5,1.0
+v3_A,DoS Slowhttptest,bounds_with_sentinel,Init_Win_bytes_backward,5,3,0.6
+v3_A,DoS Slowhttptest,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,DoS Slowhttptest,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,DoS Slowhttptest,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0.8
+v3_A,DoS Slowhttptest,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,3,0.6
+v3_A,DoS Slowhttptest,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,0.8
+v3_A,DoS Slowhttptest,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,DoS Slowhttptest,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,3,0.6
+v3_A,DoS Slowhttptest,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,DoS Slowhttptest,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,3,0.6
+v3_A,DoS Slowhttptest,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,DoS Slowhttptest,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,DoS Slowhttptest,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,DoS Slowhttptest,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Average Packet Size,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Bwd IAT Std,5,4,0.8
+v3_A,DoS slowloris,nonnegative,Bwd IAT Total,5,1,0.2
+v3_A,DoS slowloris,nonnegative,Bwd Packet Length Max,5,4,0.8
+v3_A,DoS slowloris,nonnegative,Down/Up Ratio,5,2,0.4
+v3_A,DoS slowloris,nonnegative,Flow Bytes/s,5,4,0.8
+v3_A,DoS slowloris,nonnegative,Flow Duration,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Flow IAT Max,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Flow IAT Std,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Fwd Header Length,5,3,0.6
+v3_A,DoS slowloris,nonnegative,Fwd IAT Max,5,2,0.4
+v3_A,DoS slowloris,nonnegative,Fwd IAT Mean,5,4,0.8
+v3_A,DoS slowloris,nonnegative,Fwd IAT Total,5,4,0.8
+v3_A,DoS slowloris,nonnegative,Fwd Packet Length Max,5,3,0.6
+v3_A,DoS slowloris,nonnegative,Fwd Packet Length Mean,5,3,0.6
+v3_A,DoS slowloris,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Packet Length Mean,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Packet Length Std,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Subflow Bwd Bytes,5,3,0.6
+v3_A,DoS slowloris,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,DoS slowloris,nonnegative,Subflow Fwd Bytes,5,1,0.2
+v3_A,DoS slowloris,nonnegative,Subflow Fwd Packets,5,5,1.0
+v3_A,DoS slowloris,nonnegative,Total Backward Packets,5,1,0.2
+v3_A,DoS slowloris,nonnegative,Total Fwd Packets,5,4,0.8
+v3_A,DoS slowloris,nonnegative,Total Length of Bwd Packets,5,3,0.6
+v3_A,DoS slowloris,nonnegative,Total Length of Fwd Packets,5,1,0.2
+v3_A,DoS slowloris,nonnegative,act_data_pkt_fwd,5,3,0.6
+v3_A,DoS slowloris,nonnegative,min_seg_size_forward,5,2,0.4
+v3_A,DoS slowloris,nonnegative_unresolved_sentinel,Flow IAT Min,5,3,0.6
+v3_A,DoS slowloris,integer,Bwd Header Length,5,5,1.0
+v3_A,DoS slowloris,integer,Bwd IAT Max,5,5,1.0
+v3_A,DoS slowloris,integer,Bwd IAT Min,5,5,1.0
+v3_A,DoS slowloris,integer,Bwd IAT Total,5,5,1.0
+v3_A,DoS slowloris,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,DoS slowloris,integer,Destination Port,5,5,1.0
+v3_A,DoS slowloris,integer,Down/Up Ratio,5,5,1.0
+v3_A,DoS slowloris,integer,Flow Duration,5,5,1.0
+v3_A,DoS slowloris,integer,Fwd Header Length,5,5,1.0
+v3_A,DoS slowloris,integer,Fwd IAT Max,5,5,1.0
+v3_A,DoS slowloris,integer,Fwd IAT Min,5,5,1.0
+v3_A,DoS slowloris,integer,Fwd IAT Total,5,5,1.0
+v3_A,DoS slowloris,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,DoS slowloris,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,DoS slowloris,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,DoS slowloris,integer,Max Packet Length,5,5,1.0
+v3_A,DoS slowloris,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,DoS slowloris,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,DoS slowloris,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,DoS slowloris,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,DoS slowloris,integer,Total Backward Packets,5,5,1.0
+v3_A,DoS slowloris,integer,Total Fwd Packets,5,5,1.0
+v3_A,DoS slowloris,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,DoS slowloris,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,DoS slowloris,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,DoS slowloris,integer,min_seg_size_forward,5,5,1.0
+v3_A,DoS slowloris,bounds_with_sentinel,Init_Win_bytes_forward,5,5,1.0
+v3_A,DoS slowloris,bounds_with_sentinel,Init_Win_bytes_backward,5,3,0.6
+v3_A,DoS slowloris,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,DoS slowloris,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,DoS slowloris,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,1.0
+v3_A,DoS slowloris,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,0.8
+v3_A,DoS slowloris,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v3_A,DoS slowloris,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,DoS slowloris,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,5,1.0
+v3_A,DoS slowloris,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,4,0.8
+v3_A,DoS slowloris,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,4,0.8
+v3_A,DoS slowloris,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,4,0.8
+v3_A,DoS slowloris,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,DoS slowloris,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,DoS slowloris,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,DoS slowloris,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Average Packet Size,5,3,0.6
+v3_A,FTP-Patator,nonnegative,Bwd IAT Max,5,1,0.2
+v3_A,FTP-Patator,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Bwd IAT Std,5,3,0.6
+v3_A,FTP-Patator,nonnegative,Bwd Packet Length Max,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Bwd Packet Length Mean,5,2,0.4
+v3_A,FTP-Patator,nonnegative,Down/Up Ratio,5,1,0.2
+v3_A,FTP-Patator,nonnegative,Flow Bytes/s,5,4,0.8
+v3_A,FTP-Patator,nonnegative,Flow Duration,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Flow IAT Max,5,4,0.8
+v3_A,FTP-Patator,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Flow IAT Std,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Fwd Header Length,5,1,0.2
+v3_A,FTP-Patator,nonnegative,Fwd IAT Max,5,1,0.2
+v3_A,FTP-Patator,nonnegative,Fwd IAT Mean,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Fwd IAT Total,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Fwd Packet Length Mean,5,2,0.4
+v3_A,FTP-Patator,nonnegative,Fwd Packets/s,5,4,0.8
+v3_A,FTP-Patator,nonnegative,Packet Length Mean,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Packet Length Std,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Subflow Bwd Bytes,5,4,0.8
+v3_A,FTP-Patator,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,FTP-Patator,nonnegative,Subflow Fwd Bytes,5,1,0.2
+v3_A,FTP-Patator,nonnegative,Subflow Fwd Packets,5,5,1.0
+v3_A,FTP-Patator,nonnegative,Total Fwd Packets,5,1,0.2
+v3_A,FTP-Patator,nonnegative,Total Length of Bwd Packets,5,2,0.4
+v3_A,FTP-Patator,nonnegative,Total Length of Fwd Packets,5,2,0.4
+v3_A,FTP-Patator,nonnegative,act_data_pkt_fwd,5,5,1.0
+v3_A,FTP-Patator,nonnegative,min_seg_size_forward,5,4,0.8
+v3_A,FTP-Patator,nonnegative_unresolved_sentinel,Flow IAT Min,5,3,0.6
+v3_A,FTP-Patator,integer,Bwd Header Length,5,5,1.0
+v3_A,FTP-Patator,integer,Bwd IAT Max,5,5,1.0
+v3_A,FTP-Patator,integer,Bwd IAT Min,5,5,1.0
+v3_A,FTP-Patator,integer,Bwd IAT Total,5,5,1.0
+v3_A,FTP-Patator,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,FTP-Patator,integer,Destination Port,5,5,1.0
+v3_A,FTP-Patator,integer,Down/Up Ratio,5,5,1.0
+v3_A,FTP-Patator,integer,Flow Duration,5,5,1.0
+v3_A,FTP-Patator,integer,Fwd Header Length,5,5,1.0
+v3_A,FTP-Patator,integer,Fwd IAT Max,5,5,1.0
+v3_A,FTP-Patator,integer,Fwd IAT Min,5,5,1.0
+v3_A,FTP-Patator,integer,Fwd IAT Total,5,5,1.0
+v3_A,FTP-Patator,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,FTP-Patator,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,FTP-Patator,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,FTP-Patator,integer,Max Packet Length,5,5,1.0
+v3_A,FTP-Patator,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,FTP-Patator,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,FTP-Patator,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,FTP-Patator,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,FTP-Patator,integer,Total Backward Packets,5,5,1.0
+v3_A,FTP-Patator,integer,Total Fwd Packets,5,5,1.0
+v3_A,FTP-Patator,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,FTP-Patator,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,FTP-Patator,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,FTP-Patator,integer,min_seg_size_forward,5,5,1.0
+v3_A,FTP-Patator,bounds_with_sentinel,Init_Win_bytes_forward,5,5,1.0
+v3_A,FTP-Patator,bounds_with_sentinel,Init_Win_bytes_backward,5,3,0.6
+v3_A,FTP-Patator,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,FTP-Patator,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,FTP-Patator,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,1.0
+v3_A,FTP-Patator,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1.0
+v3_A,FTP-Patator,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0.6
+v3_A,FTP-Patator,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,FTP-Patator,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,2,0.4
+v3_A,FTP-Patator,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,FTP-Patator,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,FTP-Patator,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,5,1.0
+v3_A,FTP-Patator,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,FTP-Patator,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,FTP-Patator,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,FTP-Patator,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,PortScan,nonnegative,Average Packet Size,5,5,1.0
+v3_A,PortScan,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,PortScan,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,PortScan,nonnegative,Bwd IAT Std,5,5,1.0
+v3_A,PortScan,nonnegative,Bwd IAT Total,5,1,0.2
+v3_A,PortScan,nonnegative,Bwd Packet Length Max,5,5,1.0
+v3_A,PortScan,nonnegative,Bwd Packet Length Mean,5,2,0.4
+v3_A,PortScan,nonnegative,Down/Up Ratio,5,1,0.2
+v3_A,PortScan,nonnegative,Flow Bytes/s,5,2,0.4
+v3_A,PortScan,nonnegative,Flow Duration,5,5,1.0
+v3_A,PortScan,nonnegative,Flow IAT Max,5,4,0.8
+v3_A,PortScan,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,PortScan,nonnegative,Flow IAT Std,5,3,0.6
+v3_A,PortScan,nonnegative,Fwd Header Length,5,1,0.2
+v3_A,PortScan,nonnegative,Fwd IAT Mean,5,5,1.0
+v3_A,PortScan,nonnegative,Fwd IAT Total,5,3,0.6
+v3_A,PortScan,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,PortScan,nonnegative,Fwd Packet Length Mean,5,1,0.2
+v3_A,PortScan,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,PortScan,nonnegative,Packet Length Mean,5,5,1.0
+v3_A,PortScan,nonnegative,Packet Length Std,5,5,1.0
+v3_A,PortScan,nonnegative,Packet Length Variance,5,3,0.6
+v3_A,PortScan,nonnegative,Subflow Bwd Bytes,5,5,1.0
+v3_A,PortScan,nonnegative,Subflow Bwd Packets,5,5,1.0
+v3_A,PortScan,nonnegative,Subflow Fwd Bytes,5,2,0.4
+v3_A,PortScan,nonnegative,Subflow Fwd Packets,5,5,1.0
+v3_A,PortScan,nonnegative,Total Fwd Packets,5,3,0.6
+v3_A,PortScan,nonnegative,Total Length of Bwd Packets,5,5,1.0
+v3_A,PortScan,nonnegative,Total Length of Fwd Packets,5,4,0.8
+v3_A,PortScan,nonnegative,act_data_pkt_fwd,5,5,1.0
+v3_A,PortScan,nonnegative,min_seg_size_forward,5,3,0.6
+v3_A,PortScan,integer,Bwd Header Length,5,5,1.0
+v3_A,PortScan,integer,Bwd IAT Max,5,5,1.0
+v3_A,PortScan,integer,Bwd IAT Min,5,5,1.0
+v3_A,PortScan,integer,Bwd IAT Total,5,5,1.0
+v3_A,PortScan,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,PortScan,integer,Destination Port,5,5,1.0
+v3_A,PortScan,integer,Down/Up Ratio,5,5,1.0
+v3_A,PortScan,integer,Flow Duration,5,5,1.0
+v3_A,PortScan,integer,Fwd Header Length,5,5,1.0
+v3_A,PortScan,integer,Fwd IAT Max,5,5,1.0
+v3_A,PortScan,integer,Fwd IAT Min,5,5,1.0
+v3_A,PortScan,integer,Fwd IAT Total,5,5,1.0
+v3_A,PortScan,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,PortScan,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,PortScan,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,PortScan,integer,Max Packet Length,5,5,1.0
+v3_A,PortScan,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,PortScan,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,PortScan,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,PortScan,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,PortScan,integer,Total Backward Packets,5,5,1.0
+v3_A,PortScan,integer,Total Fwd Packets,5,5,1.0
+v3_A,PortScan,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,PortScan,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,PortScan,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,PortScan,integer,min_seg_size_forward,5,5,1.0
+v3_A,PortScan,bounds_with_sentinel,Init_Win_bytes_forward,5,5,1.0
+v3_A,PortScan,bounds_with_sentinel,Init_Win_bytes_backward,5,1,0.2
+v3_A,PortScan,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,PortScan,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,PortScan,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,1.0
+v3_A,PortScan,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1.0
+v3_A,PortScan,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0.6
+v3_A,PortScan,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,PortScan,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,3,0.6
+v3_A,PortScan,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,1,0.2
+v3_A,PortScan,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,1,0.2
+v3_A,PortScan,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,1,0.2
+v3_A,PortScan,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,PortScan,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,PortScan,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,PortScan,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Average Packet Size,5,4,0.8
+v3_A,SSH-Patator,nonnegative,Bwd IAT Max,5,1,0.2
+v3_A,SSH-Patator,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Bwd IAT Std,5,2,0.4
+v3_A,SSH-Patator,nonnegative,Bwd IAT Total,5,3,0.6
+v3_A,SSH-Patator,nonnegative,Bwd Packet Length Max,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Bwd Packet Length Mean,5,3,0.6
+v3_A,SSH-Patator,nonnegative,Down/Up Ratio,5,2,0.4
+v3_A,SSH-Patator,nonnegative,Flow Bytes/s,5,3,0.6
+v3_A,SSH-Patator,nonnegative,Flow Duration,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Flow IAT Max,5,4,0.8
+v3_A,SSH-Patator,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Flow IAT Std,5,4,0.8
+v3_A,SSH-Patator,nonnegative,Fwd IAT Mean,5,4,0.8
+v3_A,SSH-Patator,nonnegative,Fwd IAT Total,5,3,0.6
+v3_A,SSH-Patator,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Fwd Packet Length Mean,5,3,0.6
+v3_A,SSH-Patator,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Packet Length Mean,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Packet Length Std,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Packet Length Variance,5,3,0.6
+v3_A,SSH-Patator,nonnegative,Subflow Bwd Bytes,5,4,0.8
+v3_A,SSH-Patator,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,SSH-Patator,nonnegative,Subflow Fwd Bytes,5,4,0.8
+v3_A,SSH-Patator,nonnegative,Subflow Fwd Packets,5,4,0.8
+v3_A,SSH-Patator,nonnegative,Total Fwd Packets,5,5,1.0
+v3_A,SSH-Patator,nonnegative,Total Length of Bwd Packets,5,3,0.6
+v3_A,SSH-Patator,nonnegative,Total Length of Fwd Packets,5,4,0.8
+v3_A,SSH-Patator,nonnegative,act_data_pkt_fwd,5,3,0.6
+v3_A,SSH-Patator,nonnegative,min_seg_size_forward,5,3,0.6
+v3_A,SSH-Patator,nonnegative_unresolved_sentinel,Flow IAT Min,5,4,0.8
+v3_A,SSH-Patator,integer,Bwd Header Length,5,5,1.0
+v3_A,SSH-Patator,integer,Bwd IAT Max,5,5,1.0
+v3_A,SSH-Patator,integer,Bwd IAT Min,5,5,1.0
+v3_A,SSH-Patator,integer,Bwd IAT Total,5,5,1.0
+v3_A,SSH-Patator,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,SSH-Patator,integer,Destination Port,5,5,1.0
+v3_A,SSH-Patator,integer,Down/Up Ratio,5,5,1.0
+v3_A,SSH-Patator,integer,Flow Duration,5,5,1.0
+v3_A,SSH-Patator,integer,Fwd Header Length,5,5,1.0
+v3_A,SSH-Patator,integer,Fwd IAT Max,5,5,1.0
+v3_A,SSH-Patator,integer,Fwd IAT Min,5,5,1.0
+v3_A,SSH-Patator,integer,Fwd IAT Total,5,5,1.0
+v3_A,SSH-Patator,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,SSH-Patator,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,SSH-Patator,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,SSH-Patator,integer,Max Packet Length,5,5,1.0
+v3_A,SSH-Patator,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,SSH-Patator,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,SSH-Patator,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,SSH-Patator,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,SSH-Patator,integer,Total Backward Packets,5,5,1.0
+v3_A,SSH-Patator,integer,Total Fwd Packets,5,5,1.0
+v3_A,SSH-Patator,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,SSH-Patator,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,SSH-Patator,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,SSH-Patator,integer,min_seg_size_forward,5,5,1.0
+v3_A,SSH-Patator,bounds_with_sentinel,Init_Win_bytes_forward,5,5,1.0
+v3_A,SSH-Patator,bounds_with_sentinel,Init_Win_bytes_backward,5,1,0.2
+v3_A,SSH-Patator,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,SSH-Patator,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,SSH-Patator,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,1.0
+v3_A,SSH-Patator,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,0.8
+v3_A,SSH-Patator,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0.6
+v3_A,SSH-Patator,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,SSH-Patator,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,5,1.0
+v3_A,SSH-Patator,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,SSH-Patator,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,SSH-Patator,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,SSH-Patator,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,SSH-Patator,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,SSH-Patator,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,SSH-Patator,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Average Packet Size,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Bwd IAT Max,5,2,0.4
+v3_A,Web Attack � Brute Force,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Bwd IAT Std,5,3,0.6
+v3_A,Web Attack � Brute Force,nonnegative,Bwd IAT Total,5,2,0.4
+v3_A,Web Attack � Brute Force,nonnegative,Bwd Packet Length Max,5,2,0.4
+v3_A,Web Attack � Brute Force,nonnegative,Destination Port,5,2,0.4
+v3_A,Web Attack � Brute Force,nonnegative,Down/Up Ratio,5,3,0.6
+v3_A,Web Attack � Brute Force,nonnegative,Flow Bytes/s,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Flow Duration,5,4,0.8
+v3_A,Web Attack � Brute Force,nonnegative,Flow IAT Max,5,2,0.4
+v3_A,Web Attack � Brute Force,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Flow IAT Std,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Fwd Header Length,5,3,0.6
+v3_A,Web Attack � Brute Force,nonnegative,Fwd IAT Max,5,1,0.2
+v3_A,Web Attack � Brute Force,nonnegative,Fwd IAT Mean,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Fwd IAT Total,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Fwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Packet Length Mean,5,4,0.8
+v3_A,Web Attack � Brute Force,nonnegative,Packet Length Std,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,Packet Length Variance,5,3,0.6
+v3_A,Web Attack � Brute Force,nonnegative,Subflow Bwd Bytes,5,4,0.8
+v3_A,Web Attack � Brute Force,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,Web Attack � Brute Force,nonnegative,Subflow Fwd Bytes,5,1,0.2
+v3_A,Web Attack � Brute Force,nonnegative,Subflow Fwd Packets,5,3,0.6
+v3_A,Web Attack � Brute Force,nonnegative,Total Backward Packets,5,1,0.2
+v3_A,Web Attack � Brute Force,nonnegative,Total Length of Bwd Packets,5,2,0.4
+v3_A,Web Attack � Brute Force,nonnegative,Total Length of Fwd Packets,5,2,0.4
+v3_A,Web Attack � Brute Force,nonnegative,act_data_pkt_fwd,5,5,1.0
+v3_A,Web Attack � Brute Force,nonnegative,min_seg_size_forward,5,4,0.8
+v3_A,Web Attack � Brute Force,nonnegative_unresolved_sentinel,Flow IAT Min,5,2,0.4
+v3_A,Web Attack � Brute Force,integer,Bwd Header Length,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Bwd IAT Max,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Bwd IAT Min,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Bwd IAT Total,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Destination Port,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Down/Up Ratio,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Flow Duration,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Fwd Header Length,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Fwd IAT Max,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Fwd IAT Min,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Fwd IAT Total,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Max Packet Length,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Total Backward Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Total Fwd Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,Web Attack � Brute Force,integer,min_seg_size_forward,5,5,1.0
+v3_A,Web Attack � Brute Force,bounds,Destination Port,5,2,0.4
+v3_A,Web Attack � Brute Force,bounds_with_sentinel,Init_Win_bytes_forward,5,2,0.4
+v3_A,Web Attack � Brute Force,bounds_with_sentinel,Init_Win_bytes_backward,5,3,0.6
+v3_A,Web Attack � Brute Force,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � Brute Force,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � Brute Force,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0.8
+v3_A,Web Attack � Brute Force,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1.0
+v3_A,Web Attack � Brute Force,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v3_A,Web Attack � Brute Force,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,Web Attack � Brute Force,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,3,0.6
+v3_A,Web Attack � Brute Force,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,3,0.6
+v3_A,Web Attack � Brute Force,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,3,0.6
+v3_A,Web Attack � Brute Force,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,1,0.2
+v3_A,Web Attack � Brute Force,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,Web Attack � Brute Force,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Average Packet Size,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Bwd Header Length,5,1,0.2
+v3_A,Web Attack � XSS,nonnegative,Bwd IAT Max,5,2,0.4
+v3_A,Web Attack � XSS,nonnegative,Bwd IAT Mean,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Bwd IAT Min,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Bwd IAT Std,5,1,0.2
+v3_A,Web Attack � XSS,nonnegative,Bwd Packet Length Max,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Down/Up Ratio,5,1,0.2
+v3_A,Web Attack � XSS,nonnegative,Flow Bytes/s,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Flow Duration,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Flow IAT Max,5,3,0.6
+v3_A,Web Attack � XSS,nonnegative,Flow IAT Mean,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Flow IAT Std,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Fwd Header Length,5,3,0.6
+v3_A,Web Attack � XSS,nonnegative,Fwd IAT Max,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Fwd IAT Mean,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Fwd IAT Total,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Fwd Packet Length Max,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Fwd Packets/s,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Packet Length Mean,5,2,0.4
+v3_A,Web Attack � XSS,nonnegative,Packet Length Std,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Subflow Bwd Bytes,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Subflow Bwd Packets,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Subflow Fwd Bytes,5,3,0.6
+v3_A,Web Attack � XSS,nonnegative,Subflow Fwd Packets,5,4,0.8
+v3_A,Web Attack � XSS,nonnegative,Total Fwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,Total Length of Bwd Packets,5,1,0.2
+v3_A,Web Attack � XSS,nonnegative,Total Length of Fwd Packets,5,1,0.2
+v3_A,Web Attack � XSS,nonnegative,act_data_pkt_fwd,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative,min_seg_size_forward,5,5,1.0
+v3_A,Web Attack � XSS,nonnegative_unresolved_sentinel,Flow IAT Min,5,4,0.8
+v3_A,Web Attack � XSS,integer,Bwd Header Length,5,5,1.0
+v3_A,Web Attack � XSS,integer,Bwd IAT Max,5,5,1.0
+v3_A,Web Attack � XSS,integer,Bwd IAT Min,5,5,1.0
+v3_A,Web Attack � XSS,integer,Bwd IAT Total,5,5,1.0
+v3_A,Web Attack � XSS,integer,Bwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � XSS,integer,Destination Port,5,5,1.0
+v3_A,Web Attack � XSS,integer,Down/Up Ratio,5,5,1.0
+v3_A,Web Attack � XSS,integer,Flow Duration,5,5,1.0
+v3_A,Web Attack � XSS,integer,Fwd Header Length,5,5,1.0
+v3_A,Web Attack � XSS,integer,Fwd IAT Max,5,5,1.0
+v3_A,Web Attack � XSS,integer,Fwd IAT Min,5,5,1.0
+v3_A,Web Attack � XSS,integer,Fwd IAT Total,5,5,1.0
+v3_A,Web Attack � XSS,integer,Fwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � XSS,integer,Init_Win_bytes_backward,5,5,1.0
+v3_A,Web Attack � XSS,integer,Init_Win_bytes_forward,5,5,1.0
+v3_A,Web Attack � XSS,integer,Max Packet Length,5,5,1.0
+v3_A,Web Attack � XSS,integer,Subflow Bwd Bytes,5,5,1.0
+v3_A,Web Attack � XSS,integer,Subflow Bwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,integer,Subflow Fwd Bytes,5,5,1.0
+v3_A,Web Attack � XSS,integer,Subflow Fwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,integer,Total Backward Packets,5,5,1.0
+v3_A,Web Attack � XSS,integer,Total Fwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,integer,Total Length of Bwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,integer,Total Length of Fwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,integer,act_data_pkt_fwd,5,5,1.0
+v3_A,Web Attack � XSS,integer,min_seg_size_forward,5,5,1.0
+v3_A,Web Attack � XSS,bounds_with_sentinel,Init_Win_bytes_forward,5,4,0.8
+v3_A,Web Attack � XSS,bounds_with_sentinel,Init_Win_bytes_backward,5,5,1.0
+v3_A,Web Attack � XSS,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � XSS,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v3_A,Web Attack � XSS,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,2,0.4
+v3_A,Web Attack � XSS,ordered_min_mean_max,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,0.8
+v3_A,Web Attack � XSS,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v3_A,Web Attack � XSS,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v3_A,Web Attack � XSS,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,audit_event_count_upper_bound,SYN Flag Count <= Total Fwd Packets + Total Backward Packets,5,4,0.8
+v3_A,Web Attack � XSS,audit_event_count_upper_bound,PSH Flag Count <= Total Fwd Packets + Total Backward Packets,5,2,0.4
+v3_A,Web Attack � XSS,audit_event_count_upper_bound,URG Flag Count <= Total Fwd Packets + Total Backward Packets,5,3,0.6
+v3_A,Web Attack � XSS,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v3_A,Web Attack � XSS,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v3_A,Web Attack � XSS,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,BENIGN,nonnegative,Bwd Header Length,5,5,1.0
+v4_A,BENIGN,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,BENIGN,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,BENIGN,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,BENIGN,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,BENIGN,nonnegative,Fwd IAT Min,5,5,1.0
+v4_A,BENIGN,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,BENIGN,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,BENIGN,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,BENIGN,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,BENIGN,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0.6
+v4_A,BENIGN,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,BENIGN,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,BENIGN,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,2,0.4
+v4_A,BENIGN,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,3,0.6
+v4_A,BENIGN,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,BENIGN,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,3,0.6
+v4_A,BENIGN,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,Bot,nonnegative,Bwd Header Length,5,3,0.6
+v4_A,Bot,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,Bot,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,Bot,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,Bot,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,Bot,nonnegative,Fwd IAT Min,5,5,1.0
+v4_A,Bot,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,Bot,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,Bot,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,Bot,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,Bot,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,2,0.4
+v4_A,Bot,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,Bot,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,Bot,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,1,0.2
+v4_A,Bot,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,2,0.4
+v4_A,Bot,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,Bot,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,DDoS,nonnegative,Bwd Header Length,5,5,1.0
+v4_A,DDoS,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,DDoS,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,DDoS,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,DDoS,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,DDoS,nonnegative,Fwd IAT Min,5,1,0.2
+v4_A,DDoS,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,DDoS,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,DDoS,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,DDoS,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,DDoS,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0.6
+v4_A,DDoS,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,DDoS,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,DDoS,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,1,0.2
+v4_A,DDoS,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,1,0.2
+v4_A,DDoS,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,DDoS,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,4,0.8
+v4_A,DDoS,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,4,0.8
+v4_A,DoS GoldenEye,nonnegative,Bwd Header Length,5,5,1.0
+v4_A,DoS GoldenEye,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,DoS GoldenEye,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,DoS GoldenEye,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,DoS GoldenEye,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,DoS GoldenEye,nonnegative,Fwd IAT Min,5,3,0.6
+v4_A,DoS GoldenEye,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,DoS GoldenEye,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,DoS GoldenEye,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,DoS GoldenEye,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,DoS GoldenEye,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,DoS GoldenEye,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,DoS GoldenEye,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,1,0.2
+v4_A,DoS GoldenEye,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,DoS GoldenEye,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,3,0.6
+v4_A,DoS GoldenEye,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,DoS Hulk,nonnegative,Bwd Header Length,5,5,1.0
+v4_A,DoS Hulk,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,DoS Hulk,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,DoS Hulk,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,DoS Hulk,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,DoS Hulk,nonnegative,Fwd IAT Min,5,2,0.4
+v4_A,DoS Hulk,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,DoS Hulk,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,DoS Hulk,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,DoS Hulk,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,DoS Hulk,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0.6
+v4_A,DoS Hulk,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,DoS Hulk,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,DoS Hulk,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,1,0.2
+v4_A,DoS Hulk,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,3,0.6
+v4_A,DoS Hulk,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,DoS Hulk,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,2,0.4
+v4_A,DoS Hulk,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,4,0.8
+v4_A,DoS Slowhttptest,nonnegative,Bwd Header Length,5,5,1.0
+v4_A,DoS Slowhttptest,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,DoS Slowhttptest,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,DoS Slowhttptest,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,DoS Slowhttptest,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,DoS Slowhttptest,nonnegative,Fwd IAT Min,5,1,0.2
+v4_A,DoS Slowhttptest,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,DoS Slowhttptest,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,DoS Slowhttptest,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,DoS Slowhttptest,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,4,0.8
+v4_A,DoS Slowhttptest,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0.8
+v4_A,DoS Slowhttptest,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,DoS Slowhttptest,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,DoS Slowhttptest,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,1,0.2
+v4_A,DoS Slowhttptest,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,1,0.2
+v4_A,DoS Slowhttptest,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,DoS Slowhttptest,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v4_A,DoS Slowhttptest,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,DoS slowloris,nonnegative,Bwd Header Length,5,4,0.8
+v4_A,DoS slowloris,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,DoS slowloris,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,DoS slowloris,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,DoS slowloris,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,DoS slowloris,nonnegative,Fwd IAT Min,5,3,0.6
+v4_A,DoS slowloris,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,DoS slowloris,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,DoS slowloris,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,4,0.8
+v4_A,DoS slowloris,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,DoS slowloris,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0.8
+v4_A,DoS slowloris,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,DoS slowloris,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,DoS slowloris,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,3,0.6
+v4_A,DoS slowloris,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,DoS slowloris,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,4,0.8
+v4_A,DoS slowloris,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,FTP-Patator,nonnegative,Bwd Header Length,5,4,0.8
+v4_A,FTP-Patator,nonnegative,Flow Bytes/s,5,4,0.8
+v4_A,FTP-Patator,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,FTP-Patator,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,FTP-Patator,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,FTP-Patator,nonnegative,Fwd IAT Min,5,4,0.8
+v4_A,FTP-Patator,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,FTP-Patator,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,FTP-Patator,bounds_with_sentinel,Init_Win_bytes_forward,5,1,0.2
+v4_A,FTP-Patator,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,FTP-Patator,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,FTP-Patator,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,2,0.4
+v4_A,FTP-Patator,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,FTP-Patator,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,FTP-Patator,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,1,0.2
+v4_A,FTP-Patator,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,FTP-Patator,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,1,0.2
+v4_A,FTP-Patator,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,PortScan,nonnegative,Bwd Header Length,5,5,1.0
+v4_A,PortScan,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,PortScan,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,PortScan,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,PortScan,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,PortScan,nonnegative,Fwd IAT Min,5,3,0.6
+v4_A,PortScan,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,PortScan,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,PortScan,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,PortScan,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,PortScan,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,1,0.2
+v4_A,PortScan,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,PortScan,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,PortScan,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,2,0.4
+v4_A,PortScan,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,3,0.6
+v4_A,PortScan,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,PortScan,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,2,0.4
+v4_A,PortScan,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,SSH-Patator,nonnegative,Bwd Header Length,5,5,1.0
+v4_A,SSH-Patator,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,SSH-Patator,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,SSH-Patator,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,SSH-Patator,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,SSH-Patator,nonnegative,Fwd IAT Min,5,2,0.4
+v4_A,SSH-Patator,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,SSH-Patator,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,SSH-Patator,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,SSH-Patator,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,SSH-Patator,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0.8
+v4_A,SSH-Patator,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,SSH-Patator,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,SSH-Patator,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,2,0.4
+v4_A,SSH-Patator,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,2,0.4
+v4_A,SSH-Patator,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,SSH-Patator,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,3,0.6
+v4_A,SSH-Patator,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,Web Attack � Brute Force,nonnegative,Bwd Header Length,5,4,0.8
+v4_A,Web Attack � Brute Force,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,Web Attack � Brute Force,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,Web Attack � Brute Force,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,Web Attack � Brute Force,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,Web Attack � Brute Force,nonnegative,Fwd IAT Min,5,3,0.6
+v4_A,Web Attack � Brute Force,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,Web Attack � Brute Force,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,Web Attack � Brute Force,bounds_with_sentinel,Init_Win_bytes_forward,5,1,0.2
+v4_A,Web Attack � Brute Force,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,Web Attack � Brute Force,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,Web Attack � Brute Force,ordered_min_mean_max,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0.8
+v4_A,Web Attack � Brute Force,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,Web Attack � Brute Force,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,Web Attack � Brute Force,audit_event_count_upper_bound,Fwd PSH Flags <= Total Fwd Packets,5,2,0.4
+v4_A,Web Attack � Brute Force,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,2,0.4
+v4_A,Web Attack � Brute Force,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,Web Attack � Brute Force,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,3,0.6
+v4_A,Web Attack � Brute Force,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0
+v4_A,Web Attack � XSS,nonnegative,Bwd Header Length,5,5,1.0
+v4_A,Web Attack � XSS,nonnegative,Flow Bytes/s,5,5,1.0
+v4_A,Web Attack � XSS,nonnegative,Flow IAT Max,5,5,1.0
+v4_A,Web Attack � XSS,nonnegative,Flow IAT Mean,5,5,1.0
+v4_A,Web Attack � XSS,nonnegative,Flow Packets/s,5,5,1.0
+v4_A,Web Attack � XSS,nonnegative,Fwd IAT Min,5,5,1.0
+v4_A,Web Attack � XSS,nonnegative,min_seg_size_forward,5,5,1.0
+v4_A,Web Attack � XSS,nonnegative_unresolved_sentinel,Flow IAT Min,5,5,1.0
+v4_A,Web Attack � XSS,ordered_min_mean_max,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,5,1.0
+v4_A,Web Attack � XSS,ordered_min_mean_max,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,1.0
+v4_A,Web Attack � XSS,ordered_min_mean_max,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,1.0
+v4_A,Web Attack � XSS,ordered_min_mean_max,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1.0
+v4_A,Web Attack � XSS,empirical_relation_monitor,Subflow Fwd Packets == Total Fwd Packets,5,2,0.4
+v4_A,Web Attack � XSS,empirical_relation_monitor,Subflow Bwd Packets == Total Backward Packets,5,5,1.0
+v4_A,Web Attack � XSS,empirical_relation_monitor,Subflow Fwd Bytes == Total Length of Fwd Packets,5,5,1.0
+v4_A,Web Attack � XSS,empirical_relation_monitor,Subflow Bwd Bytes == Total Length of Bwd Packets,5,5,1.0

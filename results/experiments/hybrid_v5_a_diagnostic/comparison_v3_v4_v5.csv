@@ -1,0 +1,4 @@
+version,rows,invalid_rows,invalid_rate,nonfinite,integer,nonnegative,ordered_min_mean_max,bounds,sentinel_unresolved_rows,audit_event_count_upper_bounds,empirical_relation_monitors,binary_violations,internal_exact_duplicate_rows
+A_v3,60,60,1.0,0,1560,1391,329,96,0,133,240,0,0
+A_v4,60,60,1.0,0,0,451,268,2,0,12,177,0,0
+A_v5,60,60,1.0,0,0,537,60,1,0,0,223,0,0

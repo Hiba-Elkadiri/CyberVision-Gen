@@ -1,0 +1,10 @@
+﻿check,observed,expected,passed
+A0 checkpoint SHA-256,4a10e992f7003bb829426bfd64f3ef6a09add3cbc98fcd45f626428e67851dd0,4a10e992f7003bb829426bfd64f3ef6a09add3cbc98fcd45f626428e67851dd0,True
+B checkpoint SHA-256,a7254c175c1f9bd8c5816236eafe9e9587dd82bcb8a5994fcbbdf63b2cad15a1,No independent reference,calculated
+Same 64 selected features,A0=64; B=64,ordered lists equal,True
+Same classes / conditioning order,A0=12; B=12,ordered lists equal,True
+Train/scaler protocol,"A0 train-only seed=42; B train_path=data/processed/train.csv, seed=42",shared train.csv and preprocessing_parameters.json; cap 5000,True
+Per-class generation count,A0={100}; B={100},100 for each of 12 classes,True
+B generation checkpoint / seed,models\model_b_conditional_wgan_gp.pt; seed=1234,final B checkpoint; 1234,True
+Final checkpoint + seed reproduce stored B standardized samples,max_abs_diff=1.17e-7; within float32/CSV serialization tolerance,"allclose(rtol=1e-6, atol=1e-7)",True
+Test access metadata,A0=metadata absent; B=False,false for B,True

@@ -1,0 +1,31 @@
+﻿dataset,class,sentinel_count
+train_prepared,BENIGN,2177
+train_prepared,DDoS,9
+train_prepared,DoS GoldenEye,3
+train_prepared,DoS Hulk,115
+train_prepared,FTP-Patator,2
+train_prepared,SSH-Patator,2
+A0,BENIGN,0
+A0,Bot,0
+A0,DDoS,0
+A0,DoS GoldenEye,0
+A0,DoS Hulk,0
+A0,DoS Slowhttptest,0
+A0,DoS slowloris,0
+A0,FTP-Patator,0
+A0,PortScan,0
+A0,SSH-Patator,0
+A0,Web Attack � Brute Force,0
+A0,Web Attack � XSS,0
+B,BENIGN,0
+B,Bot,0
+B,DDoS,0
+B,DoS GoldenEye,0
+B,DoS Hulk,0
+B,DoS Slowhttptest,0
+B,DoS slowloris,0
+B,FTP-Patator,0
+B,PortScan,0
+B,SSH-Patator,0
+B,Web Attack � Brute Force,0
+B,Web Attack � XSS,0

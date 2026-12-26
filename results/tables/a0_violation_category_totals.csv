@@ -1,0 +1,8 @@
+category,invalid_rows_across_classes_nonexclusive,rules_violated_class_pairs
+bounds,1078,30
+cross_feature_coherence,9316,108
+integrality,34656,380
+min_mean_max,4969,89
+monitoring_only,0,0
+negative,28090,689
+nonfinite,0,0

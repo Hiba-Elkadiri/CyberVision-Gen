@@ -1,0 +1,145 @@
+model,class,feature,rows,binary_violations
+A,BENIGN,SYN Flag Count,5,0
+A,Bot,SYN Flag Count,5,0
+A,DDoS,SYN Flag Count,5,0
+A,DoS GoldenEye,SYN Flag Count,5,0
+A,DoS Hulk,SYN Flag Count,5,0
+A,DoS Slowhttptest,SYN Flag Count,5,0
+A,DoS slowloris,SYN Flag Count,5,0
+A,FTP-Patator,SYN Flag Count,5,0
+A,PortScan,SYN Flag Count,5,0
+A,SSH-Patator,SYN Flag Count,5,0
+A,Web Attack � Brute Force,SYN Flag Count,5,0
+A,Web Attack � XSS,SYN Flag Count,5,0
+A,BENIGN,Fwd PSH Flags,5,0
+A,Bot,Fwd PSH Flags,5,0
+A,DDoS,Fwd PSH Flags,5,0
+A,DoS GoldenEye,Fwd PSH Flags,5,0
+A,DoS Hulk,Fwd PSH Flags,5,0
+A,DoS Slowhttptest,Fwd PSH Flags,5,0
+A,DoS slowloris,Fwd PSH Flags,5,0
+A,FTP-Patator,Fwd PSH Flags,5,0
+A,PortScan,Fwd PSH Flags,5,0
+A,SSH-Patator,Fwd PSH Flags,5,0
+A,Web Attack � Brute Force,Fwd PSH Flags,5,0
+A,Web Attack � XSS,Fwd PSH Flags,5,0
+A,BENIGN,PSH Flag Count,5,0
+A,Bot,PSH Flag Count,5,0
+A,DDoS,PSH Flag Count,5,0
+A,DoS GoldenEye,PSH Flag Count,5,0
+A,DoS Hulk,PSH Flag Count,5,0
+A,DoS Slowhttptest,PSH Flag Count,5,0
+A,DoS slowloris,PSH Flag Count,5,0
+A,FTP-Patator,PSH Flag Count,5,0
+A,PortScan,PSH Flag Count,5,0
+A,SSH-Patator,PSH Flag Count,5,0
+A,Web Attack � Brute Force,PSH Flag Count,5,0
+A,Web Attack � XSS,PSH Flag Count,5,0
+A,BENIGN,URG Flag Count,5,0
+A,Bot,URG Flag Count,5,0
+A,DDoS,URG Flag Count,5,0
+A,DoS GoldenEye,URG Flag Count,5,0
+A,DoS Hulk,URG Flag Count,5,0
+A,DoS Slowhttptest,URG Flag Count,5,0
+A,DoS slowloris,URG Flag Count,5,0
+A,FTP-Patator,URG Flag Count,5,0
+A,PortScan,URG Flag Count,5,0
+A,SSH-Patator,URG Flag Count,5,0
+A,Web Attack � Brute Force,URG Flag Count,5,0
+A,Web Attack � XSS,URG Flag Count,5,0
+B,BENIGN,SYN Flag Count,5,0
+B,Bot,SYN Flag Count,5,0
+B,DDoS,SYN Flag Count,5,0
+B,DoS GoldenEye,SYN Flag Count,5,0
+B,DoS Hulk,SYN Flag Count,5,0
+B,DoS Slowhttptest,SYN Flag Count,5,0
+B,DoS slowloris,SYN Flag Count,5,0
+B,FTP-Patator,SYN Flag Count,5,0
+B,PortScan,SYN Flag Count,5,0
+B,SSH-Patator,SYN Flag Count,5,0
+B,Web Attack � Brute Force,SYN Flag Count,5,0
+B,Web Attack � XSS,SYN Flag Count,5,0
+B,BENIGN,Fwd PSH Flags,5,0
+B,Bot,Fwd PSH Flags,5,0
+B,DDoS,Fwd PSH Flags,5,0
+B,DoS GoldenEye,Fwd PSH Flags,5,0
+B,DoS Hulk,Fwd PSH Flags,5,0
+B,DoS Slowhttptest,Fwd PSH Flags,5,0
+B,DoS slowloris,Fwd PSH Flags,5,0
+B,FTP-Patator,Fwd PSH Flags,5,0
+B,PortScan,Fwd PSH Flags,5,0
+B,SSH-Patator,Fwd PSH Flags,5,0
+B,Web Attack � Brute Force,Fwd PSH Flags,5,0
+B,Web Attack � XSS,Fwd PSH Flags,5,0
+B,BENIGN,PSH Flag Count,5,0
+B,Bot,PSH Flag Count,5,0
+B,DDoS,PSH Flag Count,5,0
+B,DoS GoldenEye,PSH Flag Count,5,0
+B,DoS Hulk,PSH Flag Count,5,0
+B,DoS Slowhttptest,PSH Flag Count,5,0
+B,DoS slowloris,PSH Flag Count,5,0
+B,FTP-Patator,PSH Flag Count,5,0
+B,PortScan,PSH Flag Count,5,0
+B,SSH-Patator,PSH Flag Count,5,0
+B,Web Attack � Brute Force,PSH Flag Count,5,0
+B,Web Attack � XSS,PSH Flag Count,5,0
+B,BENIGN,URG Flag Count,5,0
+B,Bot,URG Flag Count,5,0
+B,DDoS,URG Flag Count,5,0
+B,DoS GoldenEye,URG Flag Count,5,0
+B,DoS Hulk,URG Flag Count,5,0
+B,DoS Slowhttptest,URG Flag Count,5,0
+B,DoS slowloris,URG Flag Count,5,0
+B,FTP-Patator,URG Flag Count,5,0
+B,PortScan,URG Flag Count,5,0
+B,SSH-Patator,URG Flag Count,5,0
+B,Web Attack � Brute Force,URG Flag Count,5,0
+B,Web Attack � XSS,URG Flag Count,5,0
+C,BENIGN,SYN Flag Count,5,0
+C,Bot,SYN Flag Count,5,0
+C,DDoS,SYN Flag Count,5,0
+C,DoS GoldenEye,SYN Flag Count,5,0
+C,DoS Hulk,SYN Flag Count,5,0
+C,DoS Slowhttptest,SYN Flag Count,5,0
+C,DoS slowloris,SYN Flag Count,5,0
+C,FTP-Patator,SYN Flag Count,5,0
+C,PortScan,SYN Flag Count,5,0
+C,SSH-Patator,SYN Flag Count,5,0
+C,Web Attack � Brute Force,SYN Flag Count,5,0
+C,Web Attack � XSS,SYN Flag Count,5,0
+C,BENIGN,Fwd PSH Flags,5,0
+C,Bot,Fwd PSH Flags,5,0
+C,DDoS,Fwd PSH Flags,5,0
+C,DoS GoldenEye,Fwd PSH Flags,5,0
+C,DoS Hulk,Fwd PSH Flags,5,0
+C,DoS Slowhttptest,Fwd PSH Flags,5,0
+C,DoS slowloris,Fwd PSH Flags,5,0
+C,FTP-Patator,Fwd PSH Flags,5,0
+C,PortScan,Fwd PSH Flags,5,0
+C,SSH-Patator,Fwd PSH Flags,5,0
+C,Web Attack � Brute Force,Fwd PSH Flags,5,0
+C,Web Attack � XSS,Fwd PSH Flags,5,0
+C,BENIGN,PSH Flag Count,5,0
+C,Bot,PSH Flag Count,5,0
+C,DDoS,PSH Flag Count,5,0
+C,DoS GoldenEye,PSH Flag Count,5,0
+C,DoS Hulk,PSH Flag Count,5,0
+C,DoS Slowhttptest,PSH Flag Count,5,0
+C,DoS slowloris,PSH Flag Count,5,0
+C,FTP-Patator,PSH Flag Count,5,0
+C,PortScan,PSH Flag Count,5,0
+C,SSH-Patator,PSH Flag Count,5,0
+C,Web Attack � Brute Force,PSH Flag Count,5,0
+C,Web Attack � XSS,PSH Flag Count,5,0
+C,BENIGN,URG Flag Count,5,0
+C,Bot,URG Flag Count,5,0
+C,DDoS,URG Flag Count,5,0
+C,DoS GoldenEye,URG Flag Count,5,0
+C,DoS Hulk,URG Flag Count,5,0
+C,DoS Slowhttptest,URG Flag Count,5,0
+C,DoS slowloris,URG Flag Count,5,0
+C,FTP-Patator,URG Flag Count,5,0
+C,PortScan,URG Flag Count,5,0
+C,SSH-Patator,URG Flag Count,5,0
+C,Web Attack � Brute Force,URG Flag Count,5,0
+C,Web Attack � XSS,URG Flag Count,5,0

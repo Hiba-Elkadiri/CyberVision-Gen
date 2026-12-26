@@ -1,0 +1,67 @@
+{
+  "models": [
+    {
+      "model": "A",
+      "rows": 60,
+      "invalid_rows": 60,
+      "invalid_rate": 1.0,
+      "nonfinite_values": 0,
+      "strict_binary_violations": 0,
+      "train_fit_negative_features_with_rule_conflict": [
+        "Flow Duration",
+        "Flow IAT Max",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Fwd Header Length",
+        "Flow Bytes/s",
+        "Bwd Header Length",
+        "Fwd IAT Min",
+        "min_seg_size_forward"
+      ]
+    },
+    {
+      "model": "B",
+      "rows": 60,
+      "invalid_rows": 60,
+      "invalid_rate": 1.0,
+      "nonfinite_values": 0,
+      "strict_binary_violations": 0,
+      "train_fit_negative_features_with_rule_conflict": [
+        "Flow Duration",
+        "Flow IAT Max",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Fwd Header Length",
+        "Flow Bytes/s",
+        "Bwd Header Length",
+        "Fwd IAT Min",
+        "min_seg_size_forward"
+      ]
+    },
+    {
+      "model": "C",
+      "rows": 60,
+      "invalid_rows": 60,
+      "invalid_rate": 1.0,
+      "nonfinite_values": 0,
+      "strict_binary_violations": 0,
+      "train_fit_negative_features_with_rule_conflict": [
+        "Flow Duration",
+        "Flow IAT Max",
+        "Flow Packets/s",
+        "Flow IAT Mean",
+        "Fwd Header Length",
+        "Flow Bytes/s",
+        "Bwd Header Length",
+        "Fwd IAT Min",
+        "min_seg_size_forward"
+      ]
+    }
+  ],
+  "train_only_sources": [
+    "already generated v3 native samples",
+    "existing train_fit descriptive tables"
+  ],
+  "train_monitor_used_for_fit": false,
+  "test_csv_read": false
+}

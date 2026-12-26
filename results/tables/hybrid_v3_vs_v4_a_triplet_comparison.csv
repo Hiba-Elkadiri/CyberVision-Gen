@@ -1,0 +1,17 @@
+version,triplet,lower_violations,upper_violations,all_order_violations,equal_min_mean,equal_mean_max,equal_all
+v3,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,19,52,59,0,0,0
+v3,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,16,53,60,0,0,0
+v3,Min Packet Length <= Packet Length Mean <= Max Packet Length,52,0,52,0,0,0
+v3,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,51,7,53,0,0,0
+v3,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,44,2,45,0,0,0
+v3,Active Min <= Active Mean <= Active Max,52,15,58,0,0,0
+v3,Idle Min <= Idle Mean <= Idle Max,1,60,60,0,0,0
+v3,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,60,19,60,0,0,0
+v4,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,53,53,59,0,0,0
+v4,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,32,48,59,0,0,0
+v4,Min Packet Length <= Packet Length Mean <= Max Packet Length,0,30,30,0,0,0
+v4,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,0,0,0,3,0,0
+v4,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,0,60,60,0,0,0
+v4,Active Min <= Active Mean <= Active Max,60,0,60,0,0,0
+v4,Idle Min <= Idle Mean <= Idle Max,0,60,60,0,0,0
+v4,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,60,46,60,0,0,0

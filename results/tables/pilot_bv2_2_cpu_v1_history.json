@@ -1,0 +1,1659 @@
+[
+  {
+    "model":"Bv2_2",
+    "epoch":1,
+    "seed":81231,
+    "sample_counts":{
+      "BENIGN":256,
+      "DDoS":256,
+      "PortScan":256,
+      "Bot":256,
+      "Web Attack \ufffd Brute Force":256,
+      "Web Attack \ufffd XSS":256,
+      "FTP-Patator":256,
+      "SSH-Patator":256,
+      "DoS slowloris":256,
+      "DoS Hulk":256,
+      "DoS Slowhttptest":256,
+      "DoS GoldenEye":256
+    },
+    "class_sampling_probabilities":[
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333
+    ],
+    "elapsed_seconds":0.6975495815,
+    "critic_n":1.0,
+    "critic_total":9.1901771545,
+    "critic_wasserstein":-0.0294955747,
+    "gradient_penalty":0.921967268,
+    "generator_n":1.0,
+    "generator_adversarial":-0.0035753998,
+    "generator_total":0.037541032,
+    "generator_grad_l2":0.6268084694,
+    "penalty_nonnegative":0.0227360959,
+    "penalty_integer":0.1144156568,
+    "penalty_bounds":0.0009486246,
+    "penalty_min_mean_max":0.0299507285,
+    "penalty_event_count_upper_bounds":0.0,
+    "probe_families":{
+      "nonnegative":{
+        "loss":0.0132103976,
+        "ratio_output_to_adversarial":0.5909192055,
+        "ratio_generator_to_adversarial":0.543082755,
+        "cosine_output_to_adversarial":0.0544603753,
+        "cosine_generator_to_adversarial":0.1410688654,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "integer":{
+        "loss":0.09369476,
+        "ratio_output_to_adversarial":7.5572419163,
+        "ratio_generator_to_adversarial":4.1221318402,
+        "cosine_output_to_adversarial":0.0111173384,
+        "cosine_generator_to_adversarial":0.1227099502,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "bounds":{
+        "loss":0.0010732088,
+        "ratio_output_to_adversarial":0.5320769625,
+        "ratio_generator_to_adversarial":0.2285183069,
+        "cosine_output_to_adversarial":0.0001206601,
+        "cosine_generator_to_adversarial":0.0425957511,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "min_mean_max":{
+        "loss":0.017302844,
+        "ratio_output_to_adversarial":1.4328438807,
+        "ratio_generator_to_adversarial":1.0510718923,
+        "cosine_output_to_adversarial":0.0310565778,
+        "cosine_generator_to_adversarial":0.1721353588,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "event_count_upper_bounds":{
+        "loss":0.0,
+        "ratio_output_to_adversarial":0.0,
+        "ratio_generator_to_adversarial":0.0,
+        "cosine_output_to_adversarial":0.0,
+        "cosine_generator_to_adversarial":0.0,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      }
+    },
+    "gradient_alert_streak":0,
+    "monitor_rows":240,
+    "monitor_invalid_rows":240,
+    "monitor_invalid_rate":1.0,
+    "monitor_sentinel_count":0,
+    "monitor_hard_violations":[
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Active Max",
+        "violation_count":3
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Active Mean",
+        "violation_count":205
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Active Min",
+        "violation_count":8
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Average Packet Size",
+        "violation_count":1
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Header Length",
+        "violation_count":111
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Mean",
+        "violation_count":15
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Min",
+        "violation_count":221
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Std",
+        "violation_count":6
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Total",
+        "violation_count":29
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Max",
+        "violation_count":87
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Mean",
+        "violation_count":9
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Min",
+        "violation_count":18
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packets\/s",
+        "violation_count":227
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Destination Port",
+        "violation_count":39
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow Bytes\/s",
+        "violation_count":74
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow IAT Max",
+        "violation_count":87
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow IAT Mean",
+        "violation_count":114
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow Packets\/s",
+        "violation_count":7
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Header Length",
+        "violation_count":235
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Max",
+        "violation_count":100
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Mean",
+        "violation_count":52
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Min",
+        "violation_count":114
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Std",
+        "violation_count":4
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd PSH Flags",
+        "violation_count":69
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Max",
+        "violation_count":8
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Mean",
+        "violation_count":118
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Std",
+        "violation_count":108
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Max",
+        "violation_count":106
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Mean",
+        "violation_count":149
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Min",
+        "violation_count":73
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Std",
+        "violation_count":1
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Min Packet Length",
+        "violation_count":2
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Packet Length Std",
+        "violation_count":1
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Packet Length Variance",
+        "violation_count":2
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"SYN Flag Count",
+        "violation_count":8
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Bwd Bytes",
+        "violation_count":95
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Bwd Packets",
+        "violation_count":131
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Fwd Bytes",
+        "violation_count":6
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Fwd Packets",
+        "violation_count":106
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Backward Packets",
+        "violation_count":56
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Fwd Packets",
+        "violation_count":20
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Length of Bwd Packets",
+        "violation_count":15
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Length of Fwd Packets",
+        "violation_count":124
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"URG Flag Count",
+        "violation_count":174
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"min_seg_size_forward",
+        "violation_count":92
+      },
+      {
+        "rule_type":"nonnegative_unresolved_sentinel",
+        "variable_or_relation":"Flow IAT Min",
+        "violation_count":120
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Header Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Max",
+        "violation_count":236
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Min",
+        "violation_count":237
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Total",
+        "violation_count":233
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Packet Length Max",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Packet Length Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Destination Port",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Down\/Up Ratio",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Flow Duration",
+        "violation_count":224
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Header Length",
+        "violation_count":237
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Max",
+        "violation_count":237
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Min",
+        "violation_count":239
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Total",
+        "violation_count":221
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd PSH Flags",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Packet Length Max",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Packet Length Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Init_Win_bytes_backward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Init_Win_bytes_forward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Max Packet Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Min Packet Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"PSH Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"SYN Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Bwd Bytes",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Bwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Fwd Bytes",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Backward Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Length of Bwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Length of Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"URG Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"act_data_pkt_fwd",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"min_seg_size_forward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"bounds",
+        "variable_or_relation":"Destination Port",
+        "violation_count":39
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max",
+        "violation_count":216
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max",
+        "violation_count":145
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Min Packet Length <= Packet Length Mean <= Max Packet Length",
+        "violation_count":5
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max",
+        "violation_count":181
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max",
+        "violation_count":7
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Active Min <= Active Mean <= Active Max",
+        "violation_count":234
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Idle Min <= Idle Mean <= Idle Max",
+        "violation_count":218
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Flow IAT Min <= Flow IAT Mean <= Flow IAT Max",
+        "violation_count":165
+      }
+    ],
+    "monitor_counter_audits":[
+      {
+        "variable_or_relation":"Fwd PSH Flags <= Total Fwd Packets",
+        "violation_count":83
+      },
+      {
+        "variable_or_relation":"SYN Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":20
+      },
+      {
+        "variable_or_relation":"PSH Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":13
+      },
+      {
+        "variable_or_relation":"URG Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":179
+      }
+    ]
+  },
+  {
+    "model":"Bv2_2",
+    "epoch":2,
+    "seed":81231,
+    "sample_counts":{
+      "BENIGN":256,
+      "DDoS":256,
+      "PortScan":256,
+      "Bot":256,
+      "Web Attack \ufffd Brute Force":256,
+      "Web Attack \ufffd XSS":256,
+      "FTP-Patator":256,
+      "SSH-Patator":256,
+      "DoS slowloris":256,
+      "DoS Hulk":256,
+      "DoS Slowhttptest":256,
+      "DoS GoldenEye":256
+    },
+    "class_sampling_probabilities":[
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333
+    ],
+    "elapsed_seconds":1.3097698689,
+    "critic_n":1.0,
+    "critic_total":8.8618593216,
+    "critic_wasserstein":-0.0222777419,
+    "gradient_penalty":0.8884137154,
+    "generator_n":1.0,
+    "generator_adversarial":-0.0389933176,
+    "generator_total":-0.0147023403,
+    "generator_grad_l2":0.6773510314,
+    "penalty_nonnegative":0.0116919581,
+    "penalty_integer":0.0935664958,
+    "penalty_bounds":0.0002028086,
+    "penalty_min_mean_max":0.0151978054,
+    "penalty_event_count_upper_bounds":0.0,
+    "probe_families":{
+      "nonnegative":{
+        "loss":0.0097103944,
+        "ratio_output_to_adversarial":0.336612711,
+        "ratio_generator_to_adversarial":0.2689557258,
+        "cosine_output_to_adversarial":-0.0306134542,
+        "cosine_generator_to_adversarial":-0.0307494042,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "integer":{
+        "loss":0.0925333357,
+        "ratio_output_to_adversarial":5.0925589816,
+        "ratio_generator_to_adversarial":2.2427448014,
+        "cosine_output_to_adversarial":-0.0248415098,
+        "cosine_generator_to_adversarial":-0.0508441493,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "bounds":{
+        "loss":0.0000128498,
+        "ratio_output_to_adversarial":0.0265115366,
+        "ratio_generator_to_adversarial":0.0122427795,
+        "cosine_output_to_adversarial":0.0040653383,
+        "cosine_generator_to_adversarial":0.0362383982,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "min_mean_max":{
+        "loss":0.0127553068,
+        "ratio_output_to_adversarial":0.8232625009,
+        "ratio_generator_to_adversarial":0.500127825,
+        "cosine_output_to_adversarial":0.0063402666,
+        "cosine_generator_to_adversarial":0.1184411809,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "event_count_upper_bounds":{
+        "loss":0.0,
+        "ratio_output_to_adversarial":0.0,
+        "ratio_generator_to_adversarial":0.0,
+        "cosine_output_to_adversarial":0.0,
+        "cosine_generator_to_adversarial":0.0,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      }
+    },
+    "gradient_alert_streak":0,
+    "monitor_rows":240,
+    "monitor_invalid_rows":240,
+    "monitor_invalid_rate":1.0,
+    "monitor_sentinel_count":0,
+    "monitor_hard_violations":[
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Active Mean",
+        "violation_count":135
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Active Min",
+        "violation_count":42
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Header Length",
+        "violation_count":100
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Max",
+        "violation_count":3
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Mean",
+        "violation_count":8
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Min",
+        "violation_count":187
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Total",
+        "violation_count":45
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Max",
+        "violation_count":74
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Mean",
+        "violation_count":11
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Min",
+        "violation_count":53
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Std",
+        "violation_count":8
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packets\/s",
+        "violation_count":222
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Destination Port",
+        "violation_count":16
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow Bytes\/s",
+        "violation_count":35
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow IAT Max",
+        "violation_count":90
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow IAT Mean",
+        "violation_count":62
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow Packets\/s",
+        "violation_count":5
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Header Length",
+        "violation_count":214
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Max",
+        "violation_count":120
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Mean",
+        "violation_count":128
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Min",
+        "violation_count":93
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd PSH Flags",
+        "violation_count":101
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Max",
+        "violation_count":56
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Mean",
+        "violation_count":129
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Std",
+        "violation_count":125
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Max",
+        "violation_count":96
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Mean",
+        "violation_count":126
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Min",
+        "violation_count":120
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Min Packet Length",
+        "violation_count":8
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Packet Length Std",
+        "violation_count":8
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Packet Length Variance",
+        "violation_count":2
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"SYN Flag Count",
+        "violation_count":28
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Bwd Bytes",
+        "violation_count":125
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Bwd Packets",
+        "violation_count":116
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Fwd Bytes",
+        "violation_count":13
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Fwd Packets",
+        "violation_count":77
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Backward Packets",
+        "violation_count":113
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Fwd Packets",
+        "violation_count":13
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Length of Bwd Packets",
+        "violation_count":17
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Length of Fwd Packets",
+        "violation_count":87
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"URG Flag Count",
+        "violation_count":153
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"min_seg_size_forward",
+        "violation_count":35
+      },
+      {
+        "rule_type":"nonnegative_unresolved_sentinel",
+        "variable_or_relation":"Flow IAT Min",
+        "violation_count":120
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Header Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Max",
+        "violation_count":237
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Min",
+        "violation_count":239
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Total",
+        "violation_count":235
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Packet Length Max",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Packet Length Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Destination Port",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Down\/Up Ratio",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Flow Duration",
+        "violation_count":230
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Header Length",
+        "violation_count":237
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Max",
+        "violation_count":238
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Total",
+        "violation_count":224
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd PSH Flags",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Packet Length Max",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Packet Length Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Init_Win_bytes_backward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Init_Win_bytes_forward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Max Packet Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Min Packet Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"PSH Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"SYN Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Bwd Bytes",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Bwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Fwd Bytes",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Backward Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Length of Bwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Length of Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"URG Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"act_data_pkt_fwd",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"min_seg_size_forward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"bounds",
+        "variable_or_relation":"Destination Port",
+        "violation_count":16
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max",
+        "violation_count":225
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max",
+        "violation_count":130
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Min Packet Length <= Packet Length Mean <= Max Packet Length",
+        "violation_count":1
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max",
+        "violation_count":205
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max",
+        "violation_count":42
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Active Min <= Active Mean <= Active Max",
+        "violation_count":193
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Idle Min <= Idle Mean <= Idle Max",
+        "violation_count":205
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Flow IAT Min <= Flow IAT Mean <= Flow IAT Max",
+        "violation_count":141
+      }
+    ],
+    "monitor_counter_audits":[
+      {
+        "variable_or_relation":"Fwd PSH Flags <= Total Fwd Packets",
+        "violation_count":111
+      },
+      {
+        "variable_or_relation":"SYN Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":61
+      },
+      {
+        "variable_or_relation":"PSH Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":35
+      },
+      {
+        "variable_or_relation":"URG Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":162
+      }
+    ]
+  },
+  {
+    "model":"Bv2_2",
+    "epoch":3,
+    "seed":81231,
+    "sample_counts":{
+      "BENIGN":256,
+      "DDoS":256,
+      "PortScan":256,
+      "Bot":256,
+      "Web Attack \ufffd Brute Force":256,
+      "Web Attack \ufffd XSS":256,
+      "FTP-Patator":256,
+      "SSH-Patator":256,
+      "DoS slowloris":256,
+      "DoS Hulk":256,
+      "DoS Slowhttptest":256,
+      "DoS GoldenEye":256
+    },
+    "class_sampling_probabilities":[
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333,
+      0.0833333333
+    ],
+    "elapsed_seconds":2.05240345,
+    "critic_n":1.0,
+    "critic_total":8.423210144,
+    "critic_wasserstein":0.0295863971,
+    "gradient_penalty":0.839362359,
+    "generator_n":1.0,
+    "generator_adversarial":-0.1172463089,
+    "generator_total":-0.0974088633,
+    "generator_grad_l2":0.883605696,
+    "penalty_nonnegative":0.0091716456,
+    "penalty_integer":0.0853426706,
+    "penalty_bounds":0.0001128289,
+    "penalty_min_mean_max":0.0100935207,
+    "penalty_event_count_upper_bounds":0.0,
+    "probe_families":{
+      "nonnegative":{
+        "loss":0.0091384914,
+        "ratio_output_to_adversarial":0.2231881721,
+        "ratio_generator_to_adversarial":0.1849393003,
+        "cosine_output_to_adversarial":-0.186515409,
+        "cosine_generator_to_adversarial":-0.2794566607,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "integer":{
+        "loss":0.0702344417,
+        "ratio_output_to_adversarial":3.4430879661,
+        "ratio_generator_to_adversarial":1.5218310553,
+        "cosine_output_to_adversarial":0.0053605956,
+        "cosine_generator_to_adversarial":-0.0361675313,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "bounds":{
+        "loss":0.0000931126,
+        "ratio_output_to_adversarial":0.0541884936,
+        "ratio_generator_to_adversarial":0.0291426611,
+        "cosine_output_to_adversarial":0.0232432302,
+        "cosine_generator_to_adversarial":0.0389734771,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "min_mean_max":{
+        "loss":0.0080114177,
+        "ratio_output_to_adversarial":0.4188490433,
+        "ratio_generator_to_adversarial":0.2619747535,
+        "cosine_output_to_adversarial":-0.1750828264,
+        "cosine_generator_to_adversarial":-0.1795502222,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      },
+      "event_count_upper_bounds":{
+        "loss":0.0,
+        "ratio_output_to_adversarial":0.0,
+        "ratio_generator_to_adversarial":0.0,
+        "cosine_output_to_adversarial":0.0,
+        "cosine_generator_to_adversarial":0.0,
+        "finite":true,
+        "has_nan":false,
+        "has_inf":false
+      }
+    },
+    "gradient_alert_streak":0,
+    "monitor_rows":240,
+    "monitor_invalid_rows":240,
+    "monitor_invalid_rate":1.0,
+    "monitor_sentinel_count":0,
+    "monitor_hard_violations":[
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Active Max",
+        "violation_count":1
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Active Mean",
+        "violation_count":35
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Active Min",
+        "violation_count":58
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Header Length",
+        "violation_count":134
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Max",
+        "violation_count":26
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Mean",
+        "violation_count":48
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Min",
+        "violation_count":130
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd IAT Total",
+        "violation_count":51
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Max",
+        "violation_count":48
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Mean",
+        "violation_count":4
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Min",
+        "violation_count":95
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packet Length Std",
+        "violation_count":30
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Bwd Packets\/s",
+        "violation_count":224
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Destination Port",
+        "violation_count":9
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow Bytes\/s",
+        "violation_count":12
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow IAT Max",
+        "violation_count":112
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Flow IAT Mean",
+        "violation_count":23
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Header Length",
+        "violation_count":162
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Max",
+        "violation_count":132
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Mean",
+        "violation_count":183
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd IAT Min",
+        "violation_count":90
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd PSH Flags",
+        "violation_count":104
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Max",
+        "violation_count":151
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Mean",
+        "violation_count":160
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packet Length Std",
+        "violation_count":129
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Fwd Packets\/s",
+        "violation_count":2
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Max",
+        "violation_count":114
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Mean",
+        "violation_count":92
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Idle Min",
+        "violation_count":160
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Min Packet Length",
+        "violation_count":22
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Packet Length Std",
+        "violation_count":31
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"SYN Flag Count",
+        "violation_count":31
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Bwd Bytes",
+        "violation_count":164
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Bwd Packets",
+        "violation_count":97
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Fwd Bytes",
+        "violation_count":56
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Subflow Fwd Packets",
+        "violation_count":48
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Backward Packets",
+        "violation_count":177
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Fwd Packets",
+        "violation_count":10
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Length of Bwd Packets",
+        "violation_count":24
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"Total Length of Fwd Packets",
+        "violation_count":28
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"URG Flag Count",
+        "violation_count":113
+      },
+      {
+        "rule_type":"nonnegative",
+        "variable_or_relation":"min_seg_size_forward",
+        "violation_count":9
+      },
+      {
+        "rule_type":"nonnegative_unresolved_sentinel",
+        "variable_or_relation":"Flow IAT Min",
+        "violation_count":98
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Header Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Max",
+        "violation_count":237
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd IAT Total",
+        "violation_count":235
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Packet Length Max",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Bwd Packet Length Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Destination Port",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Down\/Up Ratio",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Flow Duration",
+        "violation_count":222
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Header Length",
+        "violation_count":237
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Max",
+        "violation_count":238
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd IAT Total",
+        "violation_count":226
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd PSH Flags",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Packet Length Max",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Fwd Packet Length Min",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Init_Win_bytes_backward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Init_Win_bytes_forward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Max Packet Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Min Packet Length",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"PSH Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"SYN Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Bwd Bytes",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Bwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Fwd Bytes",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Subflow Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Backward Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Length of Bwd Packets",
+        "violation_count":239
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"Total Length of Fwd Packets",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"URG Flag Count",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"act_data_pkt_fwd",
+        "violation_count":240
+      },
+      {
+        "rule_type":"integer",
+        "variable_or_relation":"min_seg_size_forward",
+        "violation_count":240
+      },
+      {
+        "rule_type":"bounds",
+        "variable_or_relation":"Destination Port",
+        "violation_count":9
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max",
+        "violation_count":240
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max",
+        "violation_count":105
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max",
+        "violation_count":208
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max",
+        "violation_count":113
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Active Min <= Active Mean <= Active Max",
+        "violation_count":93
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Idle Min <= Idle Mean <= Idle Max",
+        "violation_count":192
+      },
+      {
+        "rule_type":"ordered_min_mean_max",
+        "variable_or_relation":"Flow IAT Min <= Flow IAT Mean <= Flow IAT Max",
+        "violation_count":151
+      }
+    ],
+    "monitor_counter_audits":[
+      {
+        "variable_or_relation":"Fwd PSH Flags <= Total Fwd Packets",
+        "violation_count":108
+      },
+      {
+        "variable_or_relation":"SYN Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":93
+      },
+      {
+        "variable_or_relation":"PSH Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":69
+      },
+      {
+        "variable_or_relation":"URG Flag Count <= Total Fwd Packets + Total Backward Packets",
+        "violation_count":150
+      }
+    ]
+  }
+]

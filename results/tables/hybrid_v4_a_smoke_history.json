@@ -1,0 +1,414 @@
+{
+  "experiment_id": "hybrid_v4_a_cpu_smoke_20261219",
+  "checkpoint": "models\\experiments\\hybrid_v4_a_smoke\\a_hybrid_v4_a_smoke.pt",
+  "elapsed_seconds": 0.4763309955596924,
+  "available_ram_before_gib": 2.5807723999023438,
+  "available_ram_after_gib": 2.706897735595703,
+  "steps": 40,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack \ufffd Brute Force",
+    "Web Attack \ufffd XSS"
+  ],
+  "class_counts_train_fit": {
+    "BENIGN": 1320781,
+    "DDoS": 80650,
+    "PortScan": 57216,
+    "Bot": 1230,
+    "Web Attack \ufffd Brute Force": 926,
+    "Web Attack \ufffd XSS": 410,
+    "FTP-Patator": 3738,
+    "SSH-Patator": 2028,
+    "DoS slowloris": 3392,
+    "DoS Slowhttptest": 3293,
+    "DoS Hulk": 108895,
+    "DoS GoldenEye": 6480
+  },
+  "integer_features": [
+    "Bwd Header Length",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Destination Port",
+    "Down/Up Ratio",
+    "Flow Duration",
+    "Fwd Header Length",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Fwd IAT Total",
+    "Fwd PSH Flags",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Init_Win_bytes_backward",
+    "Init_Win_bytes_forward",
+    "Max Packet Length",
+    "Min Packet Length",
+    "PSH Flag Count",
+    "SYN Flag Count",
+    "Subflow Bwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Fwd Packets",
+    "Total Backward Packets",
+    "Total Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Total Length of Fwd Packets",
+    "URG Flag Count",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward"
+  ],
+  "nonnegative_projection_features": [
+    "Average Packet Size",
+    "Packet Length Mean",
+    "Fwd IAT Max",
+    "Subflow Fwd Bytes",
+    "Total Length of Fwd Packets",
+    "Fwd IAT Mean",
+    "Fwd Packet Length Max",
+    "Fwd Packets/s",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "Max Packet Length",
+    "Fwd IAT Total",
+    "Fwd Packet Length Mean",
+    "Flow IAT Std",
+    "Bwd Packets/s",
+    "Bwd Packet Length Mean",
+    "Fwd IAT Std",
+    "Total Length of Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Bwd Packet Length Max",
+    "Fwd Packet Length Std",
+    "Bwd IAT Max",
+    "Bwd IAT Mean",
+    "Bwd Packet Length Std",
+    "Bwd IAT Total",
+    "Destination Port",
+    "Total Backward Packets",
+    "Subflow Bwd Packets",
+    "Bwd IAT Std",
+    "Subflow Fwd Packets",
+    "Total Fwd Packets",
+    "act_data_pkt_fwd",
+    "Bwd IAT Min",
+    "Idle Max",
+    "Idle Mean",
+    "Idle Min",
+    "Active Max",
+    "Active Mean",
+    "Fwd Packet Length Min",
+    "Active Min",
+    "Min Packet Length",
+    "Bwd Packet Length Min",
+    "Down/Up Ratio",
+    "Idle Std",
+    "Active Std",
+    "SYN Flag Count",
+    "Fwd PSH Flags",
+    "PSH Flag Count",
+    "URG Flag Count"
+  ],
+  "history": [
+    {
+      "step": 1,
+      "critic_loss": 9.483933448791504,
+      "gradient_penalty": 0.9417510032653809,
+      "generator_adversarial": -0.32446685433387756,
+      "generator_grad_l2": 0.13492400353861048
+    },
+    {
+      "step": 2,
+      "critic_loss": 9.417825698852539,
+      "gradient_penalty": 0.940913736820221,
+      "generator_adversarial": -0.26371708512306213,
+      "generator_grad_l2": 0.16158578861190545
+    },
+    {
+      "step": 3,
+      "critic_loss": 9.438414573669434,
+      "gradient_penalty": 0.9434632062911987,
+      "generator_adversarial": -0.16935041546821594,
+      "generator_grad_l2": 0.15485471155982755
+    },
+    {
+      "step": 4,
+      "critic_loss": 9.456178665161133,
+      "gradient_penalty": 0.9427877068519592,
+      "generator_adversarial": -0.09394699335098267,
+      "generator_grad_l2": 0.16310466159257214
+    },
+    {
+      "step": 5,
+      "critic_loss": 9.14857006072998,
+      "gradient_penalty": 0.940178394317627,
+      "generator_adversarial": -0.012555086053907871,
+      "generator_grad_l2": 0.14709126461455757
+    },
+    {
+      "step": 6,
+      "critic_loss": 9.161568641662598,
+      "gradient_penalty": 0.9383796453475952,
+      "generator_adversarial": 0.0404130183160305,
+      "generator_grad_l2": 0.16550201695470876
+    },
+    {
+      "step": 7,
+      "critic_loss": 8.915849685668945,
+      "gradient_penalty": 0.9374063014984131,
+      "generator_adversarial": 0.08175744116306305,
+      "generator_grad_l2": 0.16426999278806678
+    },
+    {
+      "step": 8,
+      "critic_loss": 8.965261459350586,
+      "gradient_penalty": 0.9380266666412354,
+      "generator_adversarial": 0.15813374519348145,
+      "generator_grad_l2": 0.15677855948218128
+    },
+    {
+      "step": 9,
+      "critic_loss": 8.847744941711426,
+      "gradient_penalty": 0.9303990602493286,
+      "generator_adversarial": 0.23378640413284302,
+      "generator_grad_l2": 0.16161635655312434
+    },
+    {
+      "step": 10,
+      "critic_loss": 8.792497634887695,
+      "gradient_penalty": 0.93217933177948,
+      "generator_adversarial": 0.31908607482910156,
+      "generator_grad_l2": 0.16870991165037647
+    },
+    {
+      "step": 11,
+      "critic_loss": 8.669090270996094,
+      "gradient_penalty": 0.9291406869888306,
+      "generator_adversarial": 0.37815096974372864,
+      "generator_grad_l2": 0.18180421796337148
+    },
+    {
+      "step": 12,
+      "critic_loss": 8.36341667175293,
+      "gradient_penalty": 0.9266662001609802,
+      "generator_adversarial": 0.4199114739894867,
+      "generator_grad_l2": 0.18432419282804532
+    },
+    {
+      "step": 13,
+      "critic_loss": 8.218881607055664,
+      "gradient_penalty": 0.9181128740310669,
+      "generator_adversarial": 0.4784484803676605,
+      "generator_grad_l2": 0.1935816404250303
+    },
+    {
+      "step": 14,
+      "critic_loss": 8.395703315734863,
+      "gradient_penalty": 0.9203753471374512,
+      "generator_adversarial": 0.5659306049346924,
+      "generator_grad_l2": 0.1845889079266393
+    },
+    {
+      "step": 15,
+      "critic_loss": 8.223822593688965,
+      "gradient_penalty": 0.9242317080497742,
+      "generator_adversarial": 0.6248155832290649,
+      "generator_grad_l2": 0.1789969744480348
+    },
+    {
+      "step": 16,
+      "critic_loss": 8.242368698120117,
+      "gradient_penalty": 0.9240761995315552,
+      "generator_adversarial": 0.7130447626113892,
+      "generator_grad_l2": 0.18802980340669348
+    },
+    {
+      "step": 17,
+      "critic_loss": 8.356241226196289,
+      "gradient_penalty": 0.923687756061554,
+      "generator_adversarial": 0.8274374008178711,
+      "generator_grad_l2": 0.19727934100438255
+    },
+    {
+      "step": 18,
+      "critic_loss": 7.310462951660156,
+      "gradient_penalty": 0.9023251533508301,
+      "generator_adversarial": 0.8367779850959778,
+      "generator_grad_l2": 0.2202253486455989
+    },
+    {
+      "step": 19,
+      "critic_loss": 7.8261237144470215,
+      "gradient_penalty": 0.9122560620307922,
+      "generator_adversarial": 0.9302546381950378,
+      "generator_grad_l2": 0.19492348186641015
+    },
+    {
+      "step": 20,
+      "critic_loss": 7.561923027038574,
+      "gradient_penalty": 0.9029930233955383,
+      "generator_adversarial": 0.9800014495849609,
+      "generator_grad_l2": 0.21215480976878967
+    },
+    {
+      "step": 21,
+      "critic_loss": 7.7491841316223145,
+      "gradient_penalty": 0.909390926361084,
+      "generator_adversarial": 1.097031593322754,
+      "generator_grad_l2": 0.198261633671976
+    },
+    {
+      "step": 22,
+      "critic_loss": 7.254278182983398,
+      "gradient_penalty": 0.9000838398933411,
+      "generator_adversarial": 1.1471530199050903,
+      "generator_grad_l2": 0.23249962603677865
+    },
+    {
+      "step": 23,
+      "critic_loss": 7.215678691864014,
+      "gradient_penalty": 0.8958443403244019,
+      "generator_adversarial": 1.2225630283355713,
+      "generator_grad_l2": 0.2391823543127282
+    },
+    {
+      "step": 24,
+      "critic_loss": 6.921218395233154,
+      "gradient_penalty": 0.893485426902771,
+      "generator_adversarial": 1.3248522281646729,
+      "generator_grad_l2": 0.22702092805285282
+    },
+    {
+      "step": 25,
+      "critic_loss": 6.928642272949219,
+      "gradient_penalty": 0.8903366327285767,
+      "generator_adversarial": 1.4280660152435303,
+      "generator_grad_l2": 0.23567499209856435
+    },
+    {
+      "step": 26,
+      "critic_loss": 6.801060199737549,
+      "gradient_penalty": 0.8744868040084839,
+      "generator_adversarial": 1.4903340339660645,
+      "generator_grad_l2": 0.22535178338313783
+    },
+    {
+      "step": 27,
+      "critic_loss": 6.810079097747803,
+      "gradient_penalty": 0.8877649903297424,
+      "generator_adversarial": 1.605697512626648,
+      "generator_grad_l2": 0.21656984887880662
+    },
+    {
+      "step": 28,
+      "critic_loss": 6.9897379875183105,
+      "gradient_penalty": 0.8949313163757324,
+      "generator_adversarial": 1.6821322441101074,
+      "generator_grad_l2": 0.22039900504420593
+    },
+    {
+      "step": 29,
+      "critic_loss": 6.522785186767578,
+      "gradient_penalty": 0.875414252281189,
+      "generator_adversarial": 1.7221055030822754,
+      "generator_grad_l2": 0.23719487391807884
+    },
+    {
+      "step": 30,
+      "critic_loss": 6.267940044403076,
+      "gradient_penalty": 0.8623945713043213,
+      "generator_adversarial": 1.819637656211853,
+      "generator_grad_l2": 0.23160144036865585
+    },
+    {
+      "step": 31,
+      "critic_loss": 6.6643829345703125,
+      "gradient_penalty": 0.8763275742530823,
+      "generator_adversarial": 1.9107961654663086,
+      "generator_grad_l2": 0.2302500241026213
+    },
+    {
+      "step": 32,
+      "critic_loss": 6.3667778968811035,
+      "gradient_penalty": 0.8759409189224243,
+      "generator_adversarial": 2.005960702896118,
+      "generator_grad_l2": 0.23037952791686198
+    },
+    {
+      "step": 33,
+      "critic_loss": 6.427313804626465,
+      "gradient_penalty": 0.8725784420967102,
+      "generator_adversarial": 2.0823042392730713,
+      "generator_grad_l2": 0.2541611024303075
+    },
+    {
+      "step": 34,
+      "critic_loss": 5.428944110870361,
+      "gradient_penalty": 0.8634192943572998,
+      "generator_adversarial": 2.1636786460876465,
+      "generator_grad_l2": 0.2536208992487369
+    },
+    {
+      "step": 35,
+      "critic_loss": 5.659589767456055,
+      "gradient_penalty": 0.8654571175575256,
+      "generator_adversarial": 2.2420334815979004,
+      "generator_grad_l2": 0.27100814472169116
+    },
+    {
+      "step": 36,
+      "critic_loss": 5.35780143737793,
+      "gradient_penalty": 0.8367717266082764,
+      "generator_adversarial": 2.3552019596099854,
+      "generator_grad_l2": 0.2559666287666734
+    },
+    {
+      "step": 37,
+      "critic_loss": 5.8449201583862305,
+      "gradient_penalty": 0.8680962920188904,
+      "generator_adversarial": 2.471287488937378,
+      "generator_grad_l2": 0.23410089294230185
+    },
+    {
+      "step": 38,
+      "critic_loss": 4.65236759185791,
+      "gradient_penalty": 0.8243251442909241,
+      "generator_adversarial": 2.5513601303100586,
+      "generator_grad_l2": 0.2633783984868083
+    },
+    {
+      "step": 39,
+      "critic_loss": 4.57977294921875,
+      "gradient_penalty": 0.8305758237838745,
+      "generator_adversarial": 2.5922253131866455,
+      "generator_grad_l2": 0.29739703621980484
+    },
+    {
+      "step": 40,
+      "critic_loss": 4.854110240936279,
+      "gradient_penalty": 0.8306554555892944,
+      "generator_adversarial": 2.6762454509735107,
+      "generator_grad_l2": 0.28563438637007554
+    }
+  ],
+  "protected_checkpoint_sha256": {
+    "models/experiments/hybrid_v3_smoke/a_hybrid_v3_smoke.pt": "dd3a1a4ed70dbfd17f2204f55053d23d9e9f82f99f18e35175f9587e0e6e48de",
+    "models/experiments/hybrid_v3_smoke/b_hybrid_v3_smoke.pt": "4a0e67e4f1dcf11f4e2d0ba4aab6bad4c696b40c6b50aa534eb13bd17e8cd211",
+    "models/experiments/hybrid_v3_smoke/c_hybrid_v3_smoke.pt": "c976080850533b13a2b622e9bc552d61d97b24db8214eef1ac540b5fe3ca78d7",
+    "models/model_a_conditional_wgan_gp.pt": "4a10e992f7003bb829426bfd64f3ef6a09add3cbc98fcd45f626428e67851dd0",
+    "models/model_b_conditional_wgan_gp.pt": "a7254c175c1f9bd8c5816236eafe9e9587dd82bcb8a5994fcbbdf63b2cad15a1"
+  },
+  "protected_hashes_unchanged": true,
+  "train_monitor_used_for_training": false,
+  "test_csv_read": false
+}

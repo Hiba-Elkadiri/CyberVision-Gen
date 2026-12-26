@@ -1,0 +1,110 @@
+constraint,violations,examples,violation_rate
+nonnegative::Average Packet Size,275,1200,0.22916666666666666
+nonnegative::Packet Length Mean,261,1200,0.2175
+nonnegative::Fwd IAT Max,234,1200,0.195
+nonnegative::Flow Duration,212,1200,0.17666666666666667
+nonnegative::Flow IAT Max,210,1200,0.175
+nonnegative::Subflow Fwd Bytes,454,1200,0.37833333333333335
+nonnegative::Total Length of Fwd Packets,478,1200,0.3983333333333333
+nonnegative::Fwd IAT Mean,243,1200,0.2025
+nonnegative::Fwd Packet Length Max,414,1200,0.345
+nonnegative::Flow Packets/s,506,1200,0.4216666666666667
+nonnegative::Fwd Packets/s,459,1200,0.3825
+nonnegative::Flow IAT Mean,248,1200,0.20666666666666667
+nonnegative::Packet Length Std,276,1200,0.23
+nonnegative::Packet Length Variance,391,1200,0.3258333333333333
+nonnegative::Max Packet Length,326,1200,0.27166666666666667
+nonnegative::Fwd Header Length.1,403,1200,0.3358333333333333
+nonnegative::Fwd Header Length,600,1200,0.5
+nonnegative::Fwd IAT Total,257,1200,0.21416666666666667
+nonnegative::Fwd Packet Length Mean,382,1200,0.31833333333333336
+nonnegative::Avg Fwd Segment Size,369,1200,0.3075
+nonnegative::Flow IAT Std,238,1200,0.19833333333333333
+nonnegative::Bwd Packets/s,455,1200,0.37916666666666665
+nonnegative::Flow Bytes/s,633,1200,0.5275
+nonnegative::Bwd Packet Length Mean,287,1200,0.23916666666666667
+nonnegative::Avg Bwd Segment Size,304,1200,0.25333333333333335
+nonnegative::Bwd Header Length,700,1200,0.5833333333333334
+nonnegative::Fwd IAT Std,273,1200,0.2275
+nonnegative::Total Length of Bwd Packets,503,1200,0.4191666666666667
+nonnegative::Subflow Bwd Bytes,691,1200,0.5758333333333333
+nonnegative::Bwd Packet Length Max,313,1200,0.2608333333333333
+nonnegative::Fwd Packet Length Std,360,1200,0.3
+nonnegative::Bwd IAT Max,454,1200,0.37833333333333335
+nonnegative::Bwd IAT Mean,570,1200,0.475
+nonnegative::Bwd Packet Length Std,299,1200,0.24916666666666668
+nonnegative::Bwd IAT Total,543,1200,0.4525
+nonnegative::Destination Port,578,1200,0.4816666666666667
+nonnegative::Total Backward Packets,594,1200,0.495
+nonnegative::Subflow Bwd Packets,618,1200,0.515
+nonnegative::Bwd IAT Std,464,1200,0.38666666666666666
+nonnegative::Subflow Fwd Packets,500,1200,0.4166666666666667
+nonnegative::Total Fwd Packets,524,1200,0.43666666666666665
+nonnegative::Fwd IAT Min,594,1200,0.495
+nonnegative::act_data_pkt_fwd,576,1200,0.48
+nonnegative::Bwd IAT Min,632,1200,0.5266666666666666
+nonnegative::min_seg_size_forward,577,1200,0.48083333333333333
+nonnegative::Flow IAT Min,461,1200,0.38416666666666666
+nonnegative::Idle Max,487,1200,0.4058333333333333
+nonnegative::Idle Mean,419,1200,0.3491666666666667
+nonnegative::Idle Min,444,1200,0.37
+nonnegative::Active Max,670,1200,0.5583333333333333
+nonnegative::Active Mean,702,1200,0.585
+nonnegative::Fwd Packet Length Min,437,1200,0.3641666666666667
+nonnegative::Active Min,620,1200,0.5166666666666667
+nonnegative::Min Packet Length,490,1200,0.4083333333333333
+nonnegative::Bwd Packet Length Min,490,1200,0.4083333333333333
+nonnegative::Down/Up Ratio,278,1200,0.23166666666666666
+nonnegative::Idle Std,579,1200,0.4825
+nonnegative::Active Std,707,1200,0.5891666666666666
+nonnegative::SYN Flag Count,701,1200,0.5841666666666666
+nonnegative::Fwd PSH Flags,679,1200,0.5658333333333333
+nonnegative::PSH Flag Count,94,1200,0.07833333333333334
+nonnegative::URG Flag Count,554,1200,0.46166666666666667
+integer::Destination Port,1200,1200,1.0
+integer::Flow Duration,0,1200,0.0
+integer::Total Fwd Packets,1200,1200,1.0
+integer::Total Backward Packets,1200,1200,1.0
+integer::Total Length of Fwd Packets,1200,1200,1.0
+integer::Total Length of Bwd Packets,1189,1200,0.9908333333333333
+integer::Fwd Packet Length Max,1199,1200,0.9991666666666666
+integer::Fwd Packet Length Min,1200,1200,1.0
+integer::Bwd Packet Length Max,1198,1200,0.9983333333333333
+integer::Bwd Packet Length Min,1200,1200,1.0
+integer::Fwd IAT Total,0,1200,0.0
+integer::Fwd IAT Max,176,1200,0.14666666666666667
+integer::Fwd IAT Min,932,1200,0.7766666666666666
+integer::Bwd IAT Total,46,1200,0.03833333333333333
+integer::Bwd IAT Max,592,1200,0.49333333333333335
+integer::Bwd IAT Min,881,1200,0.7341666666666666
+integer::Fwd PSH Flags,1200,1200,1.0
+integer::Fwd Header Length,1059,1200,0.8825
+integer::Fwd Header Length.1,1023,1200,0.8525
+integer::Bwd Header Length,1184,1200,0.9866666666666667
+integer::Min Packet Length,1200,1200,1.0
+integer::Max Packet Length,1200,1200,1.0
+integer::SYN Flag Count,1200,1200,1.0
+integer::PSH Flag Count,1200,1200,1.0
+integer::URG Flag Count,1200,1200,1.0
+integer::Subflow Fwd Packets,1200,1200,1.0
+integer::Subflow Fwd Bytes,1200,1200,1.0
+integer::Subflow Bwd Packets,1200,1200,1.0
+integer::Subflow Bwd Bytes,1185,1200,0.9875
+integer::Init_Win_bytes_forward,1198,1200,0.9983333333333333
+integer::Init_Win_bytes_backward,1199,1200,0.9991666666666666
+integer::act_data_pkt_fwd,1200,1200,1.0
+integer::min_seg_size_forward,1195,1200,0.9958333333333333
+binary::Fwd PSH Flags,1200,1200,1.0
+order::Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,612,1200,0.51
+order::Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,512,1200,0.4266666666666667
+order::Min Packet Length <= Packet Length Mean <= Max Packet Length,510,1200,0.425
+order::Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,365,1200,0.30416666666666664
+order::Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,406,1200,0.3383333333333333
+order::Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,694,1200,0.5783333333333334
+order::Active Min <= Active Mean <= Active Max,973,1200,0.8108333333333333
+order::Idle Min <= Idle Mean <= Idle Max,897,1200,0.7475
+coherence::Total Length of Fwd Packets ≈ Subflow Fwd Bytes,1192,1200,0.9933333333333333
+coherence::Total Length of Bwd Packets ≈ Subflow Bwd Bytes,1198,1200,0.9983333333333333
+coherence::Total Fwd Packets ≈ Subflow Fwd Packets,1188,1200,0.99
+coherence::Total Backward Packets ≈ Subflow Bwd Packets,1191,1200,0.9925
+any_applicable_constraint,1200,1200,1.0

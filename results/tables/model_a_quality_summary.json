@@ -1,0 +1,26 @@
+{
+  "comparison_reference": "échantillon du train uniquement; le test n'a pas été lu",
+  "real_sample_per_class_max": 1000,
+  "synthetic_sample_count": 1200,
+  "classes": 12,
+  "mean_marginal_ks_over_class_feature_pairs": 0.4988511970029239,
+  "mean_marginal_ks_by_class": {
+    "BENIGN": 0.44265625,
+    "Bot": 0.5077968749999999,
+    "DDoS": 0.460234375,
+    "DoS GoldenEye": 0.40589062499999995,
+    "DoS Hulk": 0.47025000000000006,
+    "DoS Slowhttptest": 0.47576562499999997,
+    "DoS slowloris": 0.43414062500000006,
+    "FTP-Patator": 0.5485781249999999,
+    "PortScan": 0.56953125,
+    "SSH-Patator": 0.562125,
+    "Web Attack � Brute Force": 0.52209375,
+    "Web Attack � XSS": 0.5871518640350877
+  },
+  "correlation_frobenius_gap_normalized": 1.4431654524063744,
+  "exact_duplicate_rate_with_train": 0.0,
+  "exact_duplicate_rate_within_synthetic": 0.0,
+  "applicable_constraint_violation_rate": 1.0,
+  "note": "Diagnostics préliminaires, sensibles à la taille d'échantillon. Le modèle A n'a pas de pénalité de plausibilité; les taux de contraintes décrivent ce point de départ, pas un critère entraîné."
+}

@@ -1,0 +1,26 @@
+test,batch,rows,invalid_rows,invalid_rate,expected,passed,detail
+A_train_fit_float64_inverse,1,120,0,0.0,0 invalid,True,reconstructed calibration batch; unrounded float64 path
+A_train_fit_float64_inverse,2,120,0,0.0,0 invalid,True,reconstructed calibration batch; unrounded float64 path
+A_train_fit_float64_inverse,3,120,0,0.0,0 invalid,True,reconstructed calibration batch; unrounded float64 path
+A_train_fit_float64_inverse,4,120,0,0.0,0 invalid,True,reconstructed calibration batch; unrounded float64 path
+A_train_fit_float64_inverse,5,120,0,0.0,0 invalid,True,reconstructed calibration batch; unrounded float64 path
+A_train_fit_float64_inverse,6,120,0,0.0,0 invalid,True,reconstructed calibration batch; unrounded float64 path
+A_train_fit_float64_inverse,7,120,0,0.0,0 invalid,True,reconstructed calibration batch; unrounded float64 path
+A_train_fit_float64_inverse,8,120,0,0.0,0 invalid,True,reconstructed calibration batch; unrounded float64 path
+A_train_fit_float64_inverse,all,960,0,0.0,0 invalid,True,same deterministic 960-row calibration sample
+D_legacy_float32_then_inverse,all,960,960,1.0,960 invalid,True,negative control; conversion after float32 does not restore precision
+D_legacy_float32_then_inverse,1,120,120,1.0,120 invalid,True,"negative control, same observations"
+D_legacy_float32_then_inverse,2,120,120,1.0,120 invalid,True,"negative control, same observations"
+D_legacy_float32_then_inverse,3,120,120,1.0,120 invalid,True,"negative control, same observations"
+D_legacy_float32_then_inverse,4,120,120,1.0,120 invalid,True,"negative control, same observations"
+D_legacy_float32_then_inverse,5,120,120,1.0,120 invalid,True,"negative control, same observations"
+D_legacy_float32_then_inverse,6,120,120,1.0,120 invalid,True,"negative control, same observations"
+D_legacy_float32_then_inverse,7,120,120,1.0,120 invalid,True,"negative control, same observations"
+D_legacy_float32_then_inverse,8,120,120,1.0,120 invalid,True,"negative control, same observations"
+dtype_guard_rejects_float32,all,960,,,TypeError,True,guard runs before inverse scaler
+B_monitor_float64_inverse,all,120,0,0.0,0 invalid,True,"first 10 rows per class, same previous audit protocol"
+fixture_positive_valid_native,fixture,1,0,0.0,0 invalid,True,
+fixture_negative_noninteger_1_25,fixture,1,1,1.0,1 invalid,True,
+fixture_negative_port_out_of_bounds,fixture,1,1,1.0,1 invalid,True,
+fixture_negative_idle_order,fixture,1,1,1.0,1 invalid,True,
+fixture_positive_unresolved_flow_iat_sentinel,fixture,1,0,0.0,0 invalid,True,Flow IAT Min sentinel unresolved count=1

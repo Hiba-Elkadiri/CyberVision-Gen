@@ -1,0 +1,289 @@
+model,class,triplet,n,lower_order_violations,upper_order_violations,max_order_excess
+A,BENIGN,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,2,3,58.201416946955675
+A,Bot,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,66.71356065784278
+A,DDoS,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,3,5,37.801438883942595
+A,DoS GoldenEye,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,2,2,39.480213561734146
+A,DoS Hulk,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,3,5,40.46973228145667
+A,DoS Slowhttptest,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,61.50066124257599
+A,DoS slowloris,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,3,4,21.67053359127962
+A,FTP-Patator,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,2,3,49.264762801109995
+A,PortScan,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,5,66.32303195390531
+A,SSH-Patator,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,3,5,49.738119154134466
+A,Web Attack � Brute Force,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,44.3476234098989
+A,Web Attack � XSS,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,52.841775186115385
+A,BENIGN,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,4,59.505346234125966
+A,Bot,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,1,5,79.88767068007512
+A,DDoS,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,2,5,37.37923778288731
+A,DoS GoldenEye,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,2,43.1656138575165
+A,DoS Hulk,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,62.8962889497213
+A,DoS Slowhttptest,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,84.97694246378799
+A,DoS slowloris,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,62.262751222286745
+A,FTP-Patator,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,2,4,63.17980262074396
+A,PortScan,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,2,4,69.26205263134237
+A,SSH-Patator,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,4,61.99388257601351
+A,Web Attack � Brute Force,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,53.13574865344458
+A,Web Attack � XSS,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,89.63186068694344
+A,BENIGN,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,31.96221541088512
+A,Bot,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,47.89704849930519
+A,DDoS,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,21.338906610299265
+A,DoS GoldenEye,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,73.71568479416166
+A,DoS Hulk,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0,17.85434383741458
+A,DoS Slowhttptest,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,24.821554952678625
+A,DoS slowloris,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,7.612597019277324
+A,FTP-Patator,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,24.02667863632472
+A,PortScan,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,61.492793724964955
+A,SSH-Patator,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,44.62255292554112
+A,Web Attack � Brute Force,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,16.275034314264307
+A,Web Attack � XSS,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,2,0,30.158180413773753
+A,BENIGN,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,0,250.13133454778568
+A,Bot,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,3,2,266.60365436059135
+A,DDoS,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,1,237.39085254074834
+A,DoS GoldenEye,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1,152.5204036158122
+A,DoS Hulk,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,503.75235226228796
+A,DoS Slowhttptest,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,3,0,259.7478457272859
+A,DoS slowloris,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,1,192.84727796279748
+A,FTP-Patator,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,288.5073700571401
+A,PortScan,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,105.61966867876716
+A,SSH-Patator,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,0,181.14090840428517
+A,Web Attack � Brute Force,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,418.67631955290784
+A,Web Attack � XSS,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,2,244.12848875710165
+A,BENIGN,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0,0.45584481444049385
+A,Bot,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.2640187045460625
+A,DDoS,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,0,1.677735781228595
+A,DoS GoldenEye,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,2,0,2.607533151275873
+A,DoS Hulk,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,2,2,1.4737853710941442
+A,DoS Slowhttptest,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,0,1.6738601216801912
+A,DoS slowloris,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.11415897460887
+A,FTP-Patator,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0,2.203385195886675
+A,PortScan,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0,0.7840545208336565
+A,SSH-Patator,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0,1.6771117487196807
+A,Web Attack � Brute Force,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.8619155319648204
+A,Web Attack � XSS,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.4837764599654912
+A,BENIGN,Active Min <= Active Mean <= Active Max,5,0,0,8.387678953178768e-11
+A,Bot,Active Min <= Active Mean <= Active Max,5,0,0,5.1456065902646955e-11
+A,DDoS,Active Min <= Active Mean <= Active Max,5,0,0,5.2903765569844435e-11
+A,DoS GoldenEye,Active Min <= Active Mean <= Active Max,5,0,0,5.478852927523423e-11
+A,DoS Hulk,Active Min <= Active Mean <= Active Max,5,0,0,4.440948300652172e-11
+A,DoS Slowhttptest,Active Min <= Active Mean <= Active Max,5,0,0,4.252446450577959e-11
+A,DoS slowloris,Active Min <= Active Mean <= Active Max,5,0,0,5.3032257605086024e-11
+A,FTP-Patator,Active Min <= Active Mean <= Active Max,5,0,0,8.063475746305784e-11
+A,PortScan,Active Min <= Active Mean <= Active Max,5,0,0,6.05465370179028e-11
+A,SSH-Patator,Active Min <= Active Mean <= Active Max,5,0,0,6.143979647334408e-11
+A,Web Attack � Brute Force,Active Min <= Active Mean <= Active Max,5,0,0,2.55519050367399e-11
+A,Web Attack � XSS,Active Min <= Active Mean <= Active Max,5,0,0,5.854623601561348e-11
+A,BENIGN,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.127255675878217e-09
+A,Bot,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.357738049563106e-09
+A,DDoS,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.048504973941687e-09
+A,DoS GoldenEye,Idle Min <= Idle Mean <= Idle Max,5,0,0,4.634719288818619e-09
+A,DoS Hulk,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.826558447461374e-09
+A,DoS Slowhttptest,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.670383136652602e-09
+A,DoS slowloris,Idle Min <= Idle Mean <= Idle Max,5,0,0,7.485529139598093e-09
+A,FTP-Patator,Idle Min <= Idle Mean <= Idle Max,5,0,0,8.37693730052042e-09
+A,PortScan,Idle Min <= Idle Mean <= Idle Max,5,0,0,4.1576368735988755e-09
+A,SSH-Patator,Idle Min <= Idle Mean <= Idle Max,5,0,0,7.434487945499055e-09
+A,Web Attack � Brute Force,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.1469067131381954e-09
+A,Web Attack � XSS,Idle Min <= Idle Mean <= Idle Max,5,0,0,2.554411896074088e-09
+A,BENIGN,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,4,35053.66220597332
+A,Bot,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,20660.73436150094
+A,DDoS,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,33991.03763932494
+A,DoS GoldenEye,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,26392.716355971665
+A,DoS Hulk,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,21879.809188080424
+A,DoS Slowhttptest,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,17639.87556410112
+A,DoS slowloris,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,23820.69142018619
+A,FTP-Patator,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,24557.371201477174
+A,PortScan,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,22649.680324562672
+A,SSH-Patator,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,0,24005.50054122968
+A,Web Attack � Brute Force,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,0,18683.463092012746
+A,Web Attack � XSS,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,28934.35853021823
+B,BENIGN,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,2,5,40.88254885967861
+B,Bot,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,5,53.18895595204775
+B,DDoS,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,2,5,43.613802288337304
+B,DoS GoldenEye,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,5,59.94657328037317
+B,DoS Hulk,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,5,37.024787640942435
+B,DoS Slowhttptest,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,49.75164682469479
+B,DoS slowloris,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,3,4,26.639787666658414
+B,FTP-Patator,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,4,31.72914019082436
+B,PortScan,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,3,5,44.854712486261214
+B,SSH-Patator,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,3,5,29.080832955332646
+B,Web Attack � Brute Force,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,60.07752236098851
+B,Web Attack � XSS,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,44.1359344079514
+B,BENIGN,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,4,3,68.0200473517296
+B,Bot,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,2,3,40.77828299055614
+B,DDoS,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,5,3,74.44396874533018
+B,DoS GoldenEye,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,4,3,44.8230029205918
+B,DoS Hulk,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,1,5,35.54396327601464
+B,DoS Slowhttptest,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,55.95892496855652
+B,DoS slowloris,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,2,4,46.29651759547362
+B,FTP-Patator,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,4,50.46469402020339
+B,PortScan,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,4,42.896639578058014
+B,SSH-Patator,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,1,5,63.36505128235723
+B,Web Attack � Brute Force,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,63.17345254018678
+B,Web Attack � XSS,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,87.13169578320752
+B,BENIGN,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,48.63777432037945
+B,Bot,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,46.91293688121801
+B,DDoS,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,41.564605673704
+B,DoS GoldenEye,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,56.68661598160999
+B,DoS Hulk,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,26.66982262254271
+B,DoS Slowhttptest,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,25.93456708078731
+B,DoS slowloris,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,33.64564362753275
+B,FTP-Patator,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0,24.12572350080612
+B,PortScan,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,62.17848784230384
+B,SSH-Patator,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0,13.273141674469484
+B,Web Attack � Brute Force,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,28.703449002894004
+B,Web Attack � XSS,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,2,0,17.31289549427659
+B,BENIGN,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,3,1,295.4851659832007
+B,Bot,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1,222.03734836011193
+B,DDoS,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,1,82.67653428399468
+B,DoS GoldenEye,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,246.28135627820674
+B,DoS Hulk,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,473.8150616078624
+B,DoS Slowhttptest,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,390.69317792676225
+B,DoS slowloris,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,1,4,210.64953274117423
+B,FTP-Patator,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1,410.6083416105414
+B,PortScan,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,166.31968541312338
+B,SSH-Patator,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1,323.64604143644647
+B,Web Attack � Brute Force,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,252.32701100600727
+B,Web Attack � XSS,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,159.6632858811106
+B,BENIGN,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,1.038742668234657
+B,Bot,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.1552572890402475
+B,DDoS,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.4424878735836444
+B,DoS GoldenEye,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,2,0,0.6020318844095547
+B,DoS Hulk,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,0,3,1.9970894589850083
+B,DoS Slowhttptest,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,2,0,1.8247031575098183
+B,DoS slowloris,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,0,2.9419606990815517
+B,FTP-Patator,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,2,1,0.7054252152805556
+B,PortScan,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0,0.9760940920674045
+B,SSH-Patator,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,0,1.555565174283319
+B,Web Attack � Brute Force,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.0856844379296935
+B,Web Attack � XSS,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,3.1190217057793763
+B,BENIGN,Active Min <= Active Mean <= Active Max,5,0,0,9.873732676661642e-11
+B,Bot,Active Min <= Active Mean <= Active Max,5,0,0,4.664421326865038e-11
+B,DDoS,Active Min <= Active Mean <= Active Max,5,0,0,4.3970945975558326e-11
+B,DoS GoldenEye,Active Min <= Active Mean <= Active Max,5,0,0,4.000257264928225e-11
+B,DoS Hulk,Active Min <= Active Mean <= Active Max,5,0,0,3.208341220055109e-11
+B,DoS Slowhttptest,Active Min <= Active Mean <= Active Max,5,0,0,3.7247550317170756e-11
+B,DoS slowloris,Active Min <= Active Mean <= Active Max,5,0,0,4.3339570508714487e-11
+B,FTP-Patator,Active Min <= Active Mean <= Active Max,5,0,0,3.247485638230352e-11
+B,PortScan,Active Min <= Active Mean <= Active Max,5,0,0,7.899383026741655e-11
+B,SSH-Patator,Active Min <= Active Mean <= Active Max,5,0,0,2.8274461232796926e-11
+B,Web Attack � Brute Force,Active Min <= Active Mean <= Active Max,5,0,0,4.200252454409885e-11
+B,Web Attack � XSS,Active Min <= Active Mean <= Active Max,5,0,0,4.450644535093803e-11
+B,BENIGN,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.6025198974189513e-09
+B,Bot,Idle Min <= Idle Mean <= Idle Max,5,0,0,6.593826004699465e-09
+B,DDoS,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.5741387124455434e-09
+B,DoS GoldenEye,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.0030092667301544e-09
+B,DoS Hulk,Idle Min <= Idle Mean <= Idle Max,5,0,0,4.800152812463856e-09
+B,DoS Slowhttptest,Idle Min <= Idle Mean <= Idle Max,5,0,0,4.87317630160968e-09
+B,DoS slowloris,Idle Min <= Idle Mean <= Idle Max,5,0,0,4.577248713123553e-09
+B,FTP-Patator,Idle Min <= Idle Mean <= Idle Max,5,0,0,7.77053036352233e-09
+B,PortScan,Idle Min <= Idle Mean <= Idle Max,5,0,0,4.721130182737337e-09
+B,SSH-Patator,Idle Min <= Idle Mean <= Idle Max,5,0,0,6.199090063576602e-09
+B,Web Attack � Brute Force,Idle Min <= Idle Mean <= Idle Max,5,0,0,6.18120995249399e-09
+B,Web Attack � XSS,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.9757401252676175e-09
+B,BENIGN,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,4,2,17009.10500184987
+B,Bot,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,0,24856.52654945447
+B,DDoS,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,15875.816727064577
+B,DoS GoldenEye,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,16461.633844861466
+B,DoS Hulk,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,3,25361.548769236542
+B,DoS Slowhttptest,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,15559.89733185058
+B,DoS slowloris,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,23362.040632062166
+B,FTP-Patator,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,0,33509.51737329101
+B,PortScan,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,3,24322.448692064558
+B,SSH-Patator,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,0,25112.57169492432
+B,Web Attack � Brute Force,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,18890.8154416492
+B,Web Attack � XSS,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,25484.543078028564
+C,BENIGN,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,2,5,45.54959625090865
+C,Bot,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,47.07184440422432
+C,DDoS,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,5,41.37273532278316
+C,DoS GoldenEye,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,2,4,30.108968638855686
+C,DoS Hulk,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,5,37.054298781100044
+C,DoS Slowhttptest,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,63.668451938502095
+C,DoS slowloris,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,4,24.004183115428297
+C,FTP-Patator,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,2,5,30.7385485565651
+C,PortScan,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,1,5,20.483547994597508
+C,SSH-Patator,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,4,5,34.69909342633489
+C,Web Attack � Brute Force,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,59.84217353211039
+C,Web Attack � XSS,Fwd Packet Length Min <= Fwd Packet Length Mean <= Fwd Packet Length Max,5,0,5,39.677952535734256
+C,BENIGN,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,4,4,82.07196940610848
+C,Bot,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,5,71.65611408447317
+C,DDoS,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,4,70.90411970908336
+C,DoS GoldenEye,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,3,71.25961505092377
+C,DoS Hulk,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,1,5,42.48011046687251
+C,DoS Slowhttptest,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,1,4,115.0937570246767
+C,DoS slowloris,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,3,62.792225385632314
+C,FTP-Patator,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,1,5,58.3538959717046
+C,PortScan,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,4,66.62553921024741
+C,SSH-Patator,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,3,5,70.07482055019693
+C,Web Attack � Brute Force,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,4,59.24392263569968
+C,Web Attack � XSS,Bwd Packet Length Min <= Bwd Packet Length Mean <= Bwd Packet Length Max,5,0,5,104.04248562327709
+C,BENIGN,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,26.991668047481763
+C,Bot,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,39.68556913896317
+C,DDoS,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,31.11028425731112
+C,DoS GoldenEye,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,72.76337760383947
+C,DoS Hulk,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0,8.374254585123401
+C,DoS Slowhttptest,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,34.45369113670024
+C,DoS slowloris,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,40.788324407452045
+C,FTP-Patator,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,3,0,20.156072173770852
+C,PortScan,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,5,0,68.71336068572981
+C,SSH-Patator,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,2,0,10.027335088850387
+C,Web Attack � Brute Force,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,4,0,22.424674895172448
+C,Web Attack � XSS,Min Packet Length <= Packet Length Mean <= Max Packet Length,5,1,0,10.021021555504904
+C,BENIGN,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,3,0,224.87447272339887
+C,Bot,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,1,304.6335426793033
+C,DDoS,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,3,2,194.86317306290428
+C,DoS GoldenEye,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,2,384.09352867619543
+C,DoS Hulk,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,470.10822787491793
+C,DoS Slowhttptest,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,0,233.11755440853648
+C,DoS slowloris,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,3,2,250.25077525782618
+C,FTP-Patator,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,4,1,268.32413119621424
+C,PortScan,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,3,0,187.51491478965121
+C,SSH-Patator,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,158.13490389058242
+C,Web Attack � Brute Force,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,0,577.0173225114871
+C,Web Attack � XSS,Fwd IAT Min <= Fwd IAT Mean <= Fwd IAT Max,5,5,2,283.3530672379084
+C,BENIGN,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0,0.199219439959906
+C,Bot,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.4449307535151688
+C,DDoS,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,1.8346169305366402
+C,DoS GoldenEye,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0,2.1555974237597733
+C,DoS Hulk,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,1,3,1.5596505864645613
+C,DoS Slowhttptest,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,1,1.2669652853983508
+C,DoS slowloris,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,0,1.6627435303621774
+C,FTP-Patator,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,1,0.4998952351560564
+C,PortScan,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,3,0,1.641394568947091
+C,SSH-Patator,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,4,0,1.3151968252925519
+C,Web Attack � Brute Force,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,1.2836287720901025
+C,Web Attack � XSS,Bwd IAT Min <= Bwd IAT Mean <= Bwd IAT Max,5,5,0,2.486136131090728
+C,BENIGN,Active Min <= Active Mean <= Active Max,5,0,0,3.6823979308179745e-11
+C,Bot,Active Min <= Active Mean <= Active Max,5,0,0,5.083894783454174e-11
+C,DDoS,Active Min <= Active Mean <= Active Max,5,0,0,4.008482640698807e-11
+C,DoS GoldenEye,Active Min <= Active Mean <= Active Max,5,0,0,7.407439904233657e-11
+C,DoS Hulk,Active Min <= Active Mean <= Active Max,5,0,0,3.283095278730438e-11
+C,DoS Slowhttptest,Active Min <= Active Mean <= Active Max,5,0,0,3.281323803625636e-11
+C,DoS slowloris,Active Min <= Active Mean <= Active Max,5,0,0,4.612468265625951e-11
+C,FTP-Patator,Active Min <= Active Mean <= Active Max,5,0,0,4.040605810170261e-11
+C,PortScan,Active Min <= Active Mean <= Active Max,5,0,0,4.784131790831322e-11
+C,SSH-Patator,Active Min <= Active Mean <= Active Max,5,0,0,2.644663505259725e-11
+C,Web Attack � Brute Force,Active Min <= Active Mean <= Active Max,5,0,0,5.51557975987959e-11
+C,Web Attack � XSS,Active Min <= Active Mean <= Active Max,5,0,0,3.4550857850449e-11
+C,BENIGN,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.053908149505467e-09
+C,Bot,Idle Min <= Idle Mean <= Idle Max,5,0,0,4.932978781410231e-09
+C,DDoS,Idle Min <= Idle Mean <= Idle Max,5,0,0,6.7817689733351455e-09
+C,DoS GoldenEye,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.2255395200189267e-09
+C,DoS Hulk,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.5362509777860067e-09
+C,DoS Slowhttptest,Idle Min <= Idle Mean <= Idle Max,5,0,0,6.4594371645277455e-09
+C,DoS slowloris,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.996245722207875e-09
+C,FTP-Patator,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.8629903890166344e-09
+C,PortScan,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.3247495044886e-09
+C,SSH-Patator,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.5538869772198976e-09
+C,Web Attack � Brute Force,Idle Min <= Idle Mean <= Idle Max,5,0,0,5.4064352510050074e-09
+C,Web Attack � XSS,Idle Min <= Idle Mean <= Idle Max,5,0,0,3.5224911695908797e-09
+C,BENIGN,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,23538.987545793283
+C,Bot,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,26237.47101842805
+C,DDoS,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,24786.529851067422
+C,DoS GoldenEye,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,4,23251.159963082013
+C,DoS Hulk,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,22184.199170370346
+C,DoS Slowhttptest,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,27680.707725262157
+C,DoS slowloris,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,3,21193.86407894485
+C,FTP-Patator,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,29275.85424055197
+C,PortScan,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,20075.25229422922
+C,SSH-Patator,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,2,29469.40712673902
+C,Web Attack � Brute Force,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,18838.304645547476
+C,Web Attack � XSS,Flow IAT Min <= Flow IAT Mean <= Flow IAT Max,5,5,1,22403.311452617752
