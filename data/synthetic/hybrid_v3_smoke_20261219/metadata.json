@@ -1,0 +1,80 @@
+{
+  "per_class": 5,
+  "seed": 20261220,
+  "test_csv_read": false,
+  "repair_applied": false,
+  "models": {
+    "A": {
+      "checkpoint": "models\\experiments\\hybrid_v3_smoke\\a_hybrid_v3_smoke.pt",
+      "checkpoint_epoch": 1,
+      "rows": 60,
+      "class_counts": {
+        "BENIGN": 5,
+        "Bot": 5,
+        "DDoS": 5,
+        "DoS GoldenEye": 5,
+        "DoS Hulk": 5,
+        "DoS Slowhttptest": 5,
+        "DoS slowloris": 5,
+        "FTP-Patator": 5,
+        "PortScan": 5,
+        "SSH-Patator": 5,
+        "Web Attack \ufffd Brute Force": 5,
+        "Web Attack \ufffd XSS": 5
+      },
+      "native_csv": "data\\synthetic\\hybrid_v3_smoke_20261219\\a_native.csv",
+      "matrix_archive": "data\\synthetic\\hybrid_v3_smoke_20261219\\a_matrices_8x8.npz",
+      "matrix_table_csv": "data\\synthetic\\hybrid_v3_smoke_20261219\\a_matrix_table.csv",
+      "mask_true": 61,
+      "mask_false_padding": 3
+    },
+    "B": {
+      "checkpoint": "models\\experiments\\hybrid_v3_smoke\\b_hybrid_v3_smoke.pt",
+      "checkpoint_epoch": 1,
+      "rows": 60,
+      "class_counts": {
+        "BENIGN": 5,
+        "Bot": 5,
+        "DDoS": 5,
+        "DoS GoldenEye": 5,
+        "DoS Hulk": 5,
+        "DoS Slowhttptest": 5,
+        "DoS slowloris": 5,
+        "FTP-Patator": 5,
+        "PortScan": 5,
+        "SSH-Patator": 5,
+        "Web Attack \ufffd Brute Force": 5,
+        "Web Attack \ufffd XSS": 5
+      },
+      "native_csv": "data\\synthetic\\hybrid_v3_smoke_20261219\\b_native.csv",
+      "matrix_archive": "data\\synthetic\\hybrid_v3_smoke_20261219\\b_matrices_8x8.npz",
+      "matrix_table_csv": "data\\synthetic\\hybrid_v3_smoke_20261219\\b_matrix_table.csv",
+      "mask_true": 61,
+      "mask_false_padding": 3
+    },
+    "C": {
+      "checkpoint": "models\\experiments\\hybrid_v3_smoke\\c_hybrid_v3_smoke.pt",
+      "checkpoint_epoch": 1,
+      "rows": 60,
+      "class_counts": {
+        "BENIGN": 5,
+        "Bot": 5,
+        "DDoS": 5,
+        "DoS GoldenEye": 5,
+        "DoS Hulk": 5,
+        "DoS Slowhttptest": 5,
+        "DoS slowloris": 5,
+        "FTP-Patator": 5,
+        "PortScan": 5,
+        "SSH-Patator": 5,
+        "Web Attack \ufffd Brute Force": 5,
+        "Web Attack \ufffd XSS": 5
+      },
+      "native_csv": "data\\synthetic\\hybrid_v3_smoke_20261219\\c_native.csv",
+      "matrix_archive": "data\\synthetic\\hybrid_v3_smoke_20261219\\c_matrices_8x8.npz",
+      "matrix_table_csv": "data\\synthetic\\hybrid_v3_smoke_20261219\\c_matrix_table.csv",
+      "mask_true": 61,
+      "mask_false_padding": 3
+    }
+  }
+}

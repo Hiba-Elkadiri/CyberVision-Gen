@@ -1,0 +1,23 @@
+{
+  "experiment_id": "hybrid_v4_a_cpu_smoke_20261219",
+  "rows": 60,
+  "per_class": 5,
+  "classes": [
+    "BENIGN",
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "PortScan",
+    "SSH-Patator",
+    "Web Attack \ufffd Brute Force",
+    "Web Attack \ufffd XSS"
+  ],
+  "native_csv": "data\\synthetic\\hybrid_v4_a_smoke_20261219\\a_native.csv",
+  "from_scratch": true,
+  "post_generation_repair": false,
+  "test_csv_read": false
+}
