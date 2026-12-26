@@ -1,0 +1,50 @@
+experiment_id: hybrid_e1_e2_abc_v3_cpu_smoke_20261219
+experiment_status: smoke_only
+training_enabled: true
+device: cpu
+torch_threads: 1
+minimum_available_ram_gib: 1.25
+fit_data: data/processed/model_b_v2/train_fit.csv
+preprocessing_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+schema_path: configs/plausibility_constraints_v2_2_proposed.json
+feature_map_path: configs/feature_map_8x8_61d.json
+asinh_scale_method: median_absolute_nonzero
+asinh_scale_sample_rows: 50000
+sample_seed: 20261219
+rows_per_class: 256
+chunksize: 2000
+batch_size: 8
+latent_dim: 64
+embedding_dim: 32
+hidden_dim: 128
+learning_rate: 0.0001
+lambda_gp: 10.0
+epochs: 1
+steps_per_epoch: 2
+n_critic: 1
+tau: 0.1
+integer_gradient_floor: 0.1
+c_rare_alpha: 0.5
+b_penalty_weights:
+  nonnegative: 1.0
+  integer: 0.1
+  bounds: 1.0
+  min_mean_max: 0.2
+  event_count_upper_bounds: 0.0
+seeds:
+  A: 93101
+  B: 93101
+  C: 93101
+checkpoint_dir: models/experiments/hybrid_v3_smoke
+history_path: results/tables/hybrid_v3_smoke_history.json
+protected_checkpoints:
+  - models/model_a_conditional_wgan_gp.pt
+  - models/model_b_conditional_wgan_gp.pt
+  - models/model_b_conditional_wgan_gp_epoch_010.pt
+  - models/model_b_conditional_wgan_gp_epoch_020.pt
+  - models/model_b_conditional_wgan_gp_epoch_030.pt
+  - models/model_b_conditional_wgan_gp_epoch_040.pt
+  - models/pilots/model_a_61d_cpu_pilot_v1_epoch_003.pt
+  - models/pilots/model_b_v2_2_61d_cpu_pilot_v1_epoch_003.pt
+  - models/pilots/model_c_61d_cpu_pilot_v1_epoch_003.pt
+  - models/pilots/model_c_61d_cpu_pilot_v2_epoch_003.pt

@@ -1,0 +1,396 @@
+{
+  "mapping_version": "canonical_61_to_8x8_v1",
+  "source_feature_order": "data/splits/model_b_v2_preprocessing_parameters.json:features",
+  "layout": "row-major",
+  "matrix_shape": [
+    8,
+    8
+  ],
+  "feature_count": 61,
+  "padding_count": 3,
+  "padding_value": 0,
+  "mask_true": "real feature position",
+  "mask_false": "padding position",
+  "positions": [
+    {
+      "index": 0,
+      "feature": "Average Packet Size",
+      "row": 0,
+      "col": 0
+    },
+    {
+      "index": 1,
+      "feature": "Packet Length Mean",
+      "row": 0,
+      "col": 1
+    },
+    {
+      "index": 2,
+      "feature": "Fwd IAT Max",
+      "row": 0,
+      "col": 2
+    },
+    {
+      "index": 3,
+      "feature": "Flow Duration",
+      "row": 0,
+      "col": 3
+    },
+    {
+      "index": 4,
+      "feature": "Flow IAT Max",
+      "row": 0,
+      "col": 4
+    },
+    {
+      "index": 5,
+      "feature": "Subflow Fwd Bytes",
+      "row": 0,
+      "col": 5
+    },
+    {
+      "index": 6,
+      "feature": "Total Length of Fwd Packets",
+      "row": 0,
+      "col": 6
+    },
+    {
+      "index": 7,
+      "feature": "Fwd IAT Mean",
+      "row": 0,
+      "col": 7
+    },
+    {
+      "index": 8,
+      "feature": "Fwd Packet Length Max",
+      "row": 1,
+      "col": 0
+    },
+    {
+      "index": 9,
+      "feature": "Flow Packets/s",
+      "row": 1,
+      "col": 1
+    },
+    {
+      "index": 10,
+      "feature": "Fwd Packets/s",
+      "row": 1,
+      "col": 2
+    },
+    {
+      "index": 11,
+      "feature": "Flow IAT Mean",
+      "row": 1,
+      "col": 3
+    },
+    {
+      "index": 12,
+      "feature": "Packet Length Std",
+      "row": 1,
+      "col": 4
+    },
+    {
+      "index": 13,
+      "feature": "Packet Length Variance",
+      "row": 1,
+      "col": 5
+    },
+    {
+      "index": 14,
+      "feature": "Max Packet Length",
+      "row": 1,
+      "col": 6
+    },
+    {
+      "index": 15,
+      "feature": "Fwd Header Length",
+      "row": 1,
+      "col": 7
+    },
+    {
+      "index": 16,
+      "feature": "Fwd IAT Total",
+      "row": 2,
+      "col": 0
+    },
+    {
+      "index": 17,
+      "feature": "Fwd Packet Length Mean",
+      "row": 2,
+      "col": 1
+    },
+    {
+      "index": 18,
+      "feature": "Flow IAT Std",
+      "row": 2,
+      "col": 2
+    },
+    {
+      "index": 19,
+      "feature": "Bwd Packets/s",
+      "row": 2,
+      "col": 3
+    },
+    {
+      "index": 20,
+      "feature": "Flow Bytes/s",
+      "row": 2,
+      "col": 4
+    },
+    {
+      "index": 21,
+      "feature": "Bwd Packet Length Mean",
+      "row": 2,
+      "col": 5
+    },
+    {
+      "index": 22,
+      "feature": "Bwd Header Length",
+      "row": 2,
+      "col": 6
+    },
+    {
+      "index": 23,
+      "feature": "Fwd IAT Std",
+      "row": 2,
+      "col": 7
+    },
+    {
+      "index": 24,
+      "feature": "Total Length of Bwd Packets",
+      "row": 3,
+      "col": 0
+    },
+    {
+      "index": 25,
+      "feature": "Subflow Bwd Bytes",
+      "row": 3,
+      "col": 1
+    },
+    {
+      "index": 26,
+      "feature": "Init_Win_bytes_backward",
+      "row": 3,
+      "col": 2
+    },
+    {
+      "index": 27,
+      "feature": "Bwd Packet Length Max",
+      "row": 3,
+      "col": 3
+    },
+    {
+      "index": 28,
+      "feature": "Fwd Packet Length Std",
+      "row": 3,
+      "col": 4
+    },
+    {
+      "index": 29,
+      "feature": "Bwd IAT Max",
+      "row": 3,
+      "col": 5
+    },
+    {
+      "index": 30,
+      "feature": "Bwd IAT Mean",
+      "row": 3,
+      "col": 6
+    },
+    {
+      "index": 31,
+      "feature": "Bwd Packet Length Std",
+      "row": 3,
+      "col": 7
+    },
+    {
+      "index": 32,
+      "feature": "Bwd IAT Total",
+      "row": 4,
+      "col": 0
+    },
+    {
+      "index": 33,
+      "feature": "Destination Port",
+      "row": 4,
+      "col": 1
+    },
+    {
+      "index": 34,
+      "feature": "Total Backward Packets",
+      "row": 4,
+      "col": 2
+    },
+    {
+      "index": 35,
+      "feature": "Subflow Bwd Packets",
+      "row": 4,
+      "col": 3
+    },
+    {
+      "index": 36,
+      "feature": "Bwd IAT Std",
+      "row": 4,
+      "col": 4
+    },
+    {
+      "index": 37,
+      "feature": "Subflow Fwd Packets",
+      "row": 4,
+      "col": 5
+    },
+    {
+      "index": 38,
+      "feature": "Total Fwd Packets",
+      "row": 4,
+      "col": 6
+    },
+    {
+      "index": 39,
+      "feature": "Init_Win_bytes_forward",
+      "row": 4,
+      "col": 7
+    },
+    {
+      "index": 40,
+      "feature": "Fwd IAT Min",
+      "row": 5,
+      "col": 0
+    },
+    {
+      "index": 41,
+      "feature": "act_data_pkt_fwd",
+      "row": 5,
+      "col": 1
+    },
+    {
+      "index": 42,
+      "feature": "Bwd IAT Min",
+      "row": 5,
+      "col": 2
+    },
+    {
+      "index": 43,
+      "feature": "min_seg_size_forward",
+      "row": 5,
+      "col": 3
+    },
+    {
+      "index": 44,
+      "feature": "Flow IAT Min",
+      "row": 5,
+      "col": 4
+    },
+    {
+      "index": 45,
+      "feature": "Idle Max",
+      "row": 5,
+      "col": 5
+    },
+    {
+      "index": 46,
+      "feature": "Idle Mean",
+      "row": 5,
+      "col": 6
+    },
+    {
+      "index": 47,
+      "feature": "Idle Min",
+      "row": 5,
+      "col": 7
+    },
+    {
+      "index": 48,
+      "feature": "Active Max",
+      "row": 6,
+      "col": 0
+    },
+    {
+      "index": 49,
+      "feature": "Active Mean",
+      "row": 6,
+      "col": 1
+    },
+    {
+      "index": 50,
+      "feature": "Fwd Packet Length Min",
+      "row": 6,
+      "col": 2
+    },
+    {
+      "index": 51,
+      "feature": "Active Min",
+      "row": 6,
+      "col": 3
+    },
+    {
+      "index": 52,
+      "feature": "Min Packet Length",
+      "row": 6,
+      "col": 4
+    },
+    {
+      "index": 53,
+      "feature": "Bwd Packet Length Min",
+      "row": 6,
+      "col": 5
+    },
+    {
+      "index": 54,
+      "feature": "Down/Up Ratio",
+      "row": 6,
+      "col": 6
+    },
+    {
+      "index": 55,
+      "feature": "Idle Std",
+      "row": 6,
+      "col": 7
+    },
+    {
+      "index": 56,
+      "feature": "Active Std",
+      "row": 7,
+      "col": 0
+    },
+    {
+      "index": 57,
+      "feature": "SYN Flag Count",
+      "row": 7,
+      "col": 1
+    },
+    {
+      "index": 58,
+      "feature": "Fwd PSH Flags",
+      "row": 7,
+      "col": 2
+    },
+    {
+      "index": 59,
+      "feature": "PSH Flag Count",
+      "row": 7,
+      "col": 3
+    },
+    {
+      "index": 60,
+      "feature": "URG Flag Count",
+      "row": 7,
+      "col": 4
+    }
+  ],
+  "padding_positions": [
+    {
+      "row": 7,
+      "col": 5
+    },
+    {
+      "row": 7,
+      "col": 6
+    },
+    {
+      "row": 7,
+      "col": 7
+    }
+  ]
+}

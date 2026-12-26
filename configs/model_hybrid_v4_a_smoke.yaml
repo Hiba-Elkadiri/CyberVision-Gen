@@ -1,0 +1,30 @@
+experiment_id: hybrid_v4_a_cpu_smoke_20261219
+experiment_status: a_only_smoke
+training_enabled: true
+device: cpu
+torch_threads: 1
+minimum_available_ram_gib: 1.0
+fit_data: data/processed/model_b_v2/train_fit.csv
+preprocessing_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+support_audit: results/tables/feature_support_exact_61d.csv
+asinh_scale_sample_rows: 50000
+sample_seed: 20261219
+rows_per_class: 256
+chunksize: 2000
+batch_size: 8
+latent_dim: 64
+embedding_dim: 32
+hidden_dim: 128
+learning_rate: 0.0001
+lambda_gp: 10.0
+steps: 40
+n_critic: 1
+seed: 94119
+checkpoint_dir: models/experiments/hybrid_v4_a_smoke
+history_path: results/tables/hybrid_v4_a_smoke_history.json
+protected_checkpoints:
+  - models/experiments/hybrid_v3_smoke/a_hybrid_v3_smoke.pt
+  - models/experiments/hybrid_v3_smoke/b_hybrid_v3_smoke.pt
+  - models/experiments/hybrid_v3_smoke/c_hybrid_v3_smoke.pt
+  - models/model_a_conditional_wgan_gp.pt
+  - models/model_b_conditional_wgan_gp.pt

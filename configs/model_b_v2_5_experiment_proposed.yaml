@@ -1,0 +1,109 @@
+proposal_id: model_b_v2_5_experiment_proposed
+status: ready_for_training_review_only
+training_enabled: false
+generation_enabled: false
+dry_run_only: true
+source_calibration:
+  report: reports/model_b_v2_5_weight_calibration.md
+  detailed_table: results/tables/model_b_v2_5_weight_calibration.csv
+  summary: results/tables/model_b_v2_5_weight_calibration_summary.json
+  joint_order_sensitivity: results/tables/model_b_v2_5_joint_order_sensitivity.csv
+  joint_counter_order_sensitivity: results/tables/model_b_v2_5_joint_counter_order_sensitivity.csv
+  samples: 8
+  rows_per_sample: 120
+  observations_per_class_per_sample: 10
+  classes: 12
+  sample_seed: 44117
+  batch_seeds: [20261211, 20261312, 20261413, 20261514, 20261615, 20261716, 20261817, 20261918]
+  generator_critic_init_seed: 7001
+  tau: 0.1
+  integer_gradient_floor: 0.1
+  lambda_gp_probe: 10.0
+input_profile:
+  source: data/processed/model_b_v2/train_fit.csv
+  monitor_source: data/processed/model_b_v2/train_monitor.csv
+  feature_profile: canonical_61_after_alias_deduplication
+  feature_count: 61
+  scaler_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+  real_audit_dtype: float64_until_inverse_scaler
+  critic_copy_dtype: float32_separate_from_audit
+architecture:
+  name: conditional_mlp_wgan_gp
+  latent_dim: 64
+  embedding_dim: 32
+  hidden_dim: 256
+  feature_dim: 61
+  change_from_calibration: none
+optimization_proposal:
+  enabled: false
+  batch_size_candidate: 128
+  epochs_candidate: 40
+  steps_per_epoch_candidate: 50
+  n_critic_candidate: 5
+  lambda_gp_candidate: 10.0
+  learning_rate_candidate: 0.0001
+  adam_betas_candidate: [0.0, 0.9]
+  note: Values copied from prior proposal; not executed or validated by this calibration.
+losses:
+  adversarial: {enabled: true, weight: 1.0}
+  nonnegative:
+    enabled: true
+    weight_candidate: 1.0
+    basis: retained current family weight; finite probes across all eight lots
+  integer:
+    enabled: true
+    weight_candidate: 0.1
+    formulation_candidate: normalized_periodic
+    integer_quantum_native: 1
+    gradient_floor: 0.1
+    sensitivity_grid: [1.0, 0.5, 0.2, 0.1]
+    basis: at 0.1 weighted generator-gradient ratio remained measurable (mean about 0.672); no validator tolerance change
+  bounds:
+    enabled: true
+    weight_candidate: 1.0
+    basis: retained current family weight; finite probes across all eight lots
+  ordered_min_mean_max:
+    enabled: true
+    weight_candidate: 0.2
+    sensitivity_grid: [1.0, 0.5, 0.2, 0.1]
+    basis: joint probe at 0.2 lowered mean combined generator-gradient ratio from 3.174 to 2.078 while retaining a nonzero order term
+  event_count_upper_bounds:
+    enabled: false
+    weight_candidate: 0.0
+    sensitivity_weight_studied: 0.5
+    status: empirical_indicator_only_pending_semantic_confirmation
+    basis: candidate penalty was measurable at 0.5, but exact CICFlowMeter exporter semantics remain unconfirmed; keep it out of the proposed generator loss
+  deterministic_equalities:
+    enabled: false
+    weight_candidate: 0.0
+    reason: aliases removed and subflow equality not universal
+monitoring:
+  measure_each_family_separately: true
+  log_weighted_and_unweighted_losses: true
+  gradient_norm_spaces: [generated_standardized_outputs, generator_parameters]
+  log_ratios_and_cosines_to_adversarial: true
+  log_component_cosines_to_combined_gradient: true
+  log_nan_inf_per_family: true
+  log_real_train_validation_per_class: true
+  ratio_alerts_candidate: {low: 0.01, high: 10.0, consecutive_probes: 3, universal_threshold: false}
+  auto_weight_adaptation: {enabled: false}
+  optimizer_step_authorized: false
+sentinels:
+  Flow IAT Min: {value: -1, status: unresolved_preserve, mask_only: [nonnegative_cell, Flow_IAT_Min_le_Mean], repair: false}
+  Init_Win_bytes_forward: {value: -1, documented_allowed: true}
+  Init_Win_bytes_backward: {value: -1, documented_allowed: true}
+relations:
+  empirical_monitors_only:
+    - Subflow Fwd Packets == Total Fwd Packets
+    - Subflow Bwd Packets == Total Backward Packets
+    - Subflow Fwd Bytes == Total Length of Fwd Packets
+    - Subflow Bwd Bytes == Total Length of Bwd Packets
+test_policy:
+  test_csv_read: false
+  test_for_training_or_selection: false
+  test_for_generation: false
+checkpoint_policy:
+  write: false
+  preserve_a0_and_b_v1: true
+note: Proposal for review only. Do not pass this file to a training or generation command.
+

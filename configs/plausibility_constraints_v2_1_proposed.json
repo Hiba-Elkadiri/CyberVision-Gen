@@ -1,0 +1,577 @@
+{
+  "schema_name": "CyberVision Gen plausibility constraints — B v2 proposal",
+  "schema_version": "2.0.1-proposed",
+  "status": "proposal_corrected_before_B_v2_implementation",
+  "provenance": {
+    "dataset": "CIC-IDS2017; eight raw day/window CSVs",
+    "raw_header_scan": "Fwd Header Length appears twice in every raw header; pandas disambiguates the second as .1. Both columns matched exactly across 2,830,743 scanned rows.",
+    "prepared_train_audit": "Five historical equalities had zero violations over 1,765,599 prepared train rows; observation alone is not proof of universality.",
+    "down_up_ratio": "All 2,830,743 raw rows are integral (range 0–156). BasicFlow.java evaluates (double)(backward.size()/forward.size()), integer division before cast. Keep integer-valued for this data lineage; revalidate on exporter/version change.",
+    "exporter_version_uncertainty": "Exact CICFlowMeter commit/version used to create CIC-IDS2017 files is not identified locally.",
+    "source_references": [
+      "https://github.com/ahlashkari/CICFlowMeter/blob/master/src/main/java/cic/cs/unb/ca/jnetpcap/BasicFlow.java",
+      "https://github.com/ahlashkari/CICFlowMeter/blob/master/src/main/java/cic/cs/unb/ca/jnetpcap/FlowFeature.java",
+      "https://github.com/jordan178169/CICFlowMeter/blob/master/ReadMe.txt"
+    ]
+  },
+  "feature_profile": {
+    "selected_features_v1_count": 64,
+    "model_features_v2_count": 61,
+    "model_features_v2": [
+      "Average Packet Size",
+      "Packet Length Mean",
+      "Fwd IAT Max",
+      "Flow Duration",
+      "Flow IAT Max",
+      "Subflow Fwd Bytes",
+      "Total Length of Fwd Packets",
+      "Fwd IAT Mean",
+      "Fwd Packet Length Max",
+      "Flow Packets/s",
+      "Fwd Packets/s",
+      "Flow IAT Mean",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "Max Packet Length",
+      "Fwd Header Length",
+      "Fwd IAT Total",
+      "Fwd Packet Length Mean",
+      "Flow IAT Std",
+      "Bwd Packets/s",
+      "Flow Bytes/s",
+      "Bwd Packet Length Mean",
+      "Bwd Header Length",
+      "Fwd IAT Std",
+      "Total Length of Bwd Packets",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_backward",
+      "Bwd Packet Length Max",
+      "Fwd Packet Length Std",
+      "Bwd IAT Max",
+      "Bwd IAT Mean",
+      "Bwd Packet Length Std",
+      "Bwd IAT Total",
+      "Destination Port",
+      "Total Backward Packets",
+      "Subflow Bwd Packets",
+      "Bwd IAT Std",
+      "Subflow Fwd Packets",
+      "Total Fwd Packets",
+      "Init_Win_bytes_forward",
+      "Fwd IAT Min",
+      "act_data_pkt_fwd",
+      "Bwd IAT Min",
+      "min_seg_size_forward",
+      "Flow IAT Min",
+      "Idle Max",
+      "Idle Mean",
+      "Idle Min",
+      "Active Max",
+      "Active Mean",
+      "Fwd Packet Length Min",
+      "Active Min",
+      "Min Packet Length",
+      "Bwd Packet Length Min",
+      "Down/Up Ratio",
+      "Idle Std",
+      "Active Std",
+      "SYN Flag Count",
+      "Fwd PSH Flags",
+      "PSH Flag Count",
+      "URG Flag Count"
+    ],
+    "excluded_aliases": {
+      "Fwd Header Length.1": {
+        "canonical_feature": "Fwd Header Length",
+        "action": "drop_from_model_vector",
+        "reason": "duplicate header; values exactly equal in all 2,830,743 scanned raw rows"
+      },
+      "Avg Fwd Segment Size": {
+        "canonical_feature": "Fwd Packet Length Mean",
+        "action": "drop_from_model_vector",
+        "reason": "same forward packet-statistic mean"
+      },
+      "Avg Bwd Segment Size": {
+        "canonical_feature": "Bwd Packet Length Mean",
+        "action": "drop_from_model_vector",
+        "reason": "same backward packet-statistic mean"
+      }
+    },
+    "feature_types": {
+      "continuous": [
+        "Active Max",
+        "Active Mean",
+        "Active Min",
+        "Active Std",
+        "Average Packet Size",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Std",
+        "Bwd Packets/s",
+        "Flow Bytes/s",
+        "Flow IAT Max",
+        "Flow IAT Mean",
+        "Flow IAT Min",
+        "Flow IAT Std",
+        "Flow Packets/s",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Std",
+        "Fwd Packets/s",
+        "Idle Max",
+        "Idle Mean",
+        "Idle Min",
+        "Idle Std",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance"
+      ],
+      "integer_valued": [
+        "Bwd Header Length",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Destination Port",
+        "Down/Up Ratio",
+        "Flow Duration",
+        "Fwd Header Length",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Fwd IAT Total",
+        "Fwd PSH Flags",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Init_Win_bytes_backward",
+        "Init_Win_bytes_forward",
+        "Max Packet Length",
+        "Min Packet Length",
+        "PSH Flag Count",
+        "SYN Flag Count",
+        "Subflow Bwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Fwd Packets",
+        "Total Backward Packets",
+        "Total Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Total Length of Fwd Packets",
+        "URG Flag Count",
+        "act_data_pkt_fwd",
+        "min_seg_size_forward"
+      ],
+      "binary": [],
+      "schema_aliases": [
+        "Fwd Header Length.1",
+        "Avg Fwd Segment Size",
+        "Avg Bwd Segment Size"
+      ]
+    },
+    "unit_by_feature": {
+      "Destination Port": "port_number",
+      "Down/Up Ratio": "dimensionless_ratio",
+      "Flow Bytes/s": "bytes_per_second",
+      "Flow Packets/s": "packets_per_second",
+      "Fwd Packets/s": "packets_per_second",
+      "Bwd Packets/s": "packets_per_second",
+      "Flow Duration": "microseconds",
+      "Flow IAT Min": "microseconds",
+      "Flow IAT Mean": "microseconds",
+      "Flow IAT Max": "microseconds",
+      "Flow IAT Std": "microseconds",
+      "Fwd IAT Min": "microseconds",
+      "Fwd IAT Mean": "microseconds",
+      "Fwd IAT Max": "microseconds",
+      "Fwd IAT Std": "microseconds",
+      "Fwd IAT Total": "microseconds",
+      "Bwd IAT Min": "microseconds",
+      "Bwd IAT Mean": "microseconds",
+      "Bwd IAT Max": "microseconds",
+      "Bwd IAT Std": "microseconds",
+      "Bwd IAT Total": "microseconds",
+      "Active Min": "microseconds",
+      "Active Mean": "microseconds",
+      "Active Max": "microseconds",
+      "Active Std": "microseconds",
+      "Idle Min": "microseconds",
+      "Idle Mean": "microseconds",
+      "Idle Max": "microseconds",
+      "Idle Std": "microseconds",
+      "Packet Length Variance": "bytes_squared",
+      "Fwd Header Length": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Bwd Header Length": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Total Length of Fwd Packets": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Total Length of Bwd Packets": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Subflow Fwd Bytes": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Subflow Bwd Bytes": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Init_Win_bytes_forward": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Init_Win_bytes_backward": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Average Packet Size": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Packet Length Mean": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Packet Length Std": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Max Packet Length": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Min Packet Length": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Fwd Packet Length Max": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Fwd Packet Length Mean": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Fwd Packet Length Std": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Fwd Packet Length Min": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Bwd Packet Length Max": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Bwd Packet Length Mean": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Bwd Packet Length Std": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Bwd Packet Length Min": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "min_seg_size_forward": "bytes (exported packet/payload/header/window semantics are version-specific)",
+      "Total Fwd Packets": "packet_or_event_count",
+      "Total Backward Packets": "packet_or_event_count",
+      "Subflow Fwd Packets": "packet_or_event_count",
+      "Subflow Bwd Packets": "packet_or_event_count",
+      "act_data_pkt_fwd": "packet_or_event_count",
+      "Fwd PSH Flags": "packet_or_event_count",
+      "SYN Flag Count": "packet_or_event_count",
+      "PSH Flag Count": "packet_or_event_count",
+      "URG Flag Count": "packet_or_event_count"
+    },
+    "integer_quantum_native_units": {
+      "Bwd Header Length": 1,
+      "Bwd IAT Max": 1,
+      "Bwd IAT Min": 1,
+      "Bwd IAT Total": 1,
+      "Bwd Packet Length Max": 1,
+      "Bwd Packet Length Min": 1,
+      "Destination Port": 1,
+      "Down/Up Ratio": 1,
+      "Flow Duration": 1,
+      "Fwd Header Length": 1,
+      "Fwd IAT Max": 1,
+      "Fwd IAT Min": 1,
+      "Fwd IAT Total": 1,
+      "Fwd PSH Flags": 1,
+      "Fwd Packet Length Max": 1,
+      "Fwd Packet Length Min": 1,
+      "Init_Win_bytes_backward": 1,
+      "Init_Win_bytes_forward": 1,
+      "Max Packet Length": 1,
+      "Min Packet Length": 1,
+      "PSH Flag Count": 1,
+      "SYN Flag Count": 1,
+      "Subflow Bwd Bytes": 1,
+      "Subflow Bwd Packets": 1,
+      "Subflow Fwd Bytes": 1,
+      "Subflow Fwd Packets": 1,
+      "Total Backward Packets": 1,
+      "Total Fwd Packets": 1,
+      "Total Length of Bwd Packets": 1,
+      "Total Length of Fwd Packets": 1,
+      "URG Flag Count": 1,
+      "act_data_pkt_fwd": 1,
+      "min_seg_size_forward": 1
+    },
+    "provisional_or_versioned_types": {
+      "Down/Up Ratio": {
+        "proposed_type": "integer_valued",
+        "status": "exporter-specific; source implementation and raw scan support this",
+        "revalidate_if_exporter_changes": true
+      }
+    }
+  },
+  "rules": {
+    "hard": {
+      "finite": {
+        "rule": "every model feature finite"
+      },
+      "nonnegative_features": [
+        "Active Max",
+        "Active Mean",
+        "Active Min",
+        "Active Std",
+        "Average Packet Size",
+        "Bwd Header Length",
+        "Bwd IAT Max",
+        "Bwd IAT Mean",
+        "Bwd IAT Min",
+        "Bwd IAT Std",
+        "Bwd IAT Total",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Mean",
+        "Bwd Packet Length Min",
+        "Bwd Packet Length Std",
+        "Bwd Packets/s",
+        "Destination Port",
+        "Down/Up Ratio",
+        "Flow Bytes/s",
+        "Flow Duration",
+        "Flow IAT Max",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow Packets/s",
+        "Fwd Header Length",
+        "Fwd IAT Max",
+        "Fwd IAT Mean",
+        "Fwd IAT Min",
+        "Fwd IAT Std",
+        "Fwd IAT Total",
+        "Fwd PSH Flags",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Mean",
+        "Fwd Packet Length Min",
+        "Fwd Packet Length Std",
+        "Fwd Packets/s",
+        "Idle Max",
+        "Idle Mean",
+        "Idle Min",
+        "Idle Std",
+        "Max Packet Length",
+        "Min Packet Length",
+        "PSH Flag Count",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Packet Length Variance",
+        "SYN Flag Count",
+        "Subflow Bwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Fwd Packets",
+        "Total Backward Packets",
+        "Total Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Total Length of Fwd Packets",
+        "URG Flag Count",
+        "act_data_pkt_fwd",
+        "min_seg_size_forward"
+      ],
+      "integer_valued_features": [
+        "Bwd Header Length",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd Packet Length Max",
+        "Bwd Packet Length Min",
+        "Destination Port",
+        "Down/Up Ratio",
+        "Flow Duration",
+        "Fwd Header Length",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Fwd IAT Total",
+        "Fwd PSH Flags",
+        "Fwd Packet Length Max",
+        "Fwd Packet Length Min",
+        "Init_Win_bytes_backward",
+        "Init_Win_bytes_forward",
+        "Max Packet Length",
+        "Min Packet Length",
+        "PSH Flag Count",
+        "SYN Flag Count",
+        "Subflow Bwd Bytes",
+        "Subflow Bwd Packets",
+        "Subflow Fwd Bytes",
+        "Subflow Fwd Packets",
+        "Total Backward Packets",
+        "Total Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Total Length of Fwd Packets",
+        "URG Flag Count",
+        "act_data_pkt_fwd",
+        "min_seg_size_forward"
+      ],
+      "bounds": {
+        "Destination Port": [
+          0,
+          65535
+        ]
+      },
+      "documented_sentinel_bounds": {
+        "Init_Win_bytes_forward": {
+          "allowed_values_or_range": [
+            -1,
+            [
+              0,
+              65535
+            ]
+          ],
+          "status": "documented_allowed"
+        },
+        "Init_Win_bytes_backward": {
+          "allowed_values_or_range": [
+            -1,
+            [
+              0,
+              65535
+            ]
+          ],
+          "status": "documented_allowed"
+        }
+      },
+      "ordered_min_mean_max": [
+        [
+          "Fwd Packet Length Min",
+          "Fwd Packet Length Mean",
+          "Fwd Packet Length Max"
+        ],
+        [
+          "Bwd Packet Length Min",
+          "Bwd Packet Length Mean",
+          "Bwd Packet Length Max"
+        ],
+        [
+          "Min Packet Length",
+          "Packet Length Mean",
+          "Max Packet Length"
+        ],
+        [
+          "Fwd IAT Min",
+          "Fwd IAT Mean",
+          "Fwd IAT Max"
+        ],
+        [
+          "Bwd IAT Min",
+          "Bwd IAT Mean",
+          "Bwd IAT Max"
+        ],
+        [
+          "Active Min",
+          "Active Mean",
+          "Active Max"
+        ],
+        [
+          "Idle Min",
+          "Idle Mean",
+          "Idle Max"
+        ]
+      ],
+      "event_count_upper_bounds": [
+        {
+          "count": "Fwd PSH Flags",
+          "upper": "Total Fwd Packets"
+        },
+        {
+          "count": "SYN Flag Count",
+          "upper": "Total Fwd Packets + Total Backward Packets"
+        },
+        {
+          "count": "PSH Flag Count",
+          "upper": "Total Fwd Packets + Total Backward Packets"
+        },
+        {
+          "count": "URG Flag Count",
+          "upper": "Total Fwd Packets + Total Backward Packets"
+        }
+      ],
+      "deterministic_equalities_on_free_outputs": []
+    },
+    "conditional": {
+      "Flow_IAT_Min_unresolved_sentinel": {
+        "feature": "Flow IAT Min",
+        "value": -1,
+        "train_count": 2308,
+        "status": "unresolved_preserve",
+        "mask_only": [
+          "nonnegative at Flow IAT Min cell",
+          "lower order comparison Flow IAT Min <= Flow IAT Mean"
+        ],
+        "remain_active": [
+          "integer-valued rule (−1 is an integer)",
+          "Flow IAT Mean <= Flow IAT Max",
+          "all other constraints on the same row"
+        ],
+        "tolerance": {
+          "absolute": 0.000001,
+          "relative": 1e-9
+        },
+        "repair": false
+      },
+      "init_window_sentinels": {
+        "features": [
+          "Init_Win_bytes_forward",
+          "Init_Win_bytes_backward"
+        ],
+        "value": -1,
+        "mask_only": [
+          "nonnegative at the sentinel cell",
+          "ordinary [0,65535] bounds at the sentinel cell"
+        ],
+        "remain_active": [
+          "integer-valued rule",
+          "all unrelated row constraints"
+        ]
+      },
+      "Flow_IAT_min_mean_max": {
+        "triple": [
+          "Flow IAT Min",
+          "Flow IAT Mean",
+          "Flow IAT Max"
+        ],
+        "rule": "min <= mean <= max when the low feature is not the -1 sentinel",
+        "sentinel_masks_only": "min <= mean",
+        "always_active": "mean <= max"
+      }
+    },
+    "empirical_monitors_only": [
+      {
+        "relation": "Subflow Fwd Packets == Total Fwd Packets",
+        "reason": "Subflow packet feature is an average per subflow, not universally the flow total."
+      },
+      {
+        "relation": "Subflow Bwd Packets == Total Backward Packets",
+        "reason": "Subflow packet feature is an average per subflow, not universally the flow total."
+      },
+      {
+        "relation": "Subflow Fwd Bytes == Total Length of Fwd Packets",
+        "reason": "Subflow bytes are average bytes per subflow."
+      },
+      {
+        "relation": "Subflow Bwd Bytes == Total Length of Bwd Packets",
+        "reason": "Subflow bytes are average bytes per subflow."
+      }
+    ],
+    "schema_aliases_not_generator_constraints": [
+      {
+        "alias": "Fwd Header Length.1",
+        "canonical": "Fwd Header Length",
+        "action": "drop_from_model_vector",
+        "reason": "duplicate header; values exactly equal in all 2,830,743 scanned raw rows"
+      },
+      {
+        "alias": "Avg Fwd Segment Size",
+        "canonical": "Fwd Packet Length Mean",
+        "action": "drop_from_model_vector",
+        "reason": "same forward packet-statistic mean"
+      },
+      {
+        "alias": "Avg Bwd Segment Size",
+        "canonical": "Bwd Packet Length Mean",
+        "action": "drop_from_model_vector",
+        "reason": "same backward packet-statistic mean"
+      }
+    ]
+  },
+  "penalty_proposal": {
+    "integer_family": "normalized_periodic_candidate",
+    "formula": "For x_j in native units, integer quantum q_j, standardized z_j=(x_j-mu_j)/s_j; r_j=s_j/q_j; P_j=sin(pi*x_j/q_j)^2/max(r_j,r_floor); average over integer fields. Never scale x inside the sine argument.",
+    "gradient": "For r_j >= r_floor, dP_j/dz_j=pi*sin(2*pi*x_j/q_j), bounded by pi and independent of s_j. For r_j<r_floor, the magnitude is reduced by r_j/r_floor. Native integer zero set is preserved.",
+    "limits": [
+      "gradient is zero at integers and half-integers; half-integers are stationary maxima",
+      "scalar contribution decreases as standardized unit spans more integer steps; monitor per-feature losses and gradients",
+      "compute raw values and phase in float64"
+    ],
+    "family_scale": "Train-only q_j=max(IQR_j,beta*scaler_scale_j,q_floor); average by feature within family; beta and floor configurable.",
+    "monitor": "Track loss separately from gradients w.r.t. standardized generated outputs and generator parameters; compare each gradient norm with adversarial."
+  },
+  "validator_contract": {
+    "input_units": "original CICFlowMeter units",
+    "inverse_scaling": "exactly once in float64: x=z*scale+mean",
+    "tolerance": {
+      "absolute": 0.000001,
+      "relative": 1e-9
+    },
+    "test_access": "prohibited during training/tuning"
+  },
+  "notes": [
+    "Correction v2.0.1: explicitly declares the non-sentinel Flow IAT order triple; v2.0.0 is preserved unchanged.",
+    "Proposal only; v1 schema and source files remain unchanged.",
+    "Rebuild selected-feature list and train-only scaler for 61 canonical dimensions before implementation smoke checks.",
+    "Do not use this proposal for training/generation until reviewed and tests pass."
+  ]
+}

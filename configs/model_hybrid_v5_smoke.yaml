@@ -1,0 +1,26 @@
+experiment_id: hybrid_v5_a_cpu_smoke_20261219
+experiment_status: smoke_only
+training_enabled: true
+model: A
+device: cpu
+torch_threads: 1
+minimum_available_ram_gib: 1.0
+fit_data: data/processed/model_b_v2/train_fit.csv
+feature_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+scale_sample_rows: 50000
+rows_per_class: 256
+chunksize: 2000
+batch_size: 8
+generator_updates: 40
+critic_updates_per_generator: 1
+latent_dim: 64
+embedding_dim: 32
+hidden_dim: 128
+learning_rate: 0.0001
+lambda_gp: 10.0
+seed: 95119
+checkpoint_dir: models/experiments/hybrid_v5_a_smoke
+history_path: results/tables/hybrid_v5_a_smoke_history.json
+protected_checkpoints:
+  - models/experiments/hybrid_v3_smoke/a_hybrid_v3_smoke.pt
+  - models/experiments/hybrid_v4_a_smoke/a_hybrid_v4_a_smoke.pt

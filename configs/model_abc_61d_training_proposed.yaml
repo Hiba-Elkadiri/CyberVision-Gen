@@ -1,0 +1,71 @@
+experiment_id: conditional_wgan_gp_61d_abc_v1
+training_enabled: true
+generation_enabled: false
+device: cpu
+torch_threads: 4
+fit_data: data/processed/model_b_v2/train_fit.csv
+monitor_data: data/processed/model_b_v2/train_monitor.csv
+preprocessing_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+schema_path: configs/plausibility_constraints_v2_2_proposed.json
+cap_per_class: 50000
+chunksize: 50000
+monitor_rows_per_class: 100
+monitor_every_epochs: 1
+batch_size: 128
+latent_dim: 64
+embedding_dim: 32
+hidden_dim: 256
+learning_rate: 0.0001
+adam_betas: [0.0, 0.9]
+lambda_gp: 10.0
+epochs: 40
+steps_per_epoch: 50
+n_critic: 5
+checkpoint_every_epochs: 10
+tau: 0.1
+integer_gradient_floor: 0.1
+gradient_alert_low: 0.01
+gradient_alert_high: 10.0
+gradient_alert_consecutive_epochs: 3
+c_rare_sampling_alpha: 0.5
+protected_checkpoints:
+  - models/model_a_conditional_wgan_gp.pt
+  - models/model_b_conditional_wgan_gp.pt
+  - models/model_b_conditional_wgan_gp_epoch_010.pt
+  - models/model_b_conditional_wgan_gp_epoch_020.pt
+  - models/model_b_conditional_wgan_gp_epoch_030.pt
+  - models/model_b_conditional_wgan_gp_epoch_040.pt
+b_v2_2_weights:
+  nonnegative: 1.0
+  integer: 0.1
+  bounds: 1.0
+  min_mean_max: 0.2
+  event_count_upper_bounds: 0.0
+variants:
+  A61:
+    description: Conditional MLP WGAN-GP standard, 61 features
+    seed: 7001
+    checkpoint: models/model_a_conditional_wgan_gp_61d_v1.pt
+    history: results/tables/model_a_61d_training_history.json
+  Bv2_2:
+    description: Conditional MLP WGAN-GP with differentiable plausibility losses under schema v2.2
+    seed: 7001
+    checkpoint: models/model_b_v2_2_conditional_wgan_gp_61d_v1.pt
+    history: results/tables/model_b_v2_2_61d_training_history.json
+  C61:
+    description: Conditional MLP WGAN-GP with inverse-square-root class-frequency sampling
+    seed: 7001
+    checkpoint: models/model_c_conditional_wgan_gp_61d_v1.pt
+    history: results/tables/model_c_61d_training_history.json
+comparison_contract:
+  common_feature_space: canonical_61
+  common_fit_rows: train_fit.csv
+  common_monitor_rows: train_monitor.csv
+  scaler_fit_scope: train_fit_only
+  class_sampling_A61: uniform_over_classes
+  class_sampling_Bv2_2: uniform_over_classes
+  class_sampling_C61: inverse_frequency_power_alpha_0.5
+  optimizer_created_by_training_script: true
+  test_csv_read: false
+  old_checkpoints_overwritten: false
+

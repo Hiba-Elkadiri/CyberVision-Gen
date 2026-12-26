@@ -1,0 +1,31 @@
+benchmark_id: abc_61d_cpu_microbenchmark_v2
+purpose: controlled throughput and stability probe; not a convergence experiment
+device: cpu
+torch_threads: 2
+seed: 58021
+fit_data: data/processed/model_b_v2/train_fit.csv
+preprocessing_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+schema_path: configs/plausibility_constraints_v2_2_proposed.json
+read_rows: 50000
+batch_size: 32
+classes_in_benchmark: [BENIGN, DDoS]
+steps_per_model:
+  critic_updates: 3
+  generator_updates: 3
+  warmup_updates_per_component: 1
+lambda_gp: 10.0
+latent_dim: 64
+embedding_dim: 32
+hidden_dim: 256
+learning_rate: 0.0001
+adam_betas: [0.0, 0.9]
+tau: 0.1
+integer_gradient_floor: 0.1
+c_rare_sampling_alpha: 0.5
+b_v2_2_weights:
+  nonnegative: 1.0
+  integer: 0.1
+  bounds: 1.0
+  min_mean_max: 0.2
+  event_count_upper_bounds: 0.0
+output_json: results/tables/model_abc_61d_cpu_benchmark_v2.json

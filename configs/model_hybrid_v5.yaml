@@ -1,0 +1,13 @@
+experiment_id: hybrid_v5_a_technical_only
+experiment_status: technical_validation_only
+training_enabled: false
+device: cpu
+minimum_available_ram_gib: 1.0
+fit_data: data/processed/model_b_v2/train_fit.csv
+feature_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+triplet_atol_native: 1.0e-6
+latent_dim: 64
+embedding_dim: 32
+hidden_dim: 128
+gradient_penalty: mixed_and_continuous_only_probe
+checkpoint_dir: models/experiments/hybrid_v5

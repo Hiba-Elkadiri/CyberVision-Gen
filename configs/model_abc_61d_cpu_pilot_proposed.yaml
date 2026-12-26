@@ -1,0 +1,57 @@
+experiment_id: abc_61d_cpu_pilot_v1
+experiment_status: limited_pilot_not_for_scientific_conclusions
+training_enabled: true
+generation_enabled: false
+device: cpu
+torch_threads: 2
+fit_data: data/processed/model_b_v2/train_fit.csv
+monitor_data: data/processed/model_b_v2/train_monitor.csv
+preprocessing_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+schema_path: configs/plausibility_constraints_v2_2_proposed.json
+cap_per_class: 256
+chunksize: 10000
+monitor_rows_per_class: 20
+monitor_every_epochs: 1
+batch_size: 32
+latent_dim: 64
+embedding_dim: 32
+hidden_dim: 256
+learning_rate: 0.0001
+adam_betas: [0.0, 0.9]
+lambda_gp: 10.0
+epochs: 3
+steps_per_epoch: 5
+n_critic: 1
+checkpoint_every_epochs: 3
+tau: 0.1
+integer_gradient_floor: 0.1
+gradient_alert_low: 0.01
+gradient_alert_high: 10.0
+gradient_alert_consecutive_epochs: 3
+c_rare_sampling_alpha: 0.5
+protected_checkpoints:
+  - models/model_a_conditional_wgan_gp.pt
+  - models/model_b_conditional_wgan_gp.pt
+  - models/model_b_conditional_wgan_gp_epoch_010.pt
+  - models/model_b_conditional_wgan_gp_epoch_020.pt
+  - models/model_b_conditional_wgan_gp_epoch_030.pt
+  - models/model_b_conditional_wgan_gp_epoch_040.pt
+b_v2_2_weights:
+  nonnegative: 1.0
+  integer: 0.1
+  bounds: 1.0
+  min_mean_max: 0.2
+  event_count_upper_bounds: 0.0
+variants:
+  A61:
+    seed: 81231
+    checkpoint: models/pilots/model_a_61d_cpu_pilot_v1.pt
+    history: results/tables/pilot_a61_cpu_v1_history.json
+  Bv2_2:
+    seed: 81231
+    checkpoint: models/pilots/model_b_v2_2_61d_cpu_pilot_v1.pt
+    history: results/tables/pilot_bv2_2_cpu_v1_history.json
+  C61:
+    seed: 81231
+    checkpoint: models/pilots/model_c_61d_cpu_pilot_v1.pt
+    history: results/tables/pilot_c61_cpu_v1_history.json

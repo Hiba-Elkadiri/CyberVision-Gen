@@ -1,0 +1,5 @@
+# CIC-IDS2017 inspection settings
+input_dir: data/raw
+report_path: results/tables/dataset_inspection.json
+class_column: Label
+chunk_size: 100000

@@ -1,0 +1,75 @@
+# Controlled Model B experiment. Training is authorized after the smoke checks.
+dry_run_only: false
+model_name: conditional_wgan_gp_plausibility
+schema_path: configs/plausibility_constraints_v1.json
+train_path: data/processed/train.csv
+preprocessing_parameters: data/splits/preprocessing_parameters.json
+baseline_checkpoint_read_only: models/model_a_conditional_wgan_gp.pt
+checkpoint_output: models/model_b_conditional_wgan_gp.pt
+history_output: results/tables/model_b_training_history.csv
+
+# Match A0 protocol for the first comparison.
+architecture: conditional_mlp
+latent_dim: 64
+embedding_dim: 32
+hidden_dim: 256
+cap_per_class: 5000
+chunksize: 50000
+batch_size: 128
+epochs: 40
+steps_per_epoch: 50
+n_critic: 5
+lambda_gp: 10.0
+learning_rate: 0.0001
+adam_betas: [0.0, 0.9]
+torch_threads: 4
+training_seed: 42
+generation_seed: 1234
+examples_per_class: 100
+class_sampling: balanced
+class_source: same sorted 12 classes as A0
+train_sample_rule: deterministic uniform reservoir, same cap and seed as A0
+
+# All family losses use train-only robust scales and are averaged within family.
+# Weights are initial candidates, not calibrated results; confirm sensitivity plan.
+plausibility:
+  nonnegative: {enabled: true, weight: 1.0}
+  integer: {enabled: true, weight: 1.0}
+  bounds: {enabled: true, weight: 1.0}
+  min_mean_max: {enabled: true, weight: 1.0}
+  deterministic_equalities: {enabled: true, weight: 1.0}
+  normalized_hinge_tau: 0.1
+  robust_scale_std_floor_fraction: 1.0
+  flow_iat_min_minus_one: unresolved_mask_and_monitor
+  binary_feature_penalty: disabled_no_selected_boolean_columns
+  empirical_relations: monitor_only
+  count_le_packets: hard_validation_and_monitor_only_v1
+
+# Evaluation protocol reference; test path is listed for a later approved run only.
+evaluation:
+  validator: src/evaluation/constraint_validator.py
+  quality_metrics_reference: src/evaluation/evaluate_model_a.py
+  constraint_validator: src/evaluation/constraint_validator.py
+  evaluation_note: Reuse marginal KS, correlation gap, and duplicate diagnostics; replace the legacy constraint_report in the A/B runner with the corrected shared validator.
+  reference_train: data/processed/train.csv
+  held_out_real_test_for_later_evaluation_only: data/processed/test.csv
+  test_access_allowed_during_preparation: false
+  metrics:
+    - marginal_KS_by_class_and_feature
+    - correlation_matrix_gap
+    - hard_constraint_violation_rate_by_rule_and_class
+    - exact_duplicate_rate_against_train
+    - within_synthetic_duplicate_rate_as_diversity_proxy
+  comparisons:
+    - A0_checkpoint_unchanged
+    - B_full_plausibility
+    - B_penalty_family_ablations
+  classifier_utility: same_real_test_protocol_as_baseline_after_approval
+
+decisions:
+  down_up_ratio: integer_valued_provisional
+  flow_iat_min_minus_one: preserve_and_mask_only_incompatible_terms
+  initial_penalty_weights: 1.0_each_provisional_sensitivity_required
+  normalized_hinge_tau: 0.1_candidate
+  robust_scale_std_floor_fraction: 1.0_candidate
+  count_le_packets: audit_only_excluded_from_generator_loss_v1

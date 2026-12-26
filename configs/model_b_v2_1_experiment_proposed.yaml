@@ -1,0 +1,77 @@
+proposal_id: model_b_v2_1_proposed
+status: design_only_not_executable
+training_enabled: false
+generation_enabled: false
+dry_run_only: true
+schema_path: configs/plausibility_constraints_v2_1_proposed.json
+input_profile:
+  source: data/processed/train.csv
+  expected_preprocessing_parameters: data/splits/model_b_v2_preprocessing_parameters.json
+  feature_profile: canonical_61_after_alias_deduplication
+  fit_data: data/processed/model_b_v2/train_fit.csv
+  monitor_data: data/processed/model_b_v2/train_monitor.csv
+  feature_count: 61
+  train_only_scaler: true
+  must_rebuild_scaler: true
+architecture:
+  name: conditional_mlp_wgan_gp
+  latent_dim: 64
+  embedding_dim: 32
+  hidden_dim: 256
+  feature_dim: 61
+optimization_proposal:
+  batch_size: 128
+  epochs_candidate: 40
+  steps_per_epoch_candidate: 50
+  n_critic: 5
+  lambda_gp: 10.0
+  learning_rate: 0.0001
+  adam_betas: [0.0, 0.9]
+  seed_candidate: 42
+  note: Copied candidate values only; not run or validated.
+losses:
+  adversarial: {enabled: true, weight: 1.0}
+  nonnegative: {enabled: true, weight_candidate: 1.0, normalization: train_only_robust_scale}
+  integer:
+    enabled: true
+    weight_candidate: 1.0
+    formulation_candidate: normalized_periodic
+    integer_quantum_native: 1
+    gradient_floor_candidate: 0.1
+    do_not_scale_period_argument: true
+    sensitivity_required: true
+  bounds: {enabled: true, weight_candidate: 1.0, normalization: train_only_feature_scale}
+  ordered_min_mean_max: {enabled: true, weight_candidate: 1.0, normalization: max_scale_of_triple}
+  event_count_upper_bounds: {enabled: true, weight_candidate: 1.0, status: proposed_rule_test_first}
+  deterministic_equalities: {enabled: false, weight_candidate: 0.0, reason: aliases_removed_and_subflow_equality_not_universal}
+monitoring:
+  gradient_probe: one deterministic probe batch per epoch; no optimizer step
+  measure_loss_and_gradient_separately: true
+  gradient_norm_spaces: [generated_standardized_outputs, generator_parameters]
+  also_log: [weighted_and_unweighted_norm, ratio_to_adversarial, cosine_to_adversarial, NaN_Inf_flags, per_feature_integer_term, loss_values, last_generated_batch_violations, train_monitor_violations, sentinel_count_by_class]
+  ratio_alerts_candidate: {low: 0.01, high: 10.0, consecutive_probes: 3, universal_threshold: false}
+  auto_weight_adaptation: {enabled: false, future_sensitivity_study_only: bounded_inverse_EMA_gradient_weights}
+sentinels:
+  Flow IAT Min: {value: -1, status: unresolved_preserve, train_count_reference: 2308, mask_only: [nonnegative_cell, Flow_IAT_Min_le_Mean], monitor_by_class: true}
+  Init_Win_bytes_forward: {value: -1, documented_allowed: true}
+  Init_Win_bytes_backward: {value: -1, documented_allowed: true}
+  automatic_repair: false
+relations:
+  dropped_schema_aliases: [Fwd Header Length.1, Avg Fwd Segment Size, Avg Bwd Segment Size]
+  empirical_monitors_only: [Subflow Fwd Packets == Total Fwd Packets, Subflow Bwd Packets == Total Backward Packets, Subflow Fwd Bytes == Total Length of Fwd Packets, Subflow Bwd Bytes == Total Length of Bwd Packets]
+training_monitor:
+  source: train_only
+  class_stratified: true
+  fraction_candidate: 0.1
+  excluded_from_generator_updates: true
+  excluded_from_new_scaler_fit: true
+  fixed_seed_required: true
+generation_proposal: {per_class_candidate: 100, seed_candidate: 1234, enabled: false}
+paths_if_later_approved:
+  checkpoint: models/model_b_v2_conditional_wgan_gp.pt
+  history: results/tables/model_b_v2_training_history.csv
+  generation: data/synthetic/model_b_v2_samples.csv
+  report: reports/model_b_v2_experiment.md
+test_policy: {test_csv_read: false, test_for_training_or_selection: false, test_for_generation: false}
+preflight_plan: reports/model_b_v2_test_plan.md
+note: Proposal only. Do not pass this file to a training or generation command.
